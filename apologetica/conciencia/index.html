@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El problema difícil · La conciencia y los límites del materialismo</title>
+<meta name="description" content="Guía visual sobre el problema difícil de la conciencia: por qué la descripción física del cerebro no agota el mundo interior, y qué responde la tradición aristotélico-tomista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#211b12;
+    --ink-soft:#574a37;
+    --parchment:#f4ecda;
+    --parchment-2:#ece1c8;
+    --card:#fbf5e7;
+    --gold:#a9842a;
+    --gold-bright:#d3ad4e;
+    --gold-pale:#e7d39a;
+    --oxblood:#7a2230;
+    --oxblood-deep:#581621;
+    --cosmos:#0a0d1d;
+    --cosmos-2:#121833;
+    --cosmos-3:#1b2347;
+    --star:#ede9ff;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--parchment);
+    color:var(--ink);
+    font-family:'EB Garamond',serif;
+    font-size:20px;
+    line-height:1.72;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  /* ---------- progress bar ---------- */
+  #progress{position:fixed;top:0;left:0;height:4px;width:0%;
+    background:linear-gradient(90deg,var(--gold),var(--gold-bright));
+    z-index:999;box-shadow:0 0 8px rgba(211,173,78,.6)}
+
+  /* ---------- typography ---------- */
+  h1,h2,h3,.eyebrow{font-family:'Cinzel',serif}
+  .display{font-family:'Cormorant Garamond',serif}
+  p{margin:0 0 1.1em}
+  .lead{font-size:1.32rem;line-height:1.7}
+  em{color:var(--oxblood);font-style:italic}
+  strong{font-weight:600;color:var(--ink)}
+  a{color:var(--oxblood)}
+
+  /* ---------- layout ---------- */
+  section{position:relative}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  .narrow{max-width:760px}
+
+  .eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--gold);font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+  .eyebrow .num{font-family:'Cinzel',serif;color:var(--oxblood)}
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold);opacity:.7}
+
+  h2{font-size:clamp(2rem,5.2vw,3.3rem);font-weight:600;line-height:1.06;
+    letter-spacing:.01em;margin-bottom:.55em;color:var(--ink)}
+  h3{font-size:1.18rem;letter-spacing:.06em;color:var(--oxblood);margin-bottom:.4em}
+
+  /* ---------- section rhythm ---------- */
+  .band{padding:96px 0}
+  .band.light{background:var(--parchment)}
+  .band.tint{background:
+      radial-gradient(1200px 500px at 80% -10%,rgba(169,132,42,.10),transparent 60%),
+      var(--parchment-2)}
+  .band.dark{background:
+      radial-gradient(900px 600px at 15% 0%,rgba(60,75,150,.35),transparent 55%),
+      radial-gradient(700px 500px at 90% 100%,rgba(122,34,48,.28),transparent 60%),
+      linear-gradient(180deg,var(--cosmos),#0c1124 60%,var(--cosmos));
+    color:#e9e4d6}
+  .band.dark h2{color:#f6f0e2}
+  .band.dark h3{color:var(--gold-bright)}
+  .band.dark strong{color:#fff}
+  .band.dark em{color:var(--gold-bright)}
+  .band.dark .eyebrow{color:var(--gold-bright)}
+  .band.dark .eyebrow::before{background:var(--gold-bright)}
+  .band.dark .eyebrow .num{color:#e7c97a}
+
+  /* paper grain */
+  .band.light::after,.band.tint::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E")}
+
+  /* ---------- hero ---------- */
+  .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;
+    text-align:center;color:#f3edde;overflow:hidden;
+    background:radial-gradient(1100px 700px at 50% 18%,#1a2147,transparent 60%),
+      radial-gradient(900px 600px at 50% 120%,#3a1622,transparent 55%),
+      linear-gradient(180deg,#070914,#0a0d1d 55%,#0b0f22)}
+  #stars{position:absolute;inset:0;z-index:0}
+  .hero .wrap{position:relative;z-index:2}
+  .hero .rosette{margin:0 auto 30px;width:96px;height:96px;animation:spin 90s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .hero .kicker{font-family:'Cinzel',serif;letter-spacing:.4em;text-transform:uppercase;
+    font-size:.74rem;color:var(--gold-bright);margin-bottom:26px}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;
+    font-size:clamp(3rem,11vw,7rem);line-height:.95;letter-spacing:.01em;
+    text-shadow:0 2px 40px rgba(0,0,0,.5)}
+  .hero h1 .small{display:block;font-size:.42em;letter-spacing:.04em;color:var(--gold-pale);margin-top:.4em;font-weight:500}
+  .hero .sub{max-width:640px;margin:30px auto 0;font-size:1.2rem;color:#cdc6bb;line-height:1.7}
+  .hero .lat{font-family:'Cormorant Garamond',serif;font-style:italic;
+    color:var(--gold-pale);font-size:1.18rem;margin-top:30px}
+  .hero .lat .tr{display:block;font-family:'Cinzel',serif;font-style:normal;font-size:.62rem;
+    letter-spacing:.28em;text-transform:uppercase;color:#b7b0a2;margin-top:8px}
+  .hero .scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
+    z-index:2;color:var(--gold-bright);font-family:'Cinzel',serif;font-size:.65rem;
+    letter-spacing:.3em;text-transform:uppercase;opacity:.8;animation:bob 2.4s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- ornamental divider ---------- */
+  .rule{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 auto;max-width:340px}
+  .rule .line{height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+  .rule .line.r{background:linear-gradient(90deg,var(--gold),transparent)}
+  .rule svg{width:26px;height:26px;flex:none}
+
+  /* ---------- drop cap ---------- */
+  .dropcap::first-letter{font-family:'Cormorant Garamond',serif;float:left;
+    font-size:4.6rem;line-height:.78;padding:6px 14px 0 0;color:var(--oxblood);font-weight:600}
+
+  /* ---------- cards ---------- */
+  .card{background:var(--card);border:1px solid rgba(169,132,42,.32);
+    border-radius:4px;padding:26px 28px;
+    box-shadow:0 18px 40px -28px rgba(33,27,18,.55);position:relative}
+  .band.dark .card{background:rgba(255,255,255,.04);border-color:rgba(211,173,78,.28);
+    box-shadow:0 18px 50px -30px rgba(0,0,0,.7);color:#e9e4d6}
+  .grid{display:grid;gap:22px}
+  @media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+
+  .objection{border-left:4px solid var(--oxblood);background:rgba(122,34,48,.07);
+    padding:20px 24px;border-radius:0 4px 4px 0;font-style:italic;font-size:1.1rem}
+  .band.dark .objection{background:rgba(122,34,48,.18);border-color:#c66}
+  .answer{border-left:4px solid var(--gold);background:rgba(169,132,42,.10);
+    padding:20px 24px;border-radius:0 4px 4px 0}
+  .band.dark .answer{background:rgba(211,173,78,.12)}
+  .tag{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;
+    display:inline-block;margin-bottom:8px;font-weight:600}
+  .tag.bad{color:var(--oxblood)}
+  .tag.good{color:var(--gold)}
+  .band.dark .tag.bad{color:#e98b8b}
+  .band.dark .tag.good{color:var(--gold-bright)}
+
+  /* ---------- scripture block ---------- */
+  .sc{border-left:3px solid var(--gold);background:rgba(169,132,42,.08);
+    padding:22px 26px;border-radius:0 4px 4px 0;margin:0 0 1.1em}
+  .sc p{font-family:'Cormorant Garamond',serif;font-style:italic;
+    font-size:1.4rem;line-height:1.45;margin:0;color:var(--ink)}
+  .sc-ref{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--gold);display:block;margin-top:12px}
+  .band.dark .sc{background:rgba(211,173,78,.10);border-color:var(--gold-bright)}
+  .band.dark .sc p{color:#f0e9da}
+  .band.dark .sc-ref{color:var(--gold-bright)}
+
+  /* ---------- figures ---------- */
+  figure{margin:0}
+  .plate{background:#0c0f1f;border:1px solid rgba(211,173,78,.35);padding:10px;
+    border-radius:3px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+  .plate img{display:block;width:100%;height:auto;border-radius:2px}
+  figcaption{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--gold);margin-top:12px;text-align:center;line-height:1.6}
+  .band.dark figcaption{color:var(--gold-bright)}
+  figcaption span{display:block;font-family:'EB Garamond',serif;text-transform:none;
+    letter-spacing:0;font-size:.82rem;color:inherit;opacity:.75;margin-top:3px}
+
+  /* portrait split */
+  .split{display:grid;gap:40px;align-items:center}
+  @media(min-width:880px){.split{grid-template-columns:0.9fr 1.1fr}.split.rev{grid-template-columns:1.1fr 0.9fr}}
+
+  /* ---------- index ---------- */
+  .toc{background:var(--card);border:1px solid rgba(169,132,42,.3);border-radius:6px;
+    padding:34px 30px;box-shadow:0 20px 50px -34px rgba(33,27,18,.5)}
+  .toc ol{list-style:none;counter-reset:t;display:grid;gap:2px}
+  @media(min-width:680px){.toc ol{grid-template-columns:1fr 1fr;column-gap:34px}}
+  .toc li{counter-increment:t;border-bottom:1px dotted rgba(169,132,42,.4)}
+  .toc a{display:flex;gap:14px;align-items:baseline;padding:11px 4px;text-decoration:none;
+    color:var(--ink);transition:.25s;font-size:1.05rem}
+  .toc a:hover{color:var(--oxblood);padding-left:10px}
+  .toc a::before{content:counter(t,upper-roman) ".";font-family:'Cinzel',serif;
+    color:var(--gold);font-size:.82rem;min-width:40px;font-weight:600}
+
+  /* ---------- icon list ---------- */
+  .ilist{display:grid;gap:18px;margin:8px 0}
+  .ilist .it{display:flex;gap:18px;align-items:flex-start}
+  .ilist .it svg{flex:none;width:40px;height:40px;margin-top:2px}
+  .ilist .it h4{font-family:'Cinzel',serif;font-size:.95rem;letter-spacing:.04em;
+    color:var(--oxblood);margin-bottom:.15em;font-weight:600}
+  .band.dark .ilist .it h4{color:var(--gold-bright)}
+  .ilist .it p{font-size:1rem;margin:0;color:var(--ink-soft)}
+  .band.dark .ilist .it p{color:#cfc8ba}
+
+  /* ---------- quote ---------- */
+  .pull{font-family:'Cormorant Garamond',serif;font-size:clamp(1.7rem,4.4vw,2.7rem);
+    line-height:1.18;font-weight:500;font-style:italic;text-align:center;color:var(--ink)}
+  .band.dark .pull{color:#f4eddd}
+  .pull .by{display:block;font-family:'Cinzel',serif;font-style:normal;font-size:.7rem;
+    letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:20px}
+
+  .quotecard{background:var(--card);border:1px solid rgba(169,132,42,.3);border-radius:4px;
+    padding:24px 26px;font-family:'Cormorant Garamond',serif;font-size:1.45rem;
+    font-style:italic;line-height:1.34;position:relative;color:var(--ink)}
+  .quotecard::before{content:"\201C";position:absolute;top:-6px;left:14px;
+    font-size:4rem;color:var(--gold);opacity:.35;font-family:'Cormorant Garamond',serif}
+  .quotecard .who{display:block;font-family:'Cinzel',serif;font-style:normal;
+    font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:14px}
+
+  /* cascade */
+  .cascade{display:grid;gap:0}
+  .cascade .step{display:flex;gap:16px;align-items:flex-start;padding:14px 0;
+    border-left:2px solid rgba(211,173,78,.4);padding-left:22px;margin-left:8px;position:relative}
+  .cascade .step::before{content:"";position:absolute;left:-7px;top:20px;width:12px;height:12px;
+    border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(211,173,78,.18)}
+  .cascade .step .w{font-family:'Cinzel',serif;color:var(--gold-bright);font-size:.78rem;
+    letter-spacing:.12em;text-transform:uppercase;min-width:118px;padding-top:3px;font-weight:600}
+  .cascade .step .t{flex:1}
+
+  .keyword{font-family:'Cinzel',serif;letter-spacing:.04em}
+  .note{font-size:.92rem;color:var(--ink-soft);font-style:italic}
+  .band.dark .note{color:#b9b2a4}
+
+  footer{background:linear-gradient(180deg,#0b0f22,#070914);color:#c9c2b6;
+    text-align:center;padding:70px 26px}
+  footer .rosette{width:60px;height:60px;margin:0 auto 22px;opacity:.8}
+  footer p{font-size:.95rem;color:#9d978c;margin:0}
+  footer .big{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;color:#e7d39a;margin-bottom:14px}
+
+  ::selection{background:var(--gold);color:#1a140a}
+
+  /* ---------- back-to-home link ---------- */
+  .home-link{
+    position:fixed;top:20px;left:22px;z-index:1000;
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
+    font-weight:600;text-decoration:none;color:var(--gold-bright);
+    padding:8px 14px;border:1px solid rgba(211,173,78,.35);border-radius:2px;
+    background:rgba(10,13,29,.55);backdrop-filter:blur(8px);
+    transition:color .25s,border-color .25s,background .25s,transform .25s;
+  }
+  .home-link:hover{color:#fff;border-color:var(--gold-bright);background:rgba(10,13,29,.85);transform:translateX(-2px)}
+  .home-link svg{width:12px;height:12px}
+  @media(max-width:600px){.home-link{font-size:.58rem;padding:6px 10px;top:14px;left:14px}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<a class="home-link" href="../../" title="Volver al inicio">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  Lumen Fidei
+</a>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <canvas id="stars"></canvas>
+  <div class="wrap">
+    <svg class="rosette" viewBox="0 0 100 100" fill="none" stroke="#d3ad4e" stroke-width="1">
+      <circle cx="50" cy="50" r="46"/>
+      <circle cx="50" cy="50" r="34" opacity=".7"/>
+      <g opacity=".9">
+        <circle cx="50" cy="20" r="14"/><circle cx="50" cy="80" r="14"/>
+        <circle cx="20" cy="50" r="14"/><circle cx="80" cy="50" r="14"/>
+        <circle cx="29" cy="29" r="14"/><circle cx="71" cy="29" r="14"/>
+        <circle cx="29" cy="71" r="14"/><circle cx="71" cy="71" r="14"/>
+      </g>
+      <circle cx="50" cy="50" r="6" fill="#d3ad4e" stroke="none"/>
+    </svg>
+    <div class="kicker">Apologética · Filosofía de la mente</div>
+    <h1 class="display">El problema difícil
+      <span class="small">la conciencia y los límites del materialismo</span>
+    </h1>
+    <p class="sub">Una guía visual para entender por qué la descripción física del cerebro,
+      por completa que llegue a ser, todavía no explica que haya <em>alguien</em> ahí dentro.
+      Sin negar una sola neurona.</p>
+    <p class="lat">In interiore homine habitat veritas.
+      <span class="tr">«En el hombre interior habita la verdad» · San Agustín, De vera religione, 39, 72</span></p>
+  </div>
+  <div class="scroll">Desplazá para comenzar</div>
+</header>
+
+<!-- ============ INTRO + ÍNDICE ============ -->
+<section class="band light">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">·</span> El punto de partida</div>
+    <p class="lead dropcap">Alguien te lo dijo alguna vez, quizá con total naturalidad, como quien repite
+      algo demostrado hace tiempo. Quizá lo dijiste vos. Suena más o menos así.</p>
+    <div class="objection" style="margin:10px 0 26px">
+      “Somos un cerebro. Los pensamientos son descargas eléctricas, el amor es química,
+      y la conciencia es algo que fabrican las neuronas. La ciencia ya lo explicó,
+      o está a punto de explicarlo.”
+    </div>
+    <p>Este recorrido no va a discutir ni un solo dato de la neurociencia. Va a conceder
+      todos. Los correlatos neuronales, la anestesia que apaga la experiencia, la lesión
+      que altera la personalidad, la resonancia que predice lo que estás viendo.
+      Todo eso es verdad, y es admirable.</p>
+    <p>Lo que va a examinar es el salto. El paso silencioso que va de
+      <em>“la conciencia depende del cerebro”</em> a <em>“la conciencia no es más que el cerebro”</em>.
+      Ese paso no lo dio la ciencia. Lo dio una filosofía que viaja de polizón en la ciencia,
+      y que tiene un problema serio sin resolver. Los filósofos lo llaman
+      <strong>el problema difícil de la conciencia</strong>.</p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:46px">
+    <div class="rule"><span class="line"></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#a9842a" stroke-width="1.4"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="4"/></svg>
+      <span class="line r"></span></div>
+    <nav class="toc" style="margin-top:34px">
+      <ol>
+        <li><a href="#s1">Dos problemas distintos</a></li>
+        <li><a href="#s2">Correlación no es explicación</a></li>
+        <li><a href="#s3">Tercera y primera persona</a></li>
+        <li><a href="#s4">Los qualia</a></li>
+        <li><a href="#s5">¿“Más actividad neuronal”?</a></li>
+        <li><a href="#s6">La máquina sin nadie dentro</a></li>
+        <li><a href="#s7">Dependencia no es identidad</a></li>
+        <li><a href="#s8">Pensamientos que apuntan</a></li>
+        <li><a href="#s9">Método y metafísica</a></li>
+        <li><a href="#s10">La ciencia presupone al sujeto</a></li>
+        <li><a href="#s11">Ni fantasma ni máquina</a></li>
+        <li><a href="#s12">Lo que prueba y lo que no</a></li>
+        <li><a href="#s13">Respuestas rápidas</a></li>
+        <li><a href="#s14">Frases para la charla</a></li>
+        <li><a href="#s15">El cierre</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- ============ 1 · DOS PROBLEMAS ============ -->
+<section id="s1" class="band dark">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">I</span> Lo primero a despejar</div>
+    <h2 class="narrow">Hay dos problemas distintos, y la ciencia avanza solo en uno</h2>
+    <p class="narrow lead" style="color:#cfc8ba">En 1995 el filósofo David Chalmers ordenó el debate
+      con una distinción que hoy es clásica. Conviene empezar por ahí, porque casi todas las
+      confusiones nacen de mezclar estos dos planos.</p>
+
+    <div class="grid g2" style="margin-top:36px">
+      <div class="card">
+        <span class="tag good">Los problemas “fáciles”</span>
+        <h3>¿Cómo funciona?</h3>
+        <p style="color:#e6e0d2">Cómo el cerebro percibe, distingue colores, almacena recuerdos,
+          dirige la atención, aprende, planifica, produce lenguaje. Son problemas dificilísimos
+          en la práctica, pero sabemos <em>qué clase de explicación</em> los resolvería:
+          mecanismos, circuitos, funciones.</p>
+        <p class="note" style="color:#cdbf95">Aquí la neurociencia progresa de verdad, y cada
+          descubrimiento es bienvenido.</p>
+      </div>
+      <div class="card">
+        <span class="tag bad">El problema difícil</span>
+        <h3 style="color:#e98b8b">¿Por qué se siente?</h3>
+        <p style="color:#d8d1c4">Por qué todo ese procesamiento va acompañado de una
+          <strong>experiencia vivida desde dentro</strong>. Por qué el procesamiento del color
+          no ocurre a oscuras, sin nadie. Por qué existe algo que es <em>ser tú</em>.</p>
+        <p class="note" style="color:#b9988f">Aquí no hay todavía ni una explicación generalmente
+          aceptada, ni acuerdo sobre qué clase de explicación haría falta.</p>
+      </div>
+    </div>
+
+    <div class="card narrow reveal" style="margin:40px auto 0;text-align:center;border-style:dashed">
+      <p style="margin:0;font-size:1.25rem;color:#f1ead0">Resolver todos los problemas fáciles
+        deja intacta la pregunta central. <strong>Saber cómo funciona el cerebro no es lo mismo
+        que saber por qué su funcionamiento se siente desde dentro.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2 · CORRELACIÓN ============ -->
+<section id="s2" class="band light">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">II</span> La distinción crucial</div>
+    <h2 class="narrow">Correlación no es explicación</h2>
+    <p class="narrow lead">Una persona mira una manzana roja. La neurociencia puede estudiar qué regiones
+      se activan, cómo se integra la forma con el color, cómo intervienen la memoria y la atención,
+      y qué hace posible que diga “estoy viendo una manzana roja”. Todo eso es ciencia importantísima.
+      Y sin embargo queda una pregunta más.</p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:16px">
+    <!-- diagram: brain state / experience gap -->
+    <svg viewBox="0 0 640 250" style="width:100%;height:auto;margin:6px 0 18px">
+      <defs>
+        <marker id="arr-g" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto">
+          <path d="M0,0 L9,4.5 L0,9 z" fill="#a9842a"/></marker>
+      </defs>
+      <!-- left: brain state -->
+      <rect x="20" y="40" width="240" height="130" rx="6" fill="#fbf5e7" stroke="#a9842a"/>
+      <g stroke="#7a2230" stroke-width="1.3" fill="none" opacity=".85">
+        <path d="M60 130 L100 90 L140 120 L180 80 L220 110"/>
+        <circle cx="60" cy="130" r="5" fill="#7a2230"/><circle cx="100" cy="90" r="5" fill="#7a2230"/>
+        <circle cx="140" cy="120" r="5" fill="#7a2230"/><circle cx="180" cy="80" r="5" fill="#7a2230"/>
+        <circle cx="220" cy="110" r="5" fill="#7a2230"/>
+        <path d="M100 90 L140 120 M140 120 L100 90 M60 130 L140 120 M180 80 L220 110" opacity=".5"/>
+      </g>
+      <text x="140" y="196" text-anchor="middle" font-family="Cinzel" font-size="13" fill="#574a37" letter-spacing="1">ESTADO CEREBRAL X</text>
+      <text x="140" y="215" text-anchor="middle" font-family="EB Garamond" font-style="italic" font-size="13" fill="#574a37">neuronas, potenciales, sincronía</text>
+      <!-- right: experience -->
+      <rect x="380" y="40" width="240" height="130" rx="6" fill="#fbf5e7" stroke="#7a2230" stroke-width="2"/>
+      <circle cx="500" cy="100" r="34" fill="#7a2230" opacity=".88"/>
+      <text x="500" y="106" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="18" fill="#f4ecda">rojo</text>
+      <text x="500" y="196" text-anchor="middle" font-family="Cinzel" font-size="13" fill="#574a37" letter-spacing="1">EXPERIENCIA Y</text>
+      <text x="500" y="215" text-anchor="middle" font-family="EB Garamond" font-style="italic" font-size="13" fill="#574a37">el sentir del rojo, desde dentro</text>
+      <!-- correlation arrows -->
+      <g stroke="#a9842a" stroke-width="1.6" fill="none">
+        <path d="M268 90 H372" marker-end="url(#arr-g)"/>
+        <path d="M372 120 H268" marker-end="url(#arr-g)"/>
+      </g>
+      <text x="320" y="78" text-anchor="middle" font-family="Cinzel" font-size="11" fill="#a9842a" letter-spacing="2">CORRELACIÓN</text>
+      <text x="320" y="145" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="17" fill="#7a2230">¿por qué X va acompañado de Y?</text>
+    </svg>
+
+    <p>La ciencia identifica cada vez mejor los <em>correlatos neuronales</em> de la conciencia:
+      qué configuraciones físicas acompañan a qué experiencias. Pero decir</p>
+    <div class="objection" style="margin:0 0 14px">“Cuando una persona siente dolor, se activa este circuito.”</div>
+    <p>no equivale todavía a decir</p>
+    <div class="answer" style="margin:0 0 22px"><p style="margin:0">“Ahora sabemos <strong>por qué esa actividad duele</strong>.”</p></div>
+    <p>La primera afirmación establece una relación entre cerebro y experiencia. La segunda exigiría
+      explicar la naturaleza misma de esa relación. El filósofo Joseph Levine llamó a esta distancia
+      la <strong>brecha explicativa</strong>: aun cuando identificáramos sistemáticamente cada estado
+      físico con cada estado consciente, seguiría faltando la explicación de por qué uno comporta al otro
+      <span class="note">(“Materialism and Qualia: The Explanatory Gap”, 1983)</span>.</p>
+  </div>
+
+  <div class="wrap split reveal" style="margin-top:44px">
+    <figure>
+      <div class="plate">
+        <img loading="lazy" alt="La lección de anatomía del doctor Nicolaes Tulp, de Rembrandt"
+          src="img/leccion-anatomia.jpg"
+          onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt%20-%20The%20Anatomy%20Lesson%20of%20Dr%20Nicolaes%20Tulp.jpg?width=1400'">
+      </div>
+      <figcaption>Rembrandt · “La lección de anatomía del doctor Nicolaes Tulp” (1632), Mauritshuis
+        <span>Toda la anatomía a la vista. El que miraba por esos ojos no está sobre la mesa.</span></figcaption>
+    </figure>
+    <div>
+      <h3>El mapa perfecto y el territorio</h3>
+      <p>Imaginá un neurocientífico del futuro capaz de mirar una pantalla y anunciar,
+        con precisión total, “esta persona está viendo azul, recuerda a su madre y siente nostalgia”.
+        Sería un triunfo científico extraordinario.</p>
+      <p>Y conocer la relación <em>estado cerebral X ↔ experiencia Y</em> seguiría sin responder
+        por qué X posee Y. Se habría construido el mapa perfecto de las correspondencias
+        <strong>sin haber explicado por qué existe un territorio subjetivo</strong> que corresponde
+        al mapa físico.</p>
+      <p class="note">El misterio no es que el cerebro haga cosas complejas. Es que alguna de esas
+        cosas complejas sea, además, alguien.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 · PERSONAS ============ -->
+<section id="s3" class="band tint">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">III</span> El salto más grande del universo</div>
+    <h2 class="narrow">Todo el saber científico habla en tercera persona. La conciencia existe en primera.</h2>
+  </div>
+
+  <div class="wrap split rev reveal" style="margin-top:18px">
+    <div>
+      <p class="lead">El conocimiento científico ordinario observa objetos, mide propiedades,
+        establece relaciones causales, construye modelos. Todo desde fuera.</p>
+      <div class="grid g2" style="margin:18px 0">
+        <div class="card">
+          <span class="tag" style="color:var(--ink-soft)">Desde fuera</span>
+          <p style="margin:0;font-size:1rem">Neuronas, señales eléctricas, neurotransmisores,
+            membranas, campos, conexiones sinápticas.</p>
+        </div>
+        <div class="card" style="border-color:var(--gold)">
+          <span class="tag good">Desde dentro</span>
+          <p style="margin:0;font-size:1rem">Colores, sonidos, dolores, recuerdos, deseos,
+            miedo, alegría, belleza, significado.</p>
+        </div>
+      </div>
+      <p>Yo no conozco mi dolor observando actividad cerebral asociada al dolor.
+        <strong>Me duele.</strong> No conozco mi tristeza en una resonancia. <strong>Estoy triste.</strong>
+        La experiencia consciente es probablemente la única realidad que conocemos directamente
+        desde dentro; todo lo demás lo conocemos a través de ella.</p>
+      <div class="answer"><p style="margin:0">Puedo equivocarme sobre lo que veo. Puedo sufrir una
+        ilusión completa. Pero incluso la ilusión demuestra que <strong>hay experiencia</strong>:
+        si creo ver algo inexistente, es falso que el objeto exista, y sigue siendo verdadero
+        que estoy experimentando algo.</p></div>
+    </div>
+    <figure>
+      <div class="plate">
+        <img loading="lazy" alt="El caminante sobre el mar de niebla, de Caspar David Friedrich"
+          src="img/caminante-niebla.jpg"
+          onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20sea%20of%20fog.jpg?width=1200'">
+      </div>
+      <figcaption>Caspar David Friedrich · “El caminante sobre el mar de niebla” (c. 1818), Kunsthalle de Hamburgo
+        <span>El mundo no solo ocurre. Aparece ante alguien.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 4 · QUALIA ============ -->
+<section id="s4" class="band dark">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">IV</span> El sabor, el olor, el dolor</div>
+    <h2 class="narrow">Los qualia: lo que ninguna fórmula contiene</h2>
+    <p class="narrow lead" style="color:#cfc8ba">Los filósofos llaman <em>qualia</em> a los aspectos
+      cualitativos de la experiencia. Lo que la descripción física acompaña, pero no contiene.</p>
+  </div>
+
+  <div class="wrap reveal" style="margin-top:30px">
+    <div class="grid g3">
+      <div class="card">
+        <div class="ilist"><div class="it">
+          <svg viewBox="0 0 40 40" fill="none" stroke="#d3ad4e" stroke-width="1.6"><path d="M8 16h20v10a8 8 0 01-8 8h-4a8 8 0 01-8-8z"/><path d="M28 18h4a4 4 0 010 8h-4"/><path d="M14 6c-2 3 2 4 0 7M20 6c-2 3 2 4 0 7"/></svg>
+          <div><h4>El sabor del café</h4><p>Podemos conocer cada molécula del aroma. La fórmula
+            química no contiene el olor tal como se experimenta.</p></div>
+        </div></div>
+      </div>
+      <div class="card">
+        <div class="ilist"><div class="it">
+          <svg viewBox="0 0 40 40" fill="none" stroke="#d3ad4e" stroke-width="1.6"><path d="M10 28c6-2 8-8 8-14 4 2 6 5 6 9 2-1 3-3 3-5 3 3 5 7 5 10a11 11 0 01-22 0z" transform="translate(-2 2)"/></svg>
+          <div><h4>El dolor de una quemadura</h4><p>Podemos trazar todas las vías nerviosas de la
+            lesión. Esa descripción no contiene el sufrimiento de quien la siente.</p></div>
+        </div></div>
+      </div>
+      <div class="card">
+        <div class="ilist"><div class="it">
+          <svg viewBox="0 0 40 40" fill="none" stroke="#d3ad4e" stroke-width="1.6"><path d="M14 30V10l16-4v18"/><circle cx="10" cy="30" r="4"/><circle cx="26" cy="24" r="4"/></svg>
+          <div><h4>La nostalgia de una canción</h4><p>Podemos describir matemáticamente la onda
+            sonora. Ninguna ecuación contiene la experiencia de escuchar esa nota.</p></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:40px">
+    <div class="card" style="border-color:rgba(211,173,78,.5)">
+      <span class="tag good">Experimento mental · el cuarto sin colores</span>
+      <h3>La científica que lo sabía todo sobre el rojo</h3>
+      <p style="color:#e6e0d2">Imaginá una científica que conoce absolutamente toda la física y la
+        neurobiología de la visión: cada neurona, cada potencial, cada ecuación. Pero ha vivido
+        siempre en un entorno en blanco y negro. Un día sale, y ve por primera vez una rosa roja.</p>
+      <p style="color:#e6e0d2">¿Aprende algo nuevo?</p>
+      <p style="color:#e6e0d2">Intuitivamente parece que sí: ahora sabe <em>cómo se ve</em> el rojo.
+        Y si con toda la información física todavía le faltaba eso, entonces la información física
+        no lo era todo.</p>
+      <p class="note" style="margin:0;color:#b9b2a4">El argumento es de Frank Jackson
+        (“Epiphenomenal Qualia”, 1982). Es discutido, y existen respuestas fisicalistas serias;
+        no es una demostración matemática. Pero señala con exactitud dónde está la dificultad:
+        la descripción objetiva y la experiencia parecen pertenecer a niveles distintos.</p>
+    </div>
+    <p style="margin-top:26px;text-align:center" class="note">Thomas Nagel hizo la misma pregunta
+      con un murciélago (“What Is It Like to Be a Bat?”, 1974). Podemos saberlo todo sobre su sonar;
+      no por eso sabemos <em>qué se siente</em> ser murciélago.</p>
+  </div>
+</section>
+
+<!-- ============ 5 · MÁS ACTIVIDAD ============ -->
+<section id="s5" class="band light">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">V</span> Afinando el propio argumento</div>
+    <h2>La conciencia no es “más actividad neuronal”</h2>
+    <p class="lead">El cerebro procesa continuamente cantidades enormes de información que jamás
+      llega a la conciencia. Respiración, equilibrio, postura, buena parte de la visión misma.
+      Y durante el sueño profundo o la anestesia sigue habiendo actividad cerebral considerable;
+      lo que cambia no es que las neuronas pasen de apagadas a encendidas, sino la organización,
+      la integración, la conectividad.</p>
+    <p>Aquí conviene ser honestos y no correr demasiado rápido. Sería un mal argumento decir
+      “hay actividad neuronal sin conciencia, por lo tanto la conciencia no puede ser neuronal”.
+      Un materialista serio responde bien:</p>
+    <div class="objection" style="margin:14px 0">“No cualquier actividad neuronal produce conciencia.
+      Solo determinadas organizaciones de la actividad: integración de información, recurrencia,
+      disponibilidad global.”</div>
+    <p>De acuerdo. Concedido. Y entonces la pregunta filosófica reaparece, intacta, un nivel más arriba.</p>
+    <div class="answer" style="margin:14px 0"><p style="margin:0">¿Por qué <strong>esa organización
+      particular</strong> posee interioridad? Saber que la arquitectura X es necesaria, o incluso
+      empíricamente suficiente, no explica todavía por qué X <em>se siente como algo</em>.
+      El problema no se resolvió. Se desplazó.</p></div>
+    <p class="note" style="text-align:center;margin-top:22px">Supongamos que la conciencia aparece
+      cuando la información se vuelve globalmente accesible en el cerebro. Eso explicaría para qué
+      sirve lo consciente. Y todavía podríamos preguntar por qué la accesibilidad global no ocurre
+      a oscuras, sin experiencia. La cadena de explicaciones funcionales nunca cruza sola esa frontera.</p>
+  </div>
+</section>
+
+<!-- ============ 6 · MÁQUINA SIN NADIE ============ -->
+<section id="s6" class="band tint">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">VI</span> El experimento decisivo</div>
+    <h2 class="narrow">Una máquina perfecta sin nadie dentro</h2>
+    <p class="narrow lead">Imaginá un organismo capaz de recibir estímulos, clasificarlos, integrar
+      información, evitar peligros, aprender, adaptarse. Ante una lesión retira la mano. Ante un
+      depredador huye. Puede incluso generar verbalizaciones complejas. Funcionalmente, hace todo
+      lo que hace falta para sobrevivir.</p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:10px">
+    <!-- diagram: two chains -->
+    <svg viewBox="0 0 640 260" style="width:100%;height:auto;margin:8px 0 4px">
+      <defs>
+        <marker id="arr-c" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto">
+          <path d="M0,0 L9,4.5 L0,9 z" fill="#7a2230"/></marker>
+        <radialGradient id="glow" cx="50%" cy="50%" r="60%">
+          <stop offset="0%" stop-color="#e7d39a" stop-opacity=".9"/>
+          <stop offset="100%" stop-color="#d3ad4e" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <!-- row 1: functional chain -->
+      <text x="20" y="30" font-family="Cinzel" font-size="12" fill="#574a37" letter-spacing="2">LO QUE LA FUNCIÓN NECESITA</text>
+      <g font-family="Cinzel" font-size="12.5" fill="#574a37">
+        <rect x="20" y="46" width="150" height="44" rx="6" fill="#fbf5e7" stroke="#a9842a"/><text x="95" y="73" text-anchor="middle">entrada</text>
+        <rect x="245" y="46" width="150" height="44" rx="6" fill="#fbf5e7" stroke="#a9842a"/><text x="320" y="73" text-anchor="middle">procesamiento</text>
+        <rect x="470" y="46" width="150" height="44" rx="6" fill="#fbf5e7" stroke="#a9842a"/><text x="545" y="73" text-anchor="middle">respuesta</text>
+      </g>
+      <g stroke="#7a2230" stroke-width="1.6" fill="none" marker-end="url(#arr-c)">
+        <path d="M174 68 H237"/><path d="M399 68 H462"/>
+      </g>
+      <text x="320" y="116" text-anchor="middle" font-family="EB Garamond" font-style="italic" font-size="14" fill="#574a37">este circuito, en principio, se basta para sobrevivir</text>
+      <!-- row 2: with experience -->
+      <text x="20" y="152" font-family="Cinzel" font-size="12" fill="#574a37" letter-spacing="2">LO QUE DE HECHO OCURRE EN NOSOTROS</text>
+      <g font-family="Cinzel" font-size="12" fill="#574a37">
+        <rect x="20" y="168" width="128" height="44" rx="6" fill="#fbf5e7" stroke="#a9842a"/><text x="84" y="195" text-anchor="middle">entrada</text>
+        <rect x="184" y="168" width="128" height="44" rx="6" fill="#fbf5e7" stroke="#a9842a"/><text x="248" y="195" text-anchor="middle">proceso</text>
+        <circle cx="412" cy="190" r="48" fill="url(#glow)"/>
+        <rect x="348" y="168" width="128" height="44" rx="22" fill="#fbf5e7" stroke="#7a2230" stroke-width="2"/><text x="412" y="195" text-anchor="middle" fill="#7a2230">experiencia</text>
+        <rect x="512" y="168" width="108" height="44" rx="6" fill="#fbf5e7" stroke="#a9842a"/><text x="566" y="195" text-anchor="middle">respuesta</text>
+      </g>
+      <g stroke="#7a2230" stroke-width="1.6" fill="none" marker-end="url(#arr-c)">
+        <path d="M152 190 H176"/><path d="M316 190 H340"/><path d="M480 190 H504"/>
+      </g>
+      <text x="320" y="246" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="18" fill="#7a2230">¿por qué existe la estación del medio?</text>
+    </svg>
+    <p style="margin-top:14px">Las funciones pueden describirse causalmente, de la entrada a la
+      respuesta. La pregunta filosófica es por qué, además, hay <strong>alguien en casa</strong>.
+      Por qué existe un punto de vista interno. Por qué hay algo que es <em>ser</em> ese organismo.</p>
+  </div>
+
+  <div class="wrap reveal" style="margin-top:34px">
+    <div class="grid g2" style="align-items:start">
+      <div class="card">
+        <h3 style="color:var(--ink-soft)">La pregunta funcional</h3>
+        <p style="margin:0">¿Para qué sirve la conciencia? Integración flexible, planificación,
+          autorrepresentación, deliberación. Hay varias funciones propuestas, y es razonable
+          buscarlas: si la experiencia fuera causalmente irrelevante, sería difícil explicar
+          que la selección natural la conservara.</p>
+      </div>
+      <div class="card" style="border-color:var(--gold)">
+        <h3>La pregunta ontológica</h3>
+        <p style="margin:0">¿Por qué existe experiencia subjetiva en absoluto? Aun descubriendo
+          mañana el papel adaptativo exacto de la conciencia, seguiría abierta la otra pregunta:
+          por qué cumplir esa función <em>se siente como algo</em>. Resolver una no resuelve la otra.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:30px">
+    <p class="note" style="text-align:center">Sobre el argumento energético conviene la misma finura.
+      El cerebro es cerca del dos por ciento de la masa corporal y consume alrededor del veinte por
+      ciento del metabolismo en reposo; pero sería incorrecto decir que ese gasto “fabrica conciencia”,
+      porque gran parte sostiene señalización basal y mantenimiento celular. Lo sobrio es esto:
+      la evolución produjo un sistema costosísimo al que la conciencia está íntimamente vinculada,
+      y preguntarse qué papel desempeña es legítimo. La respuesta funcional, cuando llegue,
+      seguirá sin ser la respuesta ontológica.</p>
+  </div>
+</section>
+
+<!-- ============ 7 · DEPENDENCIA ============ -->
+<section id="s7" class="band dark">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">VII</span> El equívoco central</div>
+    <h2 class="narrow">Dependencia no es identidad</h2>
+    <p class="narrow lead" style="color:#cfc8ba">La anestesia hace desaparecer la experiencia.
+      Una lesión altera la personalidad. Una droga modifica la percepción. Una enfermedad
+      neurodegenerativa destruye recuerdos. Todo esto demuestra una dependencia estrechísima
+      entre la vida mental y el cerebro. Ahora bien, hay que distinguir dos afirmaciones.</p>
+
+    <div class="grid g2" style="margin-top:34px">
+      <div class="card">
+        <span class="tag good">Afirmación empírica</span>
+        <h3>“El cerebro es necesario”</h3>
+        <p style="margin:0;color:#e6e0d2">Para la conciencia humana ordinaria, el funcionamiento
+          cerebral es condición necesaria. <strong>Enorme respaldo experimental.</strong>
+          Nadie serio lo discute.</p>
+      </div>
+      <div class="card">
+        <span class="tag bad">Tesis metafísica añadida</span>
+        <h3 style="color:#e98b8b">“La conciencia no es nada más que eso”</h3>
+        <p style="margin:0;color:#d8d1c4">La identidad entre mente y cerebro es una interpretación
+          filosófica de los datos, no un dato. <strong>La dependencia no demuestra identidad.</strong></p>
+      </div>
+    </div>
+
+    <div class="wrap narrow" style="margin-top:34px;padding:0">
+      <div class="card" style="border-style:dashed">
+        <h3>El televisor dañado</h3>
+        <p style="color:#e6e0d2">Si dañás un televisor, la imagen desaparece. Eso demuestra que el
+          televisor es necesario para que esa imagen aparezca en esa pantalla. No demuestra, por sí
+          solo, que la imagen sea idéntica a un transistor.</p>
+        <p class="note" style="margin:0;color:#b9b2a4">Y la honestidad exige la contracara: la analogía
+          tampoco demuestra que el cerebro sea un mero “receptor” de una conciencia externa. Lo que
+          muestra es más limitado y más firme: de la dependencia causal no se sigue automáticamente
+          una teoría completa sobre la naturaleza de aquello que depende.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 · INTENCIONALIDAD ============ -->
+<section id="s8" class="band light">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">VIII</span> El otro misterio de la mente</div>
+    <h2 class="narrow">Pensamientos que apuntan a algo</h2>
+    <p class="narrow lead">Hay un aspecto del problema que suele quedar oculto detrás de los qualia.
+      Nuestros pensamientos no son simplemente acontecimientos. Son pensamientos <em>sobre</em> algo.
+      Pienso en Roma. Recuerdo a mi padre. Espero lo que todavía no ocurrió. Puedo pensar incluso
+      en cosas que no existen. Los filósofos llaman a esta propiedad <strong>intencionalidad</strong>.</p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:14px">
+    <!-- diagram: thought about Rome -->
+    <svg viewBox="0 0 640 220" style="width:100%;height:auto;margin:4px 0 16px">
+      <defs><marker id="arr-i" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto">
+        <path d="M0,0 L9,4.5 L0,9 z" fill="#a9842a"/></marker></defs>
+      <!-- head -->
+      <path d="M120 170 c-40 0 -64 -32 -60 -66 c4 -36 34 -60 68 -58 c34 2 58 26 60 58 c1 14 -3 22 6 34 l10 14 l-18 4 l0 14 l-30 0 l-4 -0"
+        fill="#fbf5e7" stroke="#7a2230" stroke-width="1.8" transform="translate(10,6)"/>
+      <!-- neural pattern inside -->
+      <g stroke="#7a2230" stroke-width="1.1" fill="none" opacity=".8" transform="translate(10,6)">
+        <path d="M95 90 L120 70 L145 95 L118 115 Z"/>
+        <circle cx="95" cy="90" r="4" fill="#7a2230"/><circle cx="120" cy="70" r="4" fill="#7a2230"/>
+        <circle cx="145" cy="95" r="4" fill="#7a2230"/><circle cx="118" cy="115" r="4" fill="#7a2230"/>
+      </g>
+      <text x="130" y="205" text-anchor="middle" font-family="Cinzel" font-size="12" fill="#574a37" letter-spacing="1.5">EL PATRÓN, EN EL CRÁNEO</text>
+      <!-- dashed intentional arc -->
+      <path d="M180 80 C 300 -10, 440 -10, 545 70" fill="none" stroke="#a9842a" stroke-width="1.8" stroke-dasharray="6 7" marker-end="url(#arr-i)"/>
+      <text x="366" y="34" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="17" fill="#a9842a">el pensamiento es «sobre»…</text>
+      <!-- Rome: colosseum arches -->
+      <g transform="translate(480,84)" stroke="#7a2230" stroke-width="1.6" fill="#fbf5e7">
+        <path d="M0 86 L0 30 Q60 8 120 30 L120 86 Z"/>
+        <g fill="none">
+          <path d="M14 86 v-30 a12 12 0 0 1 24 0 v30"/>
+          <path d="M50 86 v-34 a12 12 0 0 1 24 0 v34"/>
+          <path d="M86 86 v-30 a12 12 0 0 1 24 0 v30"/>
+        </g>
+      </g>
+      <text x="540" y="205" text-anchor="middle" font-family="Cinzel" font-size="12" fill="#574a37" letter-spacing="1.5">ROMA, A MILES DE KM</text>
+    </svg>
+    <p>Una descarga neuronal, considerada como puro acontecimiento físico, tiene duración, intensidad,
+      localización, relaciones causales. El patrón ocurre dentro del cráneo; Roma puede estar a miles
+      de kilómetros. Y sin embargo el pensamiento es sobre Roma. ¿En qué consiste, físicamente,
+      ese “estar referido a”?</p>
+    <p>Existen teorías naturalistas sofisticadas que intentan explicar la representación mediante
+      relaciones causales, evolutivas o informacionales. La pregunta de fondo permanece: una
+      descripción causal completa, ¿equivale realmente al significado comprendido? La mente humana
+      no solo procesa símbolos. <strong>Reconoce que significan algo.</strong> Y con los conceptos
+      abstractos la distancia se agranda: verdad, justicia, número, deber, infinito.</p>
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card"><h3 style="font-size:1.05rem">Una neurona no es verdadera ni falsa</h3>
+        <p style="margin:0;font-size:1rem">Dispara o no dispara. Una reacción química no comete
+          falacias; simplemente ocurre. Pero un pensamiento sí puede ser verdadero o falso,
+          y un razonamiento válido o inválido. Esa dimensión normativa también pide explicación.</p></div>
+      <div class="card"><h3 style="font-size:1.05rem">La sinfonía y el osciloscopio</h3>
+        <p style="margin:0;font-size:1rem">Explicar el enamoramiento por la oxitocina y la dopamina,
+          y concluir que el amor “no es más que” eso, es como medir una sinfonía con un osciloscopio
+          y concluir que la música es solo frecuencias. La onda es condición del sonido.
+          No agota la melodía, ni la belleza, ni la promesa.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9 · MÉTODO Y METAFÍSICA ============ -->
+<section id="s9" class="band tint">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">IX</span> Dónde se esconde el salto</div>
+    <h2 class="narrow">Materialismo metodológico y materialismo metafísico no son lo mismo</h2>
+  </div>
+  <div class="wrap split reveal" style="margin-top:18px">
+    <figure>
+      <div class="plate">
+        <img loading="lazy" alt="Newton, de William Blake: el sabio midiendo con un compás, absorto en su diagrama"
+          src="img/newton-blake.jpg"
+          onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Newton-WilliamBlake.jpg?width=1400'">
+      </div>
+      <figcaption>William Blake · “Newton” (1795 – c. 1805), Tate Britain
+        <span>El compás mide todo lo que un compás puede medir. La riqueza del mundo queda a sus espaldas.</span></figcaption>
+    </figure>
+    <div>
+      <p>La ciencia trabaja, con toda razón, sobre lo observable, medible y reproducible.
+        Para estudiar la conciencia, el neurocientífico busca procesos cerebrales; no busca
+        “el alma” en el laboratorio, porque el alma no es una variable neurofisiológica. Hasta ahí,
+        todo correcto.</p>
+      <div class="grid" style="gap:14px;margin:16px 0">
+        <div class="answer"><p style="margin:0;font-size:1.02rem">“Para estudiar científicamente la
+          conciencia investigaremos sus mecanismos físicos.” <strong>Decisión metodológica
+          razonable.</strong></p></div>
+        <div class="objection" style="font-size:1.02rem">“Solamente existen mecanismos físicos.”
+          <strong>Afirmación metafísica sobre la totalidad de lo real.</strong> Y ya no la hizo
+          la ciencia.</div>
+      </div>
+      <p>El paso de la primera a la segunda no puede justificarse diciendo que “la ciencia solo
+        estudia materia”, porque eso es circular: primero se define el método para lo físicamente
+        medible, y luego se concluye que solo existe lo que ese método mide.</p>
+      <div class="card" style="border-style:dashed;margin-top:6px">
+        <p style="margin:0"><strong>El detector de metales</strong> es eficacísimo para encontrar
+          metal. Que nunca detecte madera no demuestra que la madera no exista. El instrumento
+          no fue diseñado para detectarla.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 · LA CIENCIA PRESUPONE ============ -->
+<section id="s10" class="band dark">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">X</span> La ironía final</div>
+    <h2 class="narrow">Toda ciencia presupone un sujeto consciente</h2>
+  </div>
+  <div class="wrap split rev reveal" style="margin-top:18px">
+    <div>
+      <p class="lead" style="color:#d8d1c4">El materialismo quiere construir una explicación completa
+        de la realidad objetiva. Pero toda ciencia presupone sujetos conscientes capaces de conocerla.</p>
+      <p>Una ecuación no se comprende a sí misma. Un microscopio no interpreta lo que muestra.
+        Los fotones no deciden si una hipótesis es verdadera. Hace falta alguien que observe,
+        compare, abstraiga, juzgue y reconozca la verdad. Incluso cuando un científico estudia
+        un cerebro, hay antes una conciencia que mira instrumentos, entiende conceptos y
+        formula hipótesis.</p>
+      <div class="answer"><p style="margin:0">Una filosofía que explica al sujeto cognoscente solo
+        mediante procesos físico-químicos debe responder algo más: cómo surgen las categorías
+        normativas de <em>verdadero</em>, <em>falso</em>, <em>válido</em> e <em>irracional</em>
+        a partir de procesos que, físicamente considerados, simplemente ocurren.
+        <strong>El materialismo corre el riesgo de explicarlo todo, excepto al que explica.</strong></p></div>
+    </div>
+    <figure>
+      <div class="plate">
+        <img loading="lazy" alt="El astrónomo, de Johannes Vermeer"
+          src="img/astronomo.jpg"
+          onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Johannes%20Vermeer%20-%20The%20Astronomer%20-%20WGA24685.jpg?width=1200'">
+      </div>
+      <figcaption>Johannes Vermeer · “El astrónomo” (1668), Museo del Louvre
+        <span>Los astros no se estudian a sí mismos. Hace falta una luz que entienda.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 11 · HILEMORFISMO ============ -->
+<section id="s11" class="band light">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">XI</span> La respuesta clásica</div>
+    <h2 class="narrow">Ni fantasma en la máquina, ni máquina sin nadie</h2>
+    <p class="narrow lead">Cuando el materialismo muestra sus límites, muchos imaginan que la única
+      alternativa es el dualismo cartesiano: un espíritu alojado dentro de un cuerpo, como un piloto
+      en su nave. La tradición aristotélico-tomista responde otra cosa, más honda y más unida.</p>
+  </div>
+
+  <div class="wrap reveal" style="margin-top:30px">
+    <div class="grid g3" style="align-items:start">
+      <div class="card">
+        <span class="tag bad">Extremo 1 · Cartesio</span>
+        <h3 style="font-size:1.05rem">El fantasma en la máquina</h3>
+        <p style="margin:0;font-size:1rem">Dos sustancias completas, unidas casi por accidente.
+          El cuerpo queda degradado a vehículo; la persona, partida en dos.</p>
+      </div>
+      <div class="card">
+        <span class="tag bad">Extremo 2 · Reduccionismo</span>
+        <h3 style="font-size:1.05rem">La máquina sin nadie</h3>
+        <p style="margin:0;font-size:1rem">Solo partículas organizadas. El mundo interior queda
+          sin explicar, o negado, junto con el sentido, el deber y la verdad.</p>
+      </div>
+      <div class="card" style="border-color:var(--gold)">
+        <span class="tag good">La vía clásica · Hilemorfismo</span>
+        <h3 style="font-size:1.05rem">Una sola sustancia humana</h3>
+        <p style="margin:0;font-size:1rem">Cuerpo y alma no son dos cosas yuxtapuestas.
+          El alma es la <em>forma</em> del cuerpo, su principio vital y organizador.
+          El hombre es una unidad.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:40px">
+    <!-- diagram: seal and wax -->
+    <svg viewBox="0 0 640 240" style="width:100%;height:auto;margin:0 0 16px">
+      <!-- seal handle -->
+      <g transform="translate(150,10)">
+        <path d="M60 0 c14 0 22 8 22 20 c0 10 -6 14 -6 24 l0 10 l-32 0 l0 -10 c0 -10 -6 -14 -6 -24 c0 -12 8 -20 22 -20 z"
+          fill="#ece1c8" stroke="#7a2230" stroke-width="1.6"/>
+        <rect x="30" y="54" width="60" height="14" rx="4" fill="#ece1c8" stroke="#7a2230" stroke-width="1.6"/>
+        <text x="60" y="92" text-anchor="middle" font-family="Cinzel" font-size="12" fill="#574a37" letter-spacing="1.5">EL SELLO</text>
+      </g>
+      <!-- arrow down -->
+      <g stroke="#a9842a" stroke-width="1.8" fill="none">
+        <path d="M320 60 v60" stroke-dasharray="5 6"/>
+        <path d="M312 112 l8 12 l8 -12" fill="none"/>
+      </g>
+      <text x="320" y="50" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="17" fill="#a9842a">la figura no es una cosa «dentro» de la cera</text>
+      <!-- wax with rosette imprint -->
+      <g transform="translate(390,60)">
+        <ellipse cx="90" cy="80" rx="96" ry="58" fill="#fbf5e7" stroke="#7a2230" stroke-width="1.8"/>
+        <g fill="none" stroke="#a9842a" stroke-width="1.2" opacity=".9">
+          <circle cx="90" cy="80" r="34"/>
+          <circle cx="90" cy="56" r="11"/><circle cx="90" cy="104" r="11"/>
+          <circle cx="66" cy="80" r="11"/><circle cx="114" cy="80" r="11"/>
+          <circle cx="73" cy="63" r="11"/><circle cx="107" cy="63" r="11"/>
+          <circle cx="73" cy="97" r="11"/><circle cx="107" cy="97" r="11"/>
+          <circle cx="90" cy="80" r="4" fill="#a9842a" stroke="none"/>
+        </g>
+        <text x="90" y="168" text-anchor="middle" font-family="Cinzel" font-size="12" fill="#574a37" letter-spacing="1.5">LA CERA FIGURADA · UNA SOLA COSA</text>
+      </g>
+      <text x="150" y="210" text-anchor="middle" font-family="EB Garamond" font-style="italic" font-size="14" fill="#574a37">materia y forma:</text>
+      <text x="150" y="228" text-anchor="middle" font-family="EB Garamond" font-style="italic" font-size="14" fill="#574a37">dos principios, no dos cosas</text>
+    </svg>
+    <p>Aristóteles enseña que el alma es «el acto primero de un cuerpo natural que tiene la vida
+      en potencia», y añade que preguntarse si el alma y el cuerpo son una sola cosa es como
+      preguntarse si lo son la cera y la figura impresa en ella
+      <span class="note">(De anima, II, 1)</span>. Santo Tomás recoge y profundiza esa doctrina:
+      el alma intelectiva es <em>forma</em> del cuerpo, no un huésped
+      <span class="note">(Suma Teológica, I, q. 76, a. 1)</span>. Y la Iglesia la hace suya:</p>
+    <div class="quotecard" style="margin:18px 0">La unidad del alma y del cuerpo es tan profunda
+      que se debe considerar al alma como la “forma” del cuerpo; es decir, gracias al alma
+      espiritual, el cuerpo, constituido de materia, es un cuerpo humano y viviente.
+      <span class="who">Catecismo de la Iglesia Católica, n. 365</span></div>
+    <p>Por eso esta visión evita los dos extremos. El cuerpo no es un accesorio de la persona:
+      nuestra percepción necesita órganos, nuestra memoria sensible necesita estructuras cerebrales,
+      nuestras emociones están hondamente tejidas con la carne. Y a la vez la persona no es una
+      colección de partículas: la inteligencia realiza operaciones de alcance universal y abstracto
+      que, en esta tradición, no se consideran totalmente reducibles a lo material.</p>
+    <p class="note" style="text-align:center">Cuanto mejor muestra la neurociencia que dependemos
+      del cuerpo, mejor le da la razón a Aristóteles contra Descartes. Lo que no puede mostrar,
+      porque no es su pregunta, es que la forma se reduzca a la materia que informa.</p>
+  </div>
+</section>
+
+<!-- ============ 12 · HONESTIDAD ============ -->
+<section id="s12" class="band tint">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">XII</span> Honestidad intelectual</div>
+    <h2>Lo que este problema demuestra, y lo que no</h2>
+    <p class="lead">La fuerza de un argumento se mide también por lo que renuncia a afirmar.
+      Conviene decirlo con claridad.</p>
+
+    <div class="grid g2" style="margin-top:26px;align-items:start">
+      <div class="card">
+        <span class="tag bad">Argumento débil · no usarlo</span>
+        <p style="margin:0;font-size:1.02rem">“La ciencia todavía no explicó la conciencia,
+          por lo tanto existe un alma inmaterial.” Eso es un <em>Dios de los huecos</em>:
+          cada avance científico lo achicaría. La brecha que hoy vemos podría ser, en parte,
+          epistemológica; podría venir una teoría que cambie nuestro concepto de materia.</p>
+      </div>
+      <div class="card" style="border-color:var(--gold)">
+        <span class="tag good">Argumento fuerte · el que vale</span>
+        <p style="margin:0;font-size:1.02rem">Incluso una descripción física y funcional
+          <strong>exhaustiva</strong> parece dejar conceptualmente abierta la pregunta de por qué
+          existe experiencia subjetiva. No estamos ante una laguna empírica más, sino ante una
+          posible diferencia entre <em>tipos</em> de explicación: tercera persona y primera persona.</p>
+      </div>
+    </div>
+
+    <div class="answer" style="margin-top:30px">
+      <p style="margin:0">La conclusión sobria es esta. La neurociencia demuestra, cada vez mejor,
+        que cerebro y conciencia están profundamente relacionados. Lo que nadie ha demostrado es que
+        la mente <em>no sea más que</em> materia. <strong>Esa reducción no es un resultado de la
+        neurociencia; es una interpretación filosófica de sus resultados.</strong> Importante,
+        defendida por pensadores serios, pero interpretación al fin. Y mientras el problema difícil
+        siga abierto, presentarla como ciencia demostrada es, sencillamente, no decir la verdad.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 13 · BOTIQUÍN ============ -->
+<section id="s13" class="band dark">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">XIII</span> Botiquín de objeciones</div>
+    <h2 class="narrow">Respuestas rápidas a los escapes más comunes</h2>
+  </div>
+  <div class="wrap reveal" style="margin-top:30px">
+    <div class="grid g2">
+      <div class="card"><span class="tag bad">“La conciencia es una ilusión.”</span>
+        <p style="margin:0">Una ilusión ya es una experiencia. Para que algo parezca, tiene que
+          parecerle a alguien. La frase presupone exactamente lo que niega.</p></div>
+      <div class="card"><span class="tag bad">“Es una propiedad emergente.”</span>
+        <p style="margin:0">Puede ser el comienzo de una teoría; no su conclusión. La liquidez
+          emerge de las moléculas y sabemos derivarla de sus propiedades. Nadie ha mostrado cómo
+          derivar un punto de vista en primera persona desde propiedades en tercera. “Emerge”
+          nombra el misterio; no lo resuelve.</p></div>
+      <div class="card"><span class="tag bad">“Con más datos, la neurociencia lo resolverá.”</span>
+        <p style="margin:0">Más datos afinan el mapa de correlaciones. El problema difícil no es
+          la falta de datos sino la diferencia de nivel: por qué hay un territorio subjetivo
+          que corresponde al mapa.</p></div>
+      <div class="card"><span class="tag bad">“La anestesia prueba que sos tu cerebro.”</span>
+        <p style="margin:0">Prueba que el cerebro es condición necesaria de la conciencia ordinaria.
+          Dependencia no es identidad; del daño al televisor no se deduce que la imagen sea
+          un transistor.</p></div>
+      <div class="card"><span class="tag bad">“El amor es solo dopamina.”</span>
+        <p style="margin:0">La química puede ser condición de posibilidad del amor sin agotar lo
+          que el amor significa. Una descripción del mecanismo no reemplaza lo que el mecanismo
+          hace posible.</p></div>
+      <div class="card"><span class="tag bad">“Hablar de alma es anticientífico.”</span>
+        <p style="margin:0">Es extra-metodológico, que es distinto. La ciencia no encuentra el alma
+          como no encuentra la validez lógica ni el deber moral: su método no está hecho para eso.
+          El detector de metales nunca refutará la madera.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14 · FRASES ============ -->
+<section id="s14" class="band tint">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">XIV</span> Para la conversación</div>
+    <h2 class="narrow">Frases que ordenan la charla</h2>
+    <p class="narrow lead">Primero concedé lo que la ciencia realmente muestra. Después señalá
+      el salto. Estas líneas resumen el recorrido.</p>
+  </div>
+  <div class="wrap reveal" style="margin-top:30px">
+    <div class="grid g2">
+      <div class="quotecard">No niego ninguna neurona. Pregunto por qué alguna organización de
+        neuronas va acompañada de un mundo interior. <span class="who">La respuesta central</span></div>
+      <div class="quotecard">Correlación no es explicación, y dependencia no es identidad.
+        <span class="who">Las dos distinciones</span></div>
+      <div class="quotecard">Podés tener el mapa completo del cerebro y falta explicar por qué
+        hay un territorio vivido que le corresponde. <span class="who">Mapa y territorio</span></div>
+      <div class="quotecard">Que la mente sea solo materia no lo demostró la neurociencia;
+        lo interpreta una filosofía que viaja con ella. <span class="who">El salto señalado</span></div>
+      <div class="quotecard">Decir “emergencia” es ponerle nombre al problema, no resolverlo.
+        <span class="who">Sobre la emergencia</span></div>
+      <div class="quotecard">La ciencia explica el mundo en tercera persona. Vos existís en primera.
+        <span class="who">El corazón del asunto</span></div>
+    </div>
+  </div>
+  <div class="wrap narrow reveal" style="margin-top:36px">
+    <h3 style="text-align:center">El molde de respuesta</h3>
+    <div class="cascade" style="margin-top:20px">
+      <div class="step"><div class="w">1 · Concedé</div><div class="t">“Todo lo que la neurociencia descubrió es verdad, y me alegra. La conciencia depende del cerebro.”</div></div>
+      <div class="step"><div class="w">2 · Distinguí</div><div class="t">“Pero una cosa es la correlación y la dependencia, y otra la identidad. Ese paso es filosofía, no dato.”</div></div>
+      <div class="step"><div class="w">3 · Profundizá</div><div class="t">“Aun con la descripción física completa, queda abierta la pregunta: ¿por qué ese proceso se siente desde dentro?”</div></div>
+      <div class="step"><div class="w">4 · Rematá</div><div class="t">“Mientras esa pregunta siga abierta, la reducción de la mente a materia es una interpretación, no un resultado.”</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 15 · CIERRE ============ -->
+<section id="s15" class="band light">
+  <div class="wrap split reveal">
+    <figure>
+      <div class="plate">
+        <img loading="lazy" alt="Magdalena de la llama humeante, de Georges de La Tour"
+          src="img/magdalena-lampara.jpg"
+          onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20de%20La%20Tour%20-%20Magdalen%20with%20the%20Smoking%20Flame%20-%20Google%20Art%20Project.jpg?width=1200'">
+      </div>
+      <figcaption>Georges de La Tour · “Magdalena de la llama humeante” (c. 1640), LACMA
+        <span>Hay una llama sobre la mesa y otra en quien la mira. Solo una de las dos aparece en la física.</span></figcaption>
+    </figure>
+    <div>
+      <div class="eyebrow"><span class="num">XV</span> El cierre</div>
+      <h2 style="font-size:clamp(1.9rem,5vw,3rem)">El pequeño «yo» es filosóficamente gigantesco</h2>
+      <p>Podemos explicar cómo el cerebro recibe la luz, cómo la convierte en señales, cómo clasifica
+        formas, cómo identifica un rostro, cómo lo guarda en la memoria, cómo activa las emociones
+        asociadas y cómo produce las palabras “reconozco a mi madre”. Y después de explicar
+        absolutamente todo eso, queda una pregunta.</p>
+      <p class="lead" style="color:var(--oxblood)"><em>¿Por qué hay alguien viviendo esa experiencia?</em></p>
+      <p>Una persona no procesa el universo, simplemente. <strong>El universo aparece ante ella.</strong>
+        Que exista ese aparecer, esa interioridad, ese darse cuenta, sigue siendo una de las
+        dificultades más profundas que cualquier visión exclusivamente material de la realidad
+        debe enfrentar.</p>
+      <p>La fe no tapa esa pregunta; la esperaba. Desde la primera página de la Escritura,
+        el hombre no es solo polvo organizado.</p>
+      <div class="sc">
+        <p>Entonces el Señor Dios modeló al hombre con arcilla del suelo y sopló en su nariz
+          un aliento de vida, y el hombre se convirtió en un ser viviente.</p>
+        <span class="sc-ref">Génesis 2, 7</span>
+      </div>
+      <p>Polvo y aliento. Materia y forma. Ni fantasma, ni máquina: una sola criatura, hecha para
+        conocer la verdad y capaz de volverse hacia Aquel que la piensa. San Agustín buscó a Dios
+        por los caminos del mundo exterior y lo encontró en otro sitio, <em>interior intimo meo</em>,
+        más adentro que lo más íntimo suyo <span class="note">(Confesiones, III, 6, 11)</span>.
+        La luz interior de la que hablan estas páginas no se explica a sí misma. Recibe su claridad
+        de otra Luz.</p>
+    </div>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:60px">
+    <div class="rule"><span class="line"></span>
+      <svg viewBox="0 0 24 24" fill="#a9842a"><circle cx="12" cy="12" r="3"/><g stroke="#a9842a" stroke-width="1.2"><path d="M12 1v4M12 19v4M1 12h4M19 12h4M4 4l3 3M17 17l3 3M20 4l-3 3M7 17l-3 3"/></g></svg>
+      <span class="line r"></span></div>
+    <div class="sc" style="margin-top:36px">
+      <p>Te doy gracias porque me hiciste de manera tan admirable; admirables son tus obras,
+        y mi alma lo sabe muy bien.</p>
+      <span class="sc-ref">Salmo 139 (138), 14</span>
+    </div>
+    <p class="pull" style="margin-top:36px">El materialismo puede llegar a explicar casi todo.
+      Excepto que haya alguien a quien explicárselo.</p>
+  </div>
+</section>
+
+<footer>
+  <svg class="rosette" viewBox="0 0 100 100" fill="none" stroke="#d3ad4e" stroke-width="1">
+    <circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="6" fill="#d3ad4e" stroke="none"/>
+    <g opacity=".8"><circle cx="50" cy="20" r="14"/><circle cx="50" cy="80" r="14"/><circle cx="20" cy="50" r="14"/><circle cx="80" cy="50" r="14"/></g>
+  </svg>
+  <p class="big">“Era la luz verdadera, que ilumina a todo hombre.” <br>
+    <span style="font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;font-family:'Cinzel',serif;color:#a8997d">Juan 1, 9</span></p>
+  <p>Guía visual sobre el problema difícil de la conciencia y la respuesta aristotélico-tomista · para estudiar y compartir.<br>
+  Obras de dominio público (Rembrandt, Friedrich, Blake, Vermeer, La Tour · vía Wikimedia Commons).</p>
+  <p style="margin-top:6px;font-size:.82rem;color:#7f7a70">Ad maiorem Dei gloriam.</p>
+</footer>
+
+<script>
+  // reading progress
+  const bar=document.getElementById('progress');
+  addEventListener('scroll',()=>{const h=document.documentElement;
+    const p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;bar.style.width=p+'%';});
+
+  // reveal on scroll
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // starfield
+  const c=document.getElementById('stars'),x=c.getContext('2d');
+  let w,hh,stars;
+  function init(){w=c.width=innerWidth;hh=c.height=Math.max(innerHeight,600);
+    stars=Array.from({length:Math.min(220,Math.floor(w/6))},()=>({
+      x:Math.random()*w,y:Math.random()*hh,r:Math.random()*1.4+.2,
+      a:Math.random(),s:Math.random()*.018+.004}));}
+  function draw(){x.clearRect(0,0,w,hh);
+    for(const st of stars){st.a+=st.s;const o=.35+Math.abs(Math.sin(st.a))*.65;
+      x.beginPath();x.arc(st.x,st.y,st.r,0,7);
+      x.fillStyle='rgba(231,224,255,'+o+')';x.fill();}
+    requestAnimationFrame(draw);}
+  init();draw();addEventListener('resize',init);
+</script>
+</body>
+</html>
