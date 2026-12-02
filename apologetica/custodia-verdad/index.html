@@ -1,0 +1,1973 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Quién custodia la verdad revelada? · Lumen Fidei</title>
+<meta name="description" content="Apologética y meditación sobre la autoridad que Cristo dejó a su Iglesia para custodiar, enseñar y juzgar la verdad revelada. 1 Timoteo 3, 15; Hechos 15; canon 751; Dei Verbum 10.">
+<meta name="theme-color" content="#0a0d1d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/perugino-llaves.jpg" imagesrcset="img/perugino-llaves-960.jpg 960w, img/perugino-llaves.jpg 1920w" imagesizes="100vw">
+<style>
+  :root{
+    --ink:#211b12;
+    --ink-soft:#574a37;
+    --parchment:#f4ecda;
+    --parchment-2:#ece1c8;
+    --card:#fbf5e7;
+    --gold:#a9842a;
+    --gold-ink:#7f621a;
+    --gold-bright:#d3ad4e;
+    --gold-pale:#e7d39a;
+    --oxblood:#7a2230;
+    --oxblood-deep:#581621;
+    --cosmos:#0a0d1d;
+    --cosmos-2:#121833;
+    --cosmos-3:#1b2347;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:24px}
+  body{
+    background:var(--parchment);
+    color:var(--ink);
+    font-family:'EB Garamond',serif;
+    font-size:20px;
+    line-height:1.72;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  @media(max-width:600px){body{font-size:18.5px}}
+
+  /* ---------- progress bar ---------- */
+  #progress{position:fixed;top:0;left:0;height:4px;width:0%;
+    background:linear-gradient(90deg,var(--gold),var(--gold-bright));
+    z-index:999;box-shadow:0 0 8px rgba(211,173,78,.6)}
+
+  /* ---------- typography ---------- */
+  h1,h2,h3,.eyebrow{font-family:'Cinzel',serif}
+  .display{font-family:'Cormorant Garamond',serif}
+  p{margin:0 0 1.1em}
+  .lead{font-size:1.28rem;line-height:1.7}
+  em{color:var(--oxblood);font-style:italic}
+  strong{font-weight:600;color:var(--ink)}
+  a{color:var(--oxblood)}
+  :focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px;border-radius:2px}
+
+  /* ---------- layout ---------- */
+  section{position:relative}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+  .narrow{max-width:760px}
+  @media(max-width:600px){.wrap{padding:0 16px}}
+
+  .eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--gold-ink);font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+  .eyebrow .num{font-family:'Cinzel',serif;color:var(--oxblood)}
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold);opacity:.7}
+
+  h2{font-size:clamp(2rem,5.2vw,3.2rem);font-weight:600;line-height:1.08;
+    letter-spacing:.01em;margin-bottom:.45em;color:var(--ink)}
+  h3{font-size:1.12rem;letter-spacing:.06em;color:var(--oxblood);margin-bottom:.4em}
+
+  /* ---------- bands ---------- */
+  .band{padding:96px 0}
+  @media(max-width:600px){.band{padding:72px 0}}
+  .band.light{background:var(--parchment)}
+  .band.tint{background:
+      radial-gradient(1200px 500px at 80% -10%,rgba(169,132,42,.10),transparent 60%),
+      var(--parchment-2)}
+  .band.dark{background:
+      radial-gradient(900px 600px at 15% 0%,rgba(60,75,150,.35),transparent 55%),
+      radial-gradient(700px 500px at 90% 100%,rgba(122,34,48,.28),transparent 60%),
+      linear-gradient(180deg,var(--cosmos),#0c1124 60%,var(--cosmos));
+    color:#e9e4d6}
+  .band.dark h2{color:#f6f0e2}
+  .band.dark h3{color:var(--gold-bright)}
+  .band.dark strong{color:#fff}
+  .band.dark em{color:var(--gold-pale)}
+  .band.dark a{color:var(--gold-pale)}
+  .band.dark .eyebrow{color:var(--gold-bright)}
+  .band.dark .eyebrow::before{background:var(--gold-bright)}
+  .band.dark .eyebrow .num{color:#e7c97a}
+  .band.light::after,.band.tint::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E")}
+  .band > .wrap{position:relative;z-index:1}
+
+  /* ---------- hero (portada con pintura) ---------- */
+  .hero{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;justify-content:center;
+    text-align:center;color:#f3edde;overflow:hidden;position:relative;background:#07080f}
+  .hero .cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;
+    filter:saturate(.92) brightness(.92);transform:scale(1.04);animation:drift 40s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:scale(1.1) translateY(-1.5%)}}
+  .hero::before{content:"";position:absolute;inset:0;z-index:1;
+    background:
+      radial-gradient(ellipse 62% 44% at 50% 56%,rgba(7,9,20,.74),transparent 80%),
+      linear-gradient(180deg,rgba(7,9,20,.78) 0%,rgba(7,9,20,.32) 24%,rgba(7,9,20,.48) 44%,rgba(7,9,20,.88) 70%,#070914 100%),
+      radial-gradient(900px 500px at 50% 100%,rgba(58,22,34,.45),transparent 70%)}
+  .hero .wrap{position:relative;z-index:2;padding-bottom:110px;padding-top:120px}
+  .hero .rosette{margin:0 auto 22px;width:74px;height:74px;animation:spin 90s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .hero .kicker{font-family:'Cinzel',serif;letter-spacing:.4em;text-transform:uppercase;
+    font-size:.72rem;color:var(--gold-pale);margin-bottom:22px;text-shadow:0 1px 3px #000,0 0 18px rgba(0,0,0,.9)}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;
+    font-size:clamp(2.6rem,8.4vw,6rem);line-height:.98;letter-spacing:.005em;
+    text-shadow:0 2px 30px rgba(0,0,0,.85)}
+  .hero h1 .small{display:block;font-size:.4em;letter-spacing:.04em;color:var(--gold-pale);margin-top:.5em;font-weight:500;font-style:italic}
+  .hero .sub{max-width:640px;margin:26px auto 0;font-size:1.16rem;color:#e0d9cb;line-height:1.7;text-shadow:0 1px 12px rgba(0,0,0,.9)}
+  .hero .lat{font-family:'Cormorant Garamond',serif;font-style:italic;
+    color:var(--gold-pale);font-size:1.2rem;margin-top:26px;text-shadow:0 1px 12px rgba(0,0,0,.9)}
+  .hero .lat .tr{display:block;font-family:'Cinzel',serif;font-style:normal;font-size:.6rem;
+    letter-spacing:.26em;text-transform:uppercase;color:#c4bcaa;margin-top:8px}
+  .hero .credit{position:absolute;right:18px;top:22px;z-index:3;font-family:'Cinzel',serif;
+    font-size:.54rem;letter-spacing:.16em;text-transform:uppercase;color:#a99f8a;text-align:right;max-width:60%}
+  .hero .credit a{color:#c9bd9c}
+  .hero .scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);
+    z-index:3;color:var(--gold-bright);font-family:'Cinzel',serif;font-size:.62rem;
+    letter-spacing:.3em;text-transform:uppercase;opacity:.85;animation:bob 2.4s ease-in-out infinite;white-space:nowrap}
+  @keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+  @media(max-width:600px){
+    .hero .credit{left:auto;right:14px;top:58px;max-width:70%;font-size:.5rem}
+    .hero .wrap{padding-bottom:120px}
+  }
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- ornamental divider ---------- */
+  .rule{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 auto;max-width:340px}
+  .rule .line{height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+  .rule .line.r{background:linear-gradient(90deg,var(--gold),transparent)}
+  .rule svg{width:26px;height:26px;flex:none}
+  .orn{text-align:center;color:var(--gold);letter-spacing:1.2em;font-size:.8rem;margin:42px 0 38px;padding-left:1.2em}
+  .band.dark .orn{color:var(--gold-bright)}
+
+  /* ---------- drop cap ---------- */
+  .dropcap::first-letter{font-family:'Cormorant Garamond',serif;float:left;
+    font-size:4.6rem;line-height:.78;padding:6px 14px 0 0;color:var(--oxblood);font-weight:600}
+  .band.dark .dropcap::first-letter{color:var(--gold-bright)}
+
+  /* ---------- cards ---------- */
+  .card{background:var(--card);border:1px solid rgba(169,132,42,.32);
+    border-radius:4px;padding:24px 26px;
+    box-shadow:0 18px 40px -28px rgba(33,27,18,.55);position:relative}
+  .band.dark .card{background:rgba(255,255,255,.04);border-color:rgba(211,173,78,.28);
+    box-shadow:0 18px 50px -30px rgba(0,0,0,.7);color:#e9e4d6}
+  .grid{display:grid;gap:22px}
+  @media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+  .tag{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;
+    display:inline-block;margin-bottom:8px;font-weight:600}
+  .tag.good{color:var(--gold-ink)}
+  .tag.bad{color:var(--oxblood)}
+  .band.dark .tag.good{color:var(--gold-bright)}
+
+  /* ---------- lectio ---------- */
+  .lectio{background:var(--card);border:1px solid rgba(169,132,42,.4);
+    outline:1px solid rgba(169,132,42,.18);outline-offset:6px;border-radius:3px;
+    padding:48px 46px 38px;margin:38px 2px 0;position:relative;
+    box-shadow:0 24px 55px -34px rgba(33,27,18,.55)}
+  .lectio::before{content:"✝";position:absolute;top:-17px;left:50%;transform:translateX(-50%);
+    background:var(--card);padding:0 14px;color:var(--oxblood);font-size:1.1rem;line-height:1}
+  .lectio p{font-family:'Cormorant Garamond',serif;font-style:italic;
+    font-size:1.34rem;line-height:1.62;color:var(--ink);margin:0 0 1em}
+  .lectio p:first-of-type::first-letter{font-family:'Cormorant Garamond',serif;float:left;
+    font-size:4.2rem;line-height:.8;padding:6px 12px 0 0;color:var(--oxblood);font-weight:600;font-style:normal}
+  .lectio .vnum{font-family:'Cinzel',serif;font-style:normal;font-size:.56rem;
+    color:var(--gold-ink);vertical-align:super;letter-spacing:.05em;margin:0 3px 0 2px;font-weight:600}
+  .lectio .ref{font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.26em;
+    text-transform:uppercase;color:var(--gold-ink);text-align:center;margin-top:26px;font-weight:600}
+  .lectio .ref::before{content:"✦";margin-right:12px;font-size:.58rem}
+  .lectio .hymn{padding-left:1.2em;border-left:1px solid rgba(169,132,42,.35)}
+  @media(max-width:600px){.lectio{padding:36px 20px 30px}.lectio p{font-size:1.16rem}}
+
+  /* ---------- cita bíblica ---------- */
+  .sc{border-left:3px solid var(--gold);background:rgba(169,132,42,.08);
+    border-radius:0 4px 4px 0;padding:20px 26px 16px;margin:28px 0}
+  .sc p{font-family:'Cormorant Garamond',serif;font-style:italic;
+    font-size:1.26rem;line-height:1.45;color:var(--ink);margin:0}
+  .sc p + p{margin-top:.6em}
+  .sc-ref{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--gold-ink);margin-top:10px;font-weight:600;display:block}
+  .band.dark .sc{background:rgba(211,173,78,.10);border-color:var(--gold-bright)}
+  .band.dark .sc p{color:#f0e9da}
+  .band.dark .sc-ref{color:var(--gold-bright)}
+  .sc.big{text-align:center;border-left:none;border-top:1px solid rgba(169,132,42,.45);border-bottom:1px solid rgba(169,132,42,.45);
+    background:transparent;border-radius:0;padding:30px 10px}
+  .sc.big p{font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1.3}
+
+  /* ---------- caja teológica ---------- */
+  .tb{background:rgba(122,34,48,.06);border:1px solid rgba(122,34,48,.22);
+    border-top:3px solid var(--oxblood);border-radius:0 0 4px 4px;padding:24px 28px;margin:30px 0}
+  .tbt{font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--oxblood);font-weight:600;margin-bottom:10px}
+  .tbt::before{content:"✝";margin-right:10px}
+  .tb p{font-size:1rem;color:var(--ink)}
+  .tb p:last-child{margin-bottom:0}
+  .band.dark .tb{background:rgba(122,34,48,.18);border-color:rgba(198,102,102,.35);border-top-color:#c66}
+  .band.dark .tbt{color:#e0a0a0}
+  .band.dark .tb p{color:#e9e4d6}
+
+  .chapsub{font-family:'Cormorant Garamond',serif;font-style:italic;
+    font-size:1.3rem;color:var(--ink-soft);margin:-4px 0 26px}
+  .band.dark .chapsub{color:#cfc8ba}
+
+  /* ---------- citas ---------- */
+  .pull{font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,4.2vw,2.5rem);
+    line-height:1.2;font-weight:500;font-style:italic;text-align:center;color:var(--ink)}
+  .band.dark .pull{color:#f4eddd}
+  .pull .by{display:block;font-family:'Cinzel',serif;font-style:normal;font-size:.66rem;
+    letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink);margin-top:18px}
+  .band.dark .pull .by{color:var(--gold-bright)}
+  .quotecard{background:var(--card);border:1px solid rgba(169,132,42,.3);border-radius:4px;
+    padding:26px 28px 22px;font-family:'Cormorant Garamond',serif;font-size:1.36rem;
+    font-style:italic;line-height:1.4;position:relative;color:var(--ink);margin:30px 0}
+  .quotecard::before{content:"\201C";position:absolute;top:-6px;left:14px;
+    font-size:4rem;color:var(--gold);opacity:.35;font-family:'Cormorant Garamond',serif}
+  .quotecard .who{display:block;font-family:'Cinzel',serif;font-style:normal;
+    font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);margin-top:14px;line-height:1.7}
+  .band.dark .quotecard{background:rgba(255,255,255,.05);border-color:rgba(211,173,78,.3);color:#efe8d8}
+  .band.dark .quotecard .who{color:var(--gold-bright)}
+  .quotecard .lat{display:block;font-size:.95rem;color:var(--ink-soft);margin-top:10px}
+  .band.dark .quotecard .lat{color:#bdb5a5}
+
+  /* ---------- figuras ---------- */
+  figure{margin:0}
+  .plate{background:#0c0f1f;border:1px solid rgba(211,173,78,.35);padding:10px;
+    border-radius:3px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+  .plate img{display:block;width:100%;height:auto;border-radius:2px}
+  figcaption{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--gold-ink);margin-top:12px;text-align:center;line-height:1.6}
+  .band.dark figcaption{color:var(--gold-bright)}
+  figcaption span{display:block;font-family:'EB Garamond',serif;text-transform:none;font-style:italic;
+    letter-spacing:0;font-size:.95rem;color:var(--ink-soft);margin-top:4px}
+  .band.dark figcaption span{color:#cfc8ba}
+  .split{display:grid;gap:40px;align-items:center}
+  @media(min-width:880px){.split{grid-template-columns:.9fr 1.1fr}.split.rev{grid-template-columns:1.1fr .9fr}}
+  .wide-fig{margin:46px auto 0;max-width:980px}
+
+  /* ---------- índice ---------- */
+  .toc{background:var(--card);border:1px solid rgba(169,132,42,.3);border-radius:6px;
+    padding:34px 30px;box-shadow:0 20px 50px -34px rgba(33,27,18,.5)}
+  .toc h3{text-align:center;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:16px}
+  .toc ol{list-style:none;counter-reset:t;display:grid;gap:2px}
+  @media(min-width:680px){.toc ol{grid-template-columns:1fr 1fr;column-gap:34px}}
+  .toc li{counter-increment:t;border-bottom:1px dotted rgba(169,132,42,.4)}
+  .toc a{display:flex;gap:14px;align-items:baseline;padding:11px 4px;text-decoration:none;
+    color:var(--ink);transition:.25s;font-size:1.05rem}
+  .toc a:hover{color:var(--oxblood);padding-left:10px}
+  .toc a::before{content:counter(t,upper-roman) ".";font-family:'Cinzel',serif;
+    color:var(--gold-ink);font-size:.82rem;min-width:40px;font-weight:600}
+  .toc .extra a::before{content:"✦";font-size:.7rem}
+  @media(max-width:600px){.toc{padding:26px 18px}}
+
+  /* ---------- índice flotante ---------- */
+  .fab{position:fixed;right:18px;bottom:18px;z-index:998;display:none;align-items:center;gap:8px;
+    font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;
+    color:var(--gold-bright);background:rgba(10,13,29,.86);border:1px solid rgba(211,173,78,.4);
+    padding:10px 14px;border-radius:2px;cursor:pointer;backdrop-filter:blur(8px)}
+  .fab.show{display:inline-flex}
+  @media(max-width:600px){.fab .cur{display:none}.fab{right:12px;bottom:12px}}
+  .fab .cur{max-width:34vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e9e4d6;letter-spacing:.12em}
+  .navpanel{position:fixed;right:18px;bottom:66px;z-index:998;width:min(340px,calc(100vw - 36px));
+    max-height:70vh;overflow:auto;background:rgba(10,13,29,.97);border:1px solid rgba(211,173,78,.35);
+    border-radius:4px;padding:14px 8px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+  .navpanel[hidden]{display:none}
+  .navpanel a{display:block;color:#e9e4d6;text-decoration:none;padding:8px 14px;font-size:1rem;border-radius:2px}
+  .navpanel a:hover,.navpanel a.on{background:rgba(211,173,78,.14);color:var(--gold-pale)}
+  .navpanel a .n{font-family:'Cinzel',serif;color:var(--gold-bright);font-size:.72rem;display:inline-block;min-width:38px}
+
+  /* ---------- notas desplegables ---------- */
+  .fn{font-family:'Cinzel',serif;font-size:.6em;vertical-align:super;line-height:0;
+    color:var(--oxblood);text-decoration:none;font-weight:600;padding:0 2px;cursor:pointer;
+    background:none;border:none}
+  .fn::before{content:"["}.fn::after{content:"]"}
+  .band.dark .fn{color:var(--gold-bright)}
+  .fn-pop{display:block;margin:.6em 0 1.1em;padding:14px 18px;font-size:.92rem;line-height:1.55;
+    background:var(--card);border:1px solid rgba(169,132,42,.35);border-left:3px solid var(--gold);
+    border-radius:0 4px 4px 0;color:var(--ink);animation:fade .35s ease}
+  .band.dark .fn-pop{background:rgba(255,255,255,.06);color:#e9e4d6}
+  .fn-pop .close{float:right;background:none;border:none;color:var(--gold-ink);font-size:1rem;cursor:pointer;margin-left:10px}
+  .band.dark .fn-pop .close{color:var(--gold-bright)}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+  /* ---------- glosario ---------- */
+  .gl{color:inherit;text-decoration:none;border-bottom:1px dotted var(--gold);cursor:help}
+  .gl:hover{color:var(--oxblood);border-bottom-style:solid}
+  .band.dark .gl{border-bottom-color:var(--gold-bright)}
+  .band.dark .gl:hover{color:var(--gold-pale)}
+  #glpop{position:absolute;z-index:1001;max-width:340px;background:#11152b;color:#ece6d8;
+    border:1px solid rgba(211,173,78,.45);border-radius:4px;padding:16px 18px 14px;font-size:.95rem;line-height:1.55;
+    box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+  #glpop[hidden]{display:none}
+  #glpop .t{font-family:'Cinzel',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:6px;display:block}
+  #glpop .more{display:inline-block;margin-top:8px;font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-pale)}
+  @media(max-width:600px){#glpop{position:fixed;left:12px!important;right:12px;bottom:12px;top:auto!important;max-width:none}}
+  .glossary{display:grid;gap:0}
+  @media(min-width:760px){.glossary{grid-template-columns:1fr 1fr;column-gap:34px}}
+  .glossary div{border-bottom:1px dotted rgba(169,132,42,.45);padding:14px 2px;scroll-margin-top:30px}
+  .glossary dt{font-family:'Cinzel',serif;font-size:.82rem;letter-spacing:.08em;color:var(--oxblood);font-weight:600}
+  .glossary dd{font-size:1rem;color:var(--ink);margin-top:4px}
+  .glossary div:target{background:rgba(211,173,78,.16)}
+  .glfilter{width:100%;font:inherit;font-size:1rem;padding:10px 14px;border:1px solid rgba(169,132,42,.45);
+    background:var(--card);color:var(--ink);border-radius:3px;margin:6px 0 18px}
+
+  /* ---------- objeciones ---------- */
+  details.obj{background:var(--card);border:1px solid rgba(169,132,42,.32);border-radius:4px;margin:0 0 18px;
+    box-shadow:0 18px 40px -30px rgba(33,27,18,.5);overflow:hidden}
+  details.obj summary{list-style:none;cursor:pointer;padding:22px 56px 22px 26px;position:relative}
+  details.obj summary::-webkit-details-marker{display:none}
+  details.obj summary::after{content:"+";position:absolute;right:24px;top:50%;transform:translateY(-50%);
+    font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold);transition:transform .3s}
+  details.obj[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+  details.obj .on{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--oxblood);font-weight:600;display:block}
+  details.obj .ot{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:600;font-style:italic;line-height:1.2;display:block;margin-top:4px}
+  details.obj .body{padding:0 26px 24px}
+  .objection{border-left:4px solid var(--oxblood);background:rgba(122,34,48,.07);
+    padding:18px 22px;border-radius:0 4px 4px 0;margin:0 0 22px}
+  .objection p{font-style:italic}
+  .objection p:last-child{margin-bottom:0}
+  .answer{border-left:4px solid var(--gold);background:rgba(169,132,42,.09);
+    padding:18px 22px;border-radius:0 4px 4px 0}
+  .answer p:last-child{margin-bottom:0}
+  @media(max-width:600px){details.obj summary{padding:18px 48px 18px 18px}details.obj .body{padding:0 16px 18px}.objection,.answer{padding:16px}}
+
+  /* ---------- tres planos ---------- */
+  .planes{display:grid;gap:16px;margin:34px 0}
+  @media(min-width:760px){.planes{grid-template-columns:repeat(3,1fr)}}
+  .plane{background:var(--card);border:1px solid rgba(169,132,42,.32);border-radius:4px;padding:22px 22px 18px;position:relative}
+  .plane .q{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);font-weight:600}
+  .plane h3{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;letter-spacing:0;margin:4px 0 8px}
+  .plane p{font-size:.98rem;margin:0;color:var(--ink-soft)}
+  .plane .ex{margin-top:12px;padding-top:10px;border-top:1px dotted rgba(169,132,42,.45);font-size:.92rem;font-style:italic;color:var(--ink)}
+
+  /* ---------- dos pastores ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px 0 22px}
+  .chips button{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;
+    background:transparent;border:1px solid rgba(169,132,42,.5);color:var(--ink-soft);padding:9px 14px;border-radius:2px;cursor:pointer;transition:.2s}
+  .chips button:hover{border-color:var(--oxblood);color:var(--oxblood)}
+  .chips button[aria-selected="true"]{background:var(--oxblood);border-color:var(--oxblood);color:#fbf5e7}
+  .duel{display:grid;gap:18px;align-items:stretch}
+  @media(min-width:760px){.duel{grid-template-columns:1fr auto 1fr}}
+  .duel .pastor{background:var(--card);border:1px solid rgba(169,132,42,.32);border-radius:4px;padding:22px 24px}
+  .duel .pastor .who{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);font-weight:600}
+  .duel .pastor h4{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-style:italic;font-weight:600;line-height:1.25;margin:6px 0 10px;color:var(--ink)}
+  .duel .pastor p{font-size:.98rem;margin:0 0 .6em}
+  .duel .pastor .refs{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.12em;color:var(--oxblood);margin-top:10px}
+  .duel .vs{display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:1.4rem}
+  .duel-note{margin-top:16px;font-size:.95rem;font-style:italic;color:var(--ink-soft);text-align:center}
+  .duel-panel[hidden]{display:none}
+  .js .duel-panel{animation:fade .4s ease}
+  .nojs-h{font-family:'Cinzel',serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oxblood);margin:24px 0 10px}
+  .js .nojs-h{display:none}
+  .question{margin:36px auto 0;max-width:680px;text-align:center;padding:26px 22px;border:1px dashed rgba(122,34,48,.5);border-radius:4px}
+  .question p{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;line-height:1.35;margin:0;color:var(--oxblood)}
+
+  /* ---------- estructuras de autoridad ---------- */
+  .compare{display:grid;gap:26px;margin-top:34px}
+  @media(min-width:900px){.compare{grid-template-columns:1fr 1.25fr}}
+  .cpanel{background:var(--card);border:1px solid rgba(169,132,42,.32);border-radius:4px;padding:24px 22px 20px}
+  .cpanel > h3{text-align:center;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--oxblood);margin-bottom:18px}
+  .node{border:1px solid rgba(169,132,42,.55);background:#fffaf0;border-radius:3px;padding:10px 12px;text-align:center;font-size:.95rem;line-height:1.4;position:relative}
+  .node b{display:block;font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-weight:600;margin-bottom:2px}
+  .node small{display:block;font-size:.82rem;color:var(--ink-soft);font-style:italic}
+  .node.root{background:linear-gradient(180deg,#fff7e2,#f6e9c6);border-color:var(--gold)}
+  .node.mag{border-color:var(--oxblood);background:rgba(122,34,48,.06)}
+  .node.dash{border-style:dashed;background:transparent;color:var(--ink-soft)}
+  .arrow{height:26px;position:relative}
+  .arrow::before{content:"";position:absolute;left:50%;top:2px;bottom:6px;width:1px;background:var(--gold)}
+  .arrow::after{content:"";position:absolute;left:50%;bottom:2px;transform:translateX(-50%);border:5px solid transparent;border-top:6px solid var(--gold);border-bottom:none}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .fan{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  @media(min-width:560px){.fan{grid-template-columns:repeat(3,1fr)}}
+  .fan .node{font-size:.86rem;padding:10px 8px}
+  .fan .node b{font-size:.6rem}
+  .fan .node small{font-size:.78rem}
+  .legend{font-size:.86rem;color:var(--ink-soft);font-style:italic;margin-top:14px;text-align:center}
+  .common{margin-top:10px;border:1px dashed rgba(122,34,48,.55);border-radius:3px;padding:12px;text-align:center;font-size:.9rem;color:var(--oxblood);font-style:italic}
+
+  /* ---------- Concilio de Jerusalén ---------- */
+  .council{margin-top:30px}
+  .cfilters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:22px}
+  .cfilters button{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;
+    background:transparent;border:1px solid rgba(211,173,78,.5);color:#d8d0c0;padding:9px 13px;border-radius:2px;cursor:pointer}
+  .cfilters button[aria-pressed="true"]{background:var(--gold-bright);color:#1a140a;border-color:var(--gold-bright)}
+  .cfilters button .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:middle}
+  .dot.a{background:#e7c97a}.dot.e{background:#9fb6ff}.dot.v{background:#e98b8b}
+  .csteps{list-style:none;position:relative;margin:0;padding:0}
+  .csteps::before{content:"";position:absolute;left:19px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,rgba(211,173,78,.2),rgba(211,173,78,.7),rgba(211,173,78,.2))}
+  .cstep{position:relative;padding:0 0 22px 56px;transition:opacity .35s}
+  .cstep .mk{position:absolute;left:4px;top:2px;width:32px;height:32px;border-radius:50%;
+    background:#11152b;border:1px solid var(--gold-bright);color:var(--gold-bright);font-family:'Cinzel',serif;
+    font-size:.72rem;display:flex;align-items:center;justify-content:center;font-weight:600}
+  .cstep .place{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-bright)}
+  .cstep h4{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-style:italic;font-weight:600;color:#f6f0e2;line-height:1.2;margin:2px 0 6px}
+  .cstep p{font-size:.98rem;color:#d8d0c0;margin:0 0 .4em}
+  .cstep q{font-style:italic;color:#f0e9da}
+  .cstep .ref{font-family:'Cinzel',serif;font-size:.56rem;letter-spacing:.16em;color:#bfb28c;text-transform:uppercase}
+  .cstep .tags{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+  .cstep .tags span{font-family:'Cinzel',serif;font-size:.52rem;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;border-radius:20px;border:1px solid}
+  .tags .a{color:#e7c97a;border-color:rgba(231,201,122,.5)}
+  .tags .e{color:#b7c7ff;border-color:rgba(159,182,255,.5)}
+  .tags .v{color:#f0a3a3;border-color:rgba(233,139,139,.5)}
+  .council.filtering .cstep{opacity:.28}
+  .council.filtering .cstep.hit{opacity:1}
+  .council.filtering .cstep.hit .mk{background:var(--gold-bright);color:#1a140a}
+  .cexplain{margin-top:8px;min-height:3em;font-style:italic;color:#e7dfcf;text-align:center;font-size:1rem}
+
+  /* ---------- escalera de asentimiento ---------- */
+  .ladder{display:grid;gap:10px;margin:30px 0}
+  .rung{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:start;background:var(--card);
+    border:1px solid rgba(169,132,42,.3);border-left:5px solid var(--c,var(--gold));border-radius:3px;padding:16px 18px}
+  .rung .lv{font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);font-weight:600;line-height:1.4}
+  .rung .lv small{display:block;font-family:'EB Garamond',serif;text-transform:none;letter-spacing:0;font-size:.85rem;color:var(--ink-soft);font-weight:400;font-style:italic;margin-top:3px}
+  .rung p{margin:0;font-size:.98rem}
+  .rung p + p{margin-top:.4em}
+  @media(max-width:600px){.rung{grid-template-columns:1fr;gap:6px}}
+
+  /* ---------- reflexión ---------- */
+  .reflect{display:grid;gap:18px;margin-top:26px}
+  .rq{background:var(--card);border:1px solid rgba(169,132,42,.32);border-radius:4px;padding:20px 22px}
+  .rq label{display:block;font-family:'Cormorant Garamond',serif;font-size:1.32rem;font-style:italic;line-height:1.35;color:var(--ink);margin-bottom:10px}
+  .rq textarea{width:100%;min-height:92px;resize:vertical;font:inherit;font-size:1rem;line-height:1.6;
+    padding:12px 14px;border:1px solid rgba(169,132,42,.4);border-radius:3px;background:#fffdf7;color:var(--ink)}
+  .rq textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+  .rq .hint{font-size:.85rem;color:var(--ink-soft);font-style:italic;margin-top:6px}
+  .privacy{font-size:.88rem;color:var(--ink-soft);font-style:italic;text-align:center;margin-top:10px}
+  .privacy button{font:inherit;font-style:normal;font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;
+    background:none;border:1px solid rgba(169,132,42,.5);color:var(--gold-ink);padding:6px 10px;border-radius:2px;cursor:pointer;margin-left:6px}
+
+  .examen{list-style:none;counter-reset:e;margin:20px 0 0}
+  .examen li{counter-increment:e;padding:14px 0 14px 48px;position:relative;border-bottom:1px dotted rgba(211,173,78,.35)}
+  .examen li::before{content:counter(e,lower-roman) ".";position:absolute;left:0;top:14px;font-family:'Cinzel',serif;font-size:.8rem;color:var(--gold-bright)}
+  .examen li:last-child{border-bottom:none}
+
+  /* ---------- oración ---------- */
+  .oratorio{background:
+      radial-gradient(520px 380px at 50% 18%,rgba(211,173,78,.16),transparent 70%),
+      radial-gradient(900px 600px at 50% 120%,rgba(122,34,48,.30),transparent 60%),
+      linear-gradient(180deg,#05060d,#0a0d1d 50%,#05060d);
+    color:#ece6d8;padding:110px 0 100px;text-align:center}
+  .oratorio .flame{width:34px;height:64px;margin:0 auto 26px;position:relative}
+  .oratorio .flame i{position:absolute;left:50%;bottom:14px;width:16px;height:34px;transform:translateX(-50%);
+    background:radial-gradient(ellipse at 50% 70%,#fff4cf 0%,#f3c766 38%,rgba(211,120,40,.55) 70%,transparent 72%);
+    border-radius:50% 50% 45% 45% / 62% 62% 38% 38%;filter:blur(.4px);animation:flick 3.2s ease-in-out infinite}
+  .oratorio .flame::after{content:"";position:absolute;left:50%;bottom:0;width:6px;height:16px;transform:translateX(-50%);background:linear-gradient(#d9cfb8,#8c826e);border-radius:1px}
+  .oratorio .flame::before{content:"";position:absolute;left:50%;top:-10px;width:120px;height:120px;transform:translateX(-50%);
+    background:radial-gradient(circle,rgba(243,199,102,.22),transparent 65%);border-radius:50%}
+  @keyframes flick{0%,100%{transform:translateX(-50%) scaleY(1)}40%{transform:translateX(-52%) scaleY(1.06)}70%{transform:translateX(-48%) scaleY(.96)}}
+  .oratorio .eyebrow{justify-content:center;color:var(--gold-bright)}
+  .oratorio .eyebrow::before{background:var(--gold-bright)}
+  .oratorio .eyebrow::after{content:"";width:34px;height:1px;background:var(--gold-bright);opacity:.7}
+  .oratorio h2{color:#f6f0e2;font-family:'Cormorant Garamond',serif;font-style:italic}
+  .oratorio .invite{color:#bdb5a5;font-style:italic;max-width:560px;margin:0 auto 40px;font-size:1.05rem}
+  .oratorio .stanza{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.42rem;line-height:1.62;
+    color:#efe7d4;max-width:600px;margin:0 auto 1.4em}
+  .oratorio .stanza + .stanza::before{content:"✦";display:block;font-style:normal;font-size:.6rem;color:var(--gold);margin-bottom:1.2em;letter-spacing:0}
+  .oratorio .amen{font-family:'Cinzel',serif;font-size:.86rem;letter-spacing:.5em;text-transform:uppercase;color:var(--gold-bright);margin-top:30px;padding-left:.5em}
+  .oratorio .slow{margin-top:44px;font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;
+    background:none;border:1px solid rgba(211,173,78,.4);color:var(--gold-pale);padding:10px 16px;border-radius:2px;cursor:pointer}
+  .oratorio.slowmode .stanza{opacity:.12;transition:opacity 1.6s ease}
+  .oratorio.slowmode .stanza.lit{opacity:1}
+  @media(max-width:600px){.oratorio .stanza{font-size:1.2rem}}
+
+  /* ---------- referencias ---------- */
+  details.refs{background:var(--card);border:1px solid rgba(169,132,42,.32);border-radius:4px;margin-bottom:14px}
+  details.refs > summary{cursor:pointer;padding:18px 22px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oxblood);font-weight:600}
+  details.refs .inner{padding:0 22px 20px}
+  .notes{list-style:none;counter-reset:n}
+  .notes li{counter-increment:n;position:relative;padding:8px 0 8px 40px;font-size:.95rem;line-height:1.55;border-bottom:1px dotted rgba(169,132,42,.3);scroll-margin-top:30px}
+  .notes li::before{content:counter(n);position:absolute;left:0;top:8px;font-family:'Cinzel',serif;font-size:.72rem;color:var(--gold-ink);font-weight:600}
+  .notes li:target{background:rgba(211,173,78,.16)}
+  .credits{width:100%;border-collapse:collapse;font-size:.92rem}
+  .credits th,.credits td{text-align:left;padding:10px 8px;border-bottom:1px dotted rgba(169,132,42,.4);vertical-align:top}
+  .credits th{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+  @media(max-width:700px){
+    .credits thead{display:none}
+    .credits tr{display:block;padding:10px 0;border-bottom:1px solid rgba(169,132,42,.4)}
+    .credits td{display:block;border:none;padding:3px 0}
+    .credits td::before{content:attr(data-h) " · ";font-family:'Cinzel',serif;font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink)}
+  }
+
+  .note{font-size:.92rem;color:var(--ink-soft);font-style:italic}
+  .band.dark .note{color:#b9b2a4}
+
+  footer{background:linear-gradient(180deg,#0b0f22,#070914);color:#c9c2b6;text-align:center;padding:70px 26px}
+  footer .rosette{width:60px;height:60px;margin:0 auto 22px;opacity:.8}
+  footer p{font-size:.95rem;color:#a39d92;margin:0}
+  footer .big{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;color:#e7d39a;margin-bottom:14px}
+  footer .lat{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:#8a8476;margin-top:18px}
+
+  ::selection{background:var(--gold);color:#1a140a}
+
+  .home-link{position:fixed;top:20px;left:22px;z-index:1000;display:inline-flex;align-items:center;gap:8px;
+    font-family:'Cinzel',serif;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;
+    font-weight:600;text-decoration:none;color:var(--gold-bright);
+    padding:8px 14px;border:1px solid rgba(211,173,78,.35);border-radius:2px;
+    background:rgba(10,13,29,.55);backdrop-filter:blur(8px);
+    transition:color .25s,border-color .25s,background .25s,transform .25s}
+  .home-link:hover{color:#fff;border-color:var(--gold-bright);background:rgba(10,13,29,.85);transform:translateX(-2px)}
+  .home-link svg{width:12px;height:12px}
+  @media(max-width:600px){.home-link{font-size:.58rem;padding:6px 10px;top:14px;left:14px}}
+
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .hero .cover,.hero .rosette,.hero .scroll,.oratorio .flame i{animation:none}
+  }
+  @media print{
+    .home-link,.fab,.navpanel,#progress,.hero .scroll,.chips,.cfilters,.oratorio .slow,.privacy button{display:none!important}
+    .reveal{opacity:1;transform:none}
+    .duel-panel[hidden]{display:block}
+    details{display:block}
+  }
+</style>
+</head>
+<body>
+<div id="progress" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+<a class="home-link" href="../../" title="Volver al inicio">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  Lumen Fidei
+</a>
+
+<!-- ============ PORTADA ============ -->
+<header class="hero">
+  <img class="cover" src="img/perugino-llaves.jpg"
+       srcset="img/perugino-llaves-960.jpg 960w, img/perugino-llaves.jpg 1920w" sizes="100vw"
+       alt="La entrega de las llaves a san Pedro, fresco de Pietro Perugino en la Capilla Sixtina: Cristo entrega las llaves a Pedro arrodillado en una gran plaza, ante los apóstoles y un templo octogonal al fondo.">
+  <div class="wrap">
+    <svg class="rosette" viewBox="0 0 100 100" fill="none" stroke="#d3ad4e" stroke-width="1" aria-hidden="true">
+      <circle cx="50" cy="50" r="46"/>
+      <circle cx="50" cy="50" r="34" opacity=".7"/>
+      <g opacity=".9">
+        <circle cx="50" cy="20" r="14"/><circle cx="50" cy="80" r="14"/>
+        <circle cx="20" cy="50" r="14"/><circle cx="80" cy="50" r="14"/>
+        <circle cx="29" cy="29" r="14"/><circle cx="71" cy="29" r="14"/>
+        <circle cx="29" cy="71" r="14"/><circle cx="71" cy="71" r="14"/>
+      </g>
+      <circle cx="50" cy="50" r="6" fill="#d3ad4e" stroke="none"/>
+    </svg>
+    <div class="kicker">Apologética · Eclesiología</div>
+    <h1 class="display">¿Quién custodia la verdad revelada?
+      <span class="small">la Iglesia, columna y fundamento de la verdad</span>
+    </h1>
+    <p class="sub">Sobre la autoridad que Cristo dejó a su Iglesia para guardar, enseñar
+      y juzgar la fe recibida, y sobre lo que esa autoridad pide a nuestra propia inteligencia.
+      Para leer despacio.</p>
+    <p class="lat">Ecclesia Dei vivi, columna et firmamentum veritatis.
+      <span class="tr">«La Iglesia del Dios vivo, columna y fundamento de la verdad» · 1 Timoteo 3, 15</span></p>
+  </div>
+  <p class="credit">Portada · Pietro Perugino, <i>La entrega de las llaves a san Pedro</i>, 1481-1482, Capilla Sixtina ·
+    <a href="#creditos">dominio público</a></p>
+  <div class="scroll" aria-hidden="true">Desplazá para comenzar</div>
+</header>
+
+<main>
+<!-- ============ LECTIO + ÍNDICE ============ -->
+<section id="lectio" class="band light">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">·</span> Lectio · La Palabra</div>
+    <h2>1 Timoteo 3, 14-16</h2>
+    <p class="chapsub">Antes de pensar conviene escuchar. Leé el pasaje despacio. Pablo escribe a Timoteo,
+      joven pastor de Éfeso, para que sepa cómo conducirse en la casa de Dios.</p>
+    <div class="lectio">
+      <p><span class="vnum">14</span>Te escribo esto con la esperanza de ir pronto a verte;
+        <span class="vnum">15</span>pero si tardo, para que sepas cómo hay que portarse en la casa de Dios,
+        que es la Iglesia del Dios vivo, columna y fundamento de la verdad.</p>
+      <p class="hymn"><span class="vnum">16</span>Y sin duda alguna, grande es el misterio de la piedad.
+        Él ha sido manifestado en la carne,
+        justificado en el Espíritu,
+        visto de los ángeles,
+        proclamado a los gentiles,
+        creído en el mundo,
+        levantado a la gloria.</p>
+      <div class="ref">1 Timoteo 3, 14-16</div>
+    </div>
+    <p class="note" style="margin-top:30px;text-align:center">Estas páginas no añaden nada a la Palabra.
+      Solo la acompañan, como quien sostiene la lámpara mientras otro lee.</p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:50px">
+    <div class="rule" aria-hidden="true"><span class="line"></span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#a9842a" stroke-width="1.4"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="4"/></svg>
+      <span class="line r"></span></div>
+    <nav class="toc" style="margin-top:34px" aria-label="Índice de la entrada">
+      <h3>Índice</h3>
+      <ol>
+        <li><a href="#c1">Unas llaves sobre la plaza</a></li>
+        <li><a href="#c2">La verdad, quien la conoce y quien juzga</a></li>
+        <li><a href="#c3">Dos pastores y una misma Biblia</a></li>
+        <li><a href="#c4">Lo que ocurrió en Jerusalén</a></li>
+        <li><a href="#c5">Lo que la Iglesia llama herejía</a></li>
+        <li><a href="#c6">Cuatro objeciones serias</a></li>
+        <li><a href="#c7">Una verdad que no hemos fabricado</a></li>
+        <li><a href="#c8">Para la vida</a></li>
+        <li><a href="#oracion">Oración</a></li>
+        <li class="extra"><a href="#glosario">Glosario</a></li>
+        <li class="extra"><a href="#referencias">Notas, fuentes y créditos</a></li>
+      </ol>
+    </nav>
+    <p class="note" style="text-align:center;margin-top:18px">Las palabras subrayadas con puntos abren una
+      breve definición. Los números entre corchetes despliegan la fuente.</p>
+  </div>
+</section>
+
+<!-- ============ I · LAS LLAVES ============ -->
+<section id="c1" class="band tint" data-title="Unas llaves sobre la plaza">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">I</span> La pregunta</div>
+    <h2>Unas llaves sobre la plaza</h2>
+    <p class="chapsub">Mateo 16, 13-19 · Isaías 22, 22</p>
+
+    <p class="dropcap">En una pared de la Capilla Sixtina, Pietro Perugino pintó una plaza inmensa,
+      de losas claras que se alejan hasta un templo de cúpula dorada. Delante de todo, Cristo tiende
+      a Pedro una llave de oro, y de la misma mano cuelga otra de plata. Pedro está de rodillas.
+      Los apóstoles miran en silencio, y entre ellos el pintor mezcló rostros de su propio tiempo,
+      hombres de la Roma de 1481, como si la escena no hubiera terminado en Cesarea de Filipo
+      y siguiera ocurriendo delante de quien la contempla.<a class="fn" href="#n1" aria-label="Nota 1">1</a></p>
+
+    <p>En esa misma sala se encierran todavía los cardenales cuando deben elegir al sucesor de Pedro.
+      Las llaves pintadas miran desde lo alto a quienes van a decidir en qué manos se depositan.</p>
+
+    <div class="sc">
+      <p>Y yo a mi vez te digo que tú eres Pedro, y sobre esta piedra edificaré mi Iglesia,
+        y las puertas del Hades no prevalecerán contra ella. A ti te daré las llaves del Reino
+        de los Cielos; y lo que ates en la tierra quedará atado en los cielos, y lo que desates
+        en la tierra quedará desatado en los cielos.</p>
+      <span class="sc-ref">Mateo 16, 18-19</span>
+    </div>
+
+    <p>Un judío del siglo primero no oía en esas palabras una metáfora vaga. Isaías había hablado
+      de Eliaquín, el mayordomo del palacio de David, sobre cuyo hombro el Señor ponía la llave
+      de la casa, de modo que «abrirá, y nadie cerrará; cerrará, y nadie abrirá» (Is 22, 22).
+      Las llaves no hacen al mayordomo dueño de la casa. Lo hacen responsable de ella en nombre del rey.
+      Y el poder de <em>atar y desatar</em>, según enseña el Catecismo, significa la autoridad para
+      absolver los pecados, pronunciar sentencias doctrinales y tomar decisiones disciplinares en
+      la Iglesia.<a class="fn" href="#n2" aria-label="Nota 2">2</a></p>
+
+    <p>Poco después, en el mismo evangelio, esa potestad aparece confiada también a los apóstoles
+      reunidos. Jesús habla del hermano que no escucha la corrección y termina con unas palabras de una
+      gravedad sorprendente. «Si ni a la comunidad hace caso, sea para ti como el gentil y el
+      publicano. Yo os aseguro que todo lo que atéis en la tierra quedará atado en el cielo» (Mt 18, 17-18).
+      La palabra que Mateo emplea para la comunidad es <em>ekklesía</em>, Iglesia.</p>
+
+    <p>Toda esta página gira alrededor de una sola pregunta, y conviene dejarla escrita desde el comienzo,
+      sin apuro, para volver a ella cuantas veces haga falta.</p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:20px">
+    <p class="pull">¿Fundó Cristo una Iglesia con autoridad para enseñar y juzgar
+      vinculantemente en materia de fe?</p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:40px">
+    <p>No se trata de contar denominaciones ni de reprochar a nadie su número. Se trata de algo
+      más hondo, de cómo llega hasta nosotros la verdad que Dios ha revelado, y de quién puede decir,
+      cuando dos discípulos sinceros leen la misma página y se contradicen, cuál de los dos ha
+      entendido mal.</p>
+
+    <div class="tb">
+      <div class="tbt">Antes de seguir, una palabra sobre la caridad</div>
+      <p>Lo que sigue examina una cuestión de principio y no juzga corazones. La Iglesia enseña que
+        quienes nacen hoy en comunidades surgidas de la Reforma y son educados en la fe de Cristo
+        no pueden ser acusados del pecado de la separación, y que, justificados por la fe en el bautismo,
+        son con razón reconocidos como <em>hermanos en el Señor</em>.<a class="fn" href="#n3" aria-label="Nota 3">3</a>
+        Muchos de ellos defienden la Trinidad, la divinidad de Cristo y la autoridad de la Escritura
+        con una fidelidad que avergüenza a más de un católico.</p>
+      <p>Tampoco se sostiene aquí que un protestante sea incapaz de reconocer una herejía o de llegar
+        a una verdad. Puede hacerlo, y a menudo lo hace. La pregunta es otra y más estrecha.
+        ¿Existe, para el conjunto del protestantismo, una autoridad común capaz de resolver de manera
+        vinculante las interpretaciones contradictorias?</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ II · VERDAD, CONOCIMIENTO, AUTORIDAD ============ -->
+<section id="c2" class="band light" data-title="La verdad, quien la conoce y quien juzga">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">II</span> Pensar con orden</div>
+    <h2>La verdad, quien la conoce y quien juzga</h2>
+    <p class="chapsub">Hechos 8, 26-35 · Judas 3 · 2 Pedro 3, 16</p>
+
+    <p class="dropcap">Por el camino que baja de Jerusalén a Gaza avanza un carro. Lo ocupa un alto
+      funcionario de la reina de Etiopía que vuelve de adorar y lee en voz alta al profeta Isaías,
+      el pasaje del cordero llevado al matadero. Felipe corre junto a las ruedas y le pregunta si
+      entiende lo que lee. La respuesta tiene una honestidad que desarma.</p>
+
+    <div class="sc">
+      <p>¿Cómo lo puedo entender si nadie me hace de guía?</p>
+      <span class="sc-ref">Hechos 8, 31</span>
+    </div>
+
+    <p>El etíope tenía el texto sagrado entre las manos y tenía un corazón que buscaba. La gracia ya
+      lo estaba moviendo. Y sin embargo pidió a alguien que subiera al carro. Lucas no presenta ese
+      pedido como una flaqueza, sino como el comienzo de la fe de aquel hombre, que esa misma tarde
+      bajó al agua y fue bautizado.</p>
+
+    <p>Detrás de la escena hay algunas convicciones sencillas que conviene mirar despacio,
+      porque de ellas depende todo lo demás.</p>
+
+    <p>Dios ha hablado. La fe cristiana no es un sentimiento sin contenido ni una
+      búsqueda que nunca encuentra. Tiene objeto. La carta de Judas exhorta a combatir «por la fe
+      que ha sido transmitida a los santos de una vez para siempre» (Jds 3).<a class="fn" href="#n4" aria-label="Nota 4">4</a> Hay cosas que Dios ha
+      revelado y que deben ser creídas porque Él las ha dicho, y esas cosas son verdaderas antes de
+      que nadie las entienda y aunque nadie las entienda.</p>
+
+    <p>Hay además una ley tan antigua como la razón misma. Dos proposiciones contradictorias no pueden
+      ser verdaderas a la vez y en el mismo sentido. Si en la Eucaristía está presente el Cuerpo de
+      Cristo, no es verdad que esté ausente. Si el bautismo regenera, no es verdad que solo simbolice
+      una regeneración ya ocurrida. La caridad puede pedirnos muchas cosas, pero no que llamemos
+      verdadero a lo que se excluye mutuamente.</p>
+
+    <p>Y hay un hecho que constataba ya en el siglo V un monje de la isla de Lérins. La Escritura, por su
+      misma profundidad, no es entendida por todos en un mismo sentido, «de modo que parece que pueden
+      sacarse de ella tantas opiniones como hombres hay».<a class="fn" href="#n5" aria-label="Nota 5">5</a>
+      El Nuevo Testamento lo dice de sí mismo con una franqueza sorprendente. En las cartas de Pablo
+      hay «puntos difíciles de entender, que los ignorantes y los débiles tergiversan» (2 Pe 3, 16).
+      Pocas líneas antes, la misma carta advierte que ninguna profecía de la Escritura «puede interpretarse
+      por cuenta propia», porque no vino por voluntad humana, sino que hombres movidos por el Espíritu Santo
+      hablaron de parte de Dios (2 Pe 1, 20-21).<a class="fn" href="#n6" aria-label="Nota 6">6</a>
+      Lo que nació del Espíritu no se deja leer a solas. Y las divergencias no nacen solo de la ignorancia
+      o de la mala fe. Se dan entre personas sinceras, cultas y orantes.</p>
+  </div>
+
+  <div class="wrap narrow reveal">
+    <div class="quotecard">Como si alguien tomara la hermosa imagen de un rey, hecha con piedras preciosas
+      por un hábil artista, deshiciera la figura del hombre y recompusiera las piedras en forma de un perro
+      o de una zorra, y después dijera que esa es la imagen del rey que hizo el artista.
+      <span class="who">San Ireneo de Lyon · Contra las herejías, I, 8, 1 (paráfrasis fiel)</span></div>
+  </div>
+
+  <div class="wrap narrow reveal">
+    <p>San Ireneo escribió esa imagen hacia el año 180, contra quienes citaban la Escritura con
+      abundancia y le hacían decir lo contrario de lo que decía.<a class="fn" href="#n7" aria-label="Nota 7">7</a> Las piedras son las mismas. No protestan
+      cuando alguien las cambia de lugar. Un texto, por sagrado que sea, no se levanta de la página para
+      decir cuál de dos lectores lo ha entendido. Puede ser norma, y lo es, pero entre quienes discuten
+      sobre su sentido no ejerce por sí mismo la función de árbitro. Hace falta alguien que haya visto
+      el rostro del rey.</p>
+
+    <p>A todo esto se suma un dato que no es una acusación. El protestantismo no posee una autoridad interpretativa
+      que todas sus comunidades reconozcan. Tiene autoridades, y verdaderas, dentro de cada comunión.
+      No tiene una instancia común sobre todas ellas.</p>
+
+    <p>De aquí se sigue la distinción que ordena el resto de la página. Conviene no mezclar tres planos
+      que en la conversación cotidiana suelen confundirse.</p>
+  </div>
+
+  <div class="wrap reveal">
+    <div class="planes" role="list">
+      <div class="plane" role="listitem">
+        <div class="q">¿Qué es?</div>
+        <h3>La verdad</h3>
+        <p>Lo que Dios ha revelado, tal como es, con independencia de quién lo acepte. No depende
+          de votos ni de consensos.</p>
+        <p class="ex">Cristo está realmente presente en la Eucaristía, o no lo está, antes de toda discusión.</p>
+      </div>
+      <div class="plane" role="listitem">
+        <div class="q">¿Quién la alcanza?</div>
+        <h3>El conocimiento</h3>
+        <p>Lo que una persona llega a entender de esa verdad. Puede ser parcial, verdadero en lo
+          que afirma e incompleto en lo que calla.</p>
+        <p class="ex">Un creyente sincero puede conocer mucho de Cristo y equivocarse en un punto.</p>
+      </div>
+      <div class="plane" role="listitem">
+        <div class="q">¿Quién decide cuando hay conflicto?</div>
+        <h3>La autoridad</h3>
+        <p>La instancia competente para resolver de modo vinculante una controversia sobre lo revelado.
+          No crea la verdad. La reconoce, la custodia y la declara.</p>
+        <p class="ex">La pregunta de esta página vive aquí, y solo aquí.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap narrow reveal">
+    <p>Quien confunde los dos primeros planos con el tercero suele pensar que hablar de autoridad
+      equivale a decir que la Iglesia fabrica la verdad. La Iglesia afirma lo contrario. El Concilio
+      Vaticano II enseña que el <a class="gl" href="#g-magisterio">Magisterio</a> «no está por encima de la palabra de Dios, sino a su servicio»,
+      que la escucha devotamente, la custodia celosamente y la explica fielmente, y que de ese único
+      depósito saca todo lo que propone como revelado.<a class="fn" href="#n8" aria-label="Nota 8">8</a></p>
+
+    <div class="quotecard">Los apóstoles depositaron en ella, como en un rico depósito, todo lo que pertenece
+      a la verdad, para que todo el que quiera pueda tomar de ella la bebida de la vida.
+      <span class="lat">Quasi in depositorium dives plenissime in eam contulerint omnia quae sint veritatis.</span>
+      <span class="who">San Ireneo de Lyon · Contra las herejías, III, 4, 1</span></div>
+
+    <p>Un depósito no produce lo que guarda. Lo recibe y lo devuelve intacto. La imagen de Ireneo es
+      la misma que Pablo usa con Timoteo, cuando le pide que guarde el <em>depósito</em> (1 Tim 6, 20),
+      y está también en el versículo que encabeza esta página. La columna sostiene un edificio que
+      no ha levantado.<a class="fn" href="#n9" aria-label="Nota 9">9</a></p>
+  </div>
+</section>
+
+<!-- ============ III · DOS PASTORES ============ -->
+<section id="c3" class="band tint" data-title="Dos pastores y una misma Biblia">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">III</span> La paradoja</div>
+    <h2>Dos pastores y una misma Biblia</h2>
+    <p class="chapsub">Marburgo, octubre de 1529 · El problema de la adjudicación doctrinal</p>
+
+    <p class="dropcap">En octubre de 1529, el landgrave Felipe de Hesse reunió en su castillo de
+      Marburgo a Martín Lutero y a Ulrico Zuinglio. Quería una alianza entre los reformadores, y para
+      eso necesitaba que se pusieran de acuerdo. Antes de empezar, según los relatos del coloquio,
+      Lutero escribió con tiza sobre la mesa cuatro palabras latinas, <em>Hoc est corpus meum</em>,
+      y las cubrió con el mantel.<a class="fn" href="#n10" aria-label="Nota 10">10</a></p>
+
+    <p>Durante días discutieron. Zuinglio leía que «es» significa «representa», y recordaba que
+      «la carne no sirve para nada» (Jn 6, 63). Lutero levantaba el mantel y señalaba la tiza.
+      Ninguno de los dos era un hombre frívolo. Los dos amaban la Escritura, la conocían en sus
+      lenguas originales y estaban dispuestos a morir por ella. Al final firmaron quince artículos
+      y coincidieron en catorce. En el decimoquinto, el de la Cena del Señor, dejaron constancia
+      escrita de su desacuerdo sobre la presencia del Cuerpo y la Sangre de Cristo.</p>
+
+    <p>En Marburgo sobraban inteligencia y piedad. Faltaba una instancia a la que ambos
+      reconocieran el derecho de pronunciar la última palabra. El coloquio terminó, y las dos
+      tradiciones siguen hasta hoy cada una por su camino.</p>
+
+    <p>Esa escena puede repetirse con otros nombres y otros temas. Imaginemos a dos pastores de nuestro
+      tiempo, igualmente sinceros, igualmente orantes, cada uno al frente de una comunidad fiel.
+      Ambos predican desde la misma Biblia y ambos piden, antes de abrirla, la luz del Espíritu Santo.
+      Elegí un tema y escuchá a los dos.</p>
+  </div>
+
+  <div class="wrap reveal">
+    <div class="chips" role="tablist" aria-label="Doctrinas en disputa">
+      <button role="tab" id="t-bau" aria-controls="p-bau" aria-selected="true">Regeneración bautismal</button>
+      <button role="tab" id="t-euc" aria-controls="p-euc" aria-selected="false">Presencia real</button>
+      <button role="tab" id="t-per" aria-controls="p-per" aria-selected="false">¿Se puede perder la salvación?</button>
+      <button role="tab" id="t-pre" aria-controls="p-pre" aria-selected="false">Predestinación</button>
+      <button role="tab" id="t-gra" aria-controls="p-gra" aria-selected="false">Gracia y libertad</button>
+    </div>
+
+    <div class="duel-panel" id="p-bau" role="tabpanel" aria-labelledby="t-bau">
+      <div class="nojs-h">Regeneración bautismal</div>
+      <div class="duel">
+        <div class="pastor"><div class="who">Primer pastor · tradición luterana</div>
+          <h4>El bautismo regenera y salva</h4>
+          <p>En el agua unida a la Palabra, Dios hace nacer de nuevo. El bautismo no es una obra
+            nuestra sino un don que obra el perdón y la vida nueva.</p>
+          <div class="refs">Tito 3, 5 · Juan 3, 5 · 1 Pedro 3, 21</div></div>
+        <div class="vs" aria-hidden="true">frente a</div>
+        <div class="pastor"><div class="who">Segundo pastor · tradición bautista</div>
+          <h4>El bautismo testimonia una regeneración ya recibida</h4>
+          <p>Se nace de nuevo por la fe. El bautismo es la confesión pública y obediente de quien ya
+            ha creído, y por eso se reserva a los creyentes.</p>
+          <div class="refs">Efesios 2, 8-9 · Hechos 10, 44-48</div></div>
+      </div>
+    </div>
+
+    <div class="duel-panel" id="p-euc" role="tabpanel" aria-labelledby="t-euc">
+      <div class="nojs-h">Presencia real</div>
+      <div class="duel">
+        <div class="pastor"><div class="who">Primer pastor · tradición luterana</div>
+          <h4>El Cuerpo y la Sangre están verdaderamente presentes</h4>
+          <p>Cristo dijo «esto es», y su palabra no admite rebaja. Su Cuerpo y su Sangre se dan
+            realmente con el pan y el vino a quienes comulgan.</p>
+          <div class="refs">Mateo 26, 26-28 · 1 Corintios 10, 16 · 11, 27-29</div></div>
+        <div class="vs" aria-hidden="true">frente a</div>
+        <div class="pastor"><div class="who">Segundo pastor · tradición memorialista</div>
+          <h4>La Cena es memorial y signo</h4>
+          <p>El Señor pidió hacerlo «en memoria» suya. El pan significa su Cuerpo. Cristo está
+            presente por la fe de la comunidad que recuerda, no en los elementos.</p>
+          <div class="refs">Lucas 22, 19 · Juan 6, 63</div></div>
+      </div>
+      <p class="duel-note">Y la tradición reformada de Calvino propone una tercera lectura, la de una
+        presencia real pero espiritual. Tres respuestas, todas apoyadas en los mismos versículos.</p>
+    </div>
+
+    <div class="duel-panel" id="p-per" role="tabpanel" aria-labelledby="t-per">
+      <div class="nojs-h">¿Se puede perder la salvación?</div>
+      <div class="duel">
+        <div class="pastor"><div class="who">Primer pastor · tradición wesleyana</div>
+          <h4>Sí, quien abandona la fe puede perderla</h4>
+          <p>La Escritura advierte a los creyentes contra la apostasía. Esas advertencias serían
+            vacías si fuera imposible caer.</p>
+          <div class="refs">Hebreos 6, 4-6 · Gálatas 5, 4</div></div>
+        <div class="vs" aria-hidden="true">frente a</div>
+        <div class="pastor"><div class="who">Segundo pastor · tradición reformada</div>
+          <h4>No, Dios preserva hasta el fin a quienes eligió</h4>
+          <p>Nadie arrebatará las ovejas de la mano del Padre. El que comenzó la obra buena
+            la llevará a término.</p>
+          <div class="refs">Juan 10, 28-29 · Filipenses 1, 6</div></div>
+      </div>
+    </div>
+
+    <div class="duel-panel" id="p-pre" role="tabpanel" aria-labelledby="t-pre">
+      <div class="nojs-h">Predestinación</div>
+      <div class="duel">
+        <div class="pastor"><div class="who">Primer pastor · tradición reformada</div>
+          <h4>Dios elige incondicionalmente</h4>
+          <p>La elección no depende de ninguna previsión de fe o de obras en el hombre, sino solo
+            del beneplácito soberano de Dios.</p>
+          <div class="refs">Romanos 9, 11-16 · Efesios 1, 4-5</div></div>
+        <div class="vs" aria-hidden="true">frente a</div>
+        <div class="pastor"><div class="who">Segundo pastor · tradición arminiana</div>
+          <h4>Dios elige a quienes prevé que creerán</h4>
+          <p>Dios quiere que todos se salven. Su elección tiene en cuenta la respuesta libre de
+            la fe, que Él conoce de antemano.</p>
+          <div class="refs">1 Timoteo 2, 4 · 2 Pedro 3, 9 · Romanos 8, 29</div></div>
+      </div>
+    </div>
+
+    <div class="duel-panel" id="p-gra" role="tabpanel" aria-labelledby="t-gra">
+      <div class="nojs-h">Gracia y libertad</div>
+      <div class="duel">
+        <div class="pastor"><div class="who">Primer pastor · tradición reformada</div>
+          <h4>La voluntad caída no coopera</h4>
+          <p>El hombre está muerto en sus pecados. La gracia lo vivifica eficazmente, y la fe es fruto
+            de esa obra, no su condición.</p>
+          <div class="refs">Juan 6, 44 · Efesios 2, 1-5</div></div>
+        <div class="vs" aria-hidden="true">frente a</div>
+        <div class="pastor"><div class="who">Segundo pastor · tradición wesleyana</div>
+          <h4>La gracia previene y la libertad responde</h4>
+          <p>Dios da a todos una gracia que precede y capacita. El hombre, sostenido por ella,
+            puede acogerla o resistirla.</p>
+          <div class="refs">Hechos 7, 51 · Mateo 23, 37</div></div>
+      </div>
+    </div>
+
+    <p class="note" style="text-align:center;margin-top:18px">Las posiciones se resumen según las
+      confesiones históricas de cada tradición, sin agotar sus matices.<a class="fn" href="#n11" aria-label="Nota 11">11</a></p>
+
+    <div class="question">
+      <p>Ambos apelan a la Escritura. Ambos invocan al Espíritu Santo.
+        ¿Ante qué autoridad común pueden acudir para resolver definitivamente sus diferencias?</p>
+    </div>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:46px">
+    <p>Pueden hacer muchas cosas buenas. Pueden estudiar juntos, rezar el uno por el otro, reconocer que
+      comparten lo esencial del Credo. Cada uno puede apelar a la confesión de fe de su propia comunión,
+      que tiene autoridad real sobre sus miembros. Pueden también acordar que el punto es secundario,
+      aunque entonces habrá que decidir quién determina qué es secundario, y esa pregunta divide tanto
+      como la primera. Lo que no pueden hacer es presentarse juntos ante una instancia que ambos reconozcan
+      y cuya decisión ambos acepten como vinculante en nombre de Cristo.</p>
+
+    <p>El católico no está libre de discusiones, y la historia de la Iglesia está llena de ellas.
+      Pero sobre cada uno de esos cinco puntos sabe dónde buscar. El Concilio de Trento enseñó sobre
+      el bautismo, la presencia real y la cooperación de la libertad con la gracia, y advirtió que nadie
+      puede saber con certeza, sin una revelación especial, si se cuenta entre los predestinados.
+      Y donde la Iglesia no quiso definir, también lo dijo con autoridad. Cuando dominicos y jesuitas
+      se acusaban mutuamente de error en la controversia <em>de auxiliis</em> sobre la eficacia de la
+      gracia, el papa Pablo V cerró el debate en 1607 dejando libres ambas escuelas y prohibiendo que
+      se calificaran de herejía la una a la otra.<a class="fn" href="#n12" aria-label="Nota 12">12</a>
+      En aquel caso, la misma autoridad que define sirvió para proteger la libertad legítima de los teólogos.</p>
+  </div>
+
+  <div class="wrap reveal">
+    <figure class="wide-fig">
+      <div class="plate">
+        <img loading="lazy" src="img/rafael-disputa.jpg" width="1600" height="942"
+          alt="La disputa del Sacramento, fresco de Rafael: en lo alto, la Trinidad con la Virgen, el Bautista y los santos; abajo, papas, obispos y doctores de la Iglesia discuten alrededor de una custodia con la Hostia sobre el altar.">
+      </div>
+      <figcaption>Rafael · <i>La disputa del Sacramento</i> (1509-1510) · Stanza della Segnatura, Museos Vaticanos
+        <span>Los doctores discuten y gesticulan, abren libros, se señalan unos a otros. Pero todos están
+          vueltos hacia el mismo centro, y ese centro no está en discusión.</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:60px">
+    <div class="eyebrow"><span class="num">·</span> Comparación</div>
+    <h3 style="font-size:1.3rem;letter-spacing:.04em">Dos maneras de ordenar la autoridad doctrinal</h3>
+    <p>El esquema que sigue no pretende reducir al protestantismo a una caricatura. Muchas de sus
+      comunidades tienen obispos, sínodos, presbiterios y confesiones de fe muy elaboradas, y esas
+      autoridades obligan de verdad a sus miembros. La diferencia está en el último peldaño.</p>
+  </div>
+
+  <div class="wrap reveal">
+    <div class="compare">
+      <div class="cpanel" aria-label="Estructura católica">
+        <h3>Iglesia Católica</h3>
+        <div class="node root"><b>Revelación de Cristo</b><small>un solo depósito de la fe</small></div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="pair">
+          <div class="node root"><b>Sagrada Escritura</b><small>Palabra de Dios escrita</small></div>
+          <div class="node root"><b>Tradición</b><small>Palabra transmitida</small></div>
+        </div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="node mag"><b>Magisterio vivo</b><small>el Papa y los obispos en comunión con él, al servicio de la Palabra (DV 10)</small></div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="pair">
+          <div class="node"><b>Concilios ecuménicos</b><small>y definiciones del Papa <i>ex cathedra</i></small></div>
+          <div class="node"><b>Magisterio ordinario</b><small>universal o auténtico, con distinto grado</small></div>
+        </div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="node"><b>Todo el Pueblo de Dios</b><small>que recibe la fe y la vive con el sentido sobrenatural de la fe</small></div>
+        <p class="legend">Una sola instancia última, reconocida en toda la comunión católica.</p>
+      </div>
+
+      <div class="cpanel" aria-label="Estructuras protestantes">
+        <h3>Comunidades protestantes</h3>
+        <div class="node root"><b>Sagrada Escritura</b><small>norma suprema; para la tradición clásica, <a class="gl" href="#g-solascriptura">la única infalible</a></small></div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="fan">
+          <div class="node"><b>Luteranos</b><small>Libro de Concordia (1580); sínodos y obispos</small></div>
+          <div class="node"><b>Reformados</b><small>Westminster, Heidelberg; presbiterios y sínodos</small></div>
+          <div class="node"><b>Anglicanos</b><small>Treinta y nueve artículos; obispos</small></div>
+          <div class="node"><b>Bautistas</b><small>confesiones propias; congregación local autónoma</small></div>
+          <div class="node"><b>Metodistas</b><small>Artículos de religión; conferencias</small></div>
+          <div class="node"><b>Pentecostales y no denominacionales</b><small>pastor, ancianos o asamblea</small></div>
+        </div>
+        <div class="arrow" aria-hidden="true"></div>
+        <div class="node dash"><b>Instancia común sobre todas</b><small>no existe; cada autoridad rige dentro de su propia comunión</small></div>
+        <div class="common">La fidelidad de cada autoridad a la Escritura queda, en último término,
+          sujeta al juicio de la conciencia que la examina.</div>
+        <p class="legend">Autoridades reales, pero sin jurisdicción sobre el conjunto.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IV · JERUSALÉN ============ -->
+<section id="c4" class="band dark" data-title="Lo que ocurrió en Jerusalén">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">IV</span> El primer concilio</div>
+    <h2>Lo que ocurrió en Jerusalén</h2>
+    <p class="chapsub">Hechos 15, 1-35 · Hechos 16, 4-5</p>
+
+    <p class="dropcap">Antioquía, hacia el año 49. La comunidad cristiana crece entre paganos convertidos
+      y la alegría es grande. Entonces llegan algunos venidos de Judea y enseñan a los hermanos una
+      condición que parece pequeña. «Si no os circuncidáis conforme a la costumbre de Moisés, no podéis
+      salvaros», dicen (Hch 15, 1). Lucas anota que se produjo «una agitación y una discusión no pequeña».</p>
+
+    <p>Conviene mirar la escena con justicia. Los que venían de Judea no eran charlatanes. Tenían de su
+      parte un texto explícito de la Escritura, la única que entonces existía. Dios había dicho a Abrahán
+      que la circuncisión sería su alianza en la carne, «alianza eterna» (Gn 17, 13).<a class="fn" href="#n13" aria-label="Nota 13">13</a>
+      Pablo y Bernabé, por su parte, tenían la experiencia viva de paganos que recibían el Espíritu sin
+      haber sido circuncidados. Versículo contra experiencia, experiencia contra versículo. La discusión
+      podía durar para siempre.</p>
+
+    <p>No duró para siempre. La comunidad decidió que Pablo, Bernabé y algunos otros subieran a Jerusalén,
+      «a los apóstoles y presbíteros», para tratar la cuestión. Tocá cada elemento para ver dónde aparece
+      en el relato.</p>
+  </div>
+
+  <div class="wrap narrow reveal">
+    <div class="council" id="council">
+      <div class="cfilters" role="group" aria-label="Resaltar elementos del concilio">
+        <button type="button" data-f="a" aria-pressed="false"><span class="dot a"></span>Autoridad visible</button>
+        <button type="button" data-f="e" aria-pressed="false"><span class="dot e"></span>Asistencia del Espíritu</button>
+        <button type="button" data-f="v" aria-pressed="false"><span class="dot v"></span>Decisión vinculante</button>
+      </div>
+      <p class="cexplain" id="cexplain" aria-live="polite">El recorrido completo, de la controversia a la recepción.</p>
+      <ol class="csteps">
+        <li class="cstep" data-t="">
+          <span class="mk">1</span>
+          <div class="place">Antioquía</div>
+          <h4>La controversia</h4>
+          <p><q>Si no os circuncidáis conforme a la costumbre de Moisés, no podéis salvaros.</q></p>
+          <span class="ref">Hechos 15, 1-2</span>
+        </li>
+        <li class="cstep" data-t="a">
+          <span class="mk">2</span>
+          <div class="place">Camino a Jerusalén</div>
+          <h4>Se acude a quienes tienen autoridad</h4>
+          <p>La comunidad no resuelve el asunto por mayoría ni deja a cada uno con su lectura. Envía la
+            cuestión a los apóstoles y presbíteros.</p>
+          <div class="tags"><span class="a">Autoridad</span></div>
+          <span class="ref">Hechos 15, 2-4</span>
+        </li>
+        <li class="cstep" data-t="a">
+          <span class="mk">3</span>
+          <div class="place">Jerusalén</div>
+          <h4>La asamblea se reúne</h4>
+          <p><q>Se reunieron los apóstoles y los presbíteros para examinar este asunto.</q></p>
+          <div class="tags"><span class="a">Autoridad</span></div>
+          <span class="ref">Hechos 15, 6</span>
+        </li>
+        <li class="cstep" data-t="a e">
+          <span class="mk">4</span>
+          <div class="place">Deliberación</div>
+          <h4>Habla Pedro, después Pablo y Bernabé</h4>
+          <p>Tras «una larga discusión», Pedro recuerda que Dios dio el Espíritu Santo a los paganos
+            igual que a ellos. Pablo y Bernabé narran las señales que Dios obró entre los gentiles.</p>
+          <div class="tags"><span class="a">Autoridad</span><span class="e">Espíritu</span></div>
+          <span class="ref">Hechos 15, 7-12</span>
+        </li>
+        <li class="cstep" data-t="a">
+          <span class="mk">5</span>
+          <div class="place">Juicio</div>
+          <h4>Santiago lee la Escritura y juzga</h4>
+          <p>Cita al profeta Amós y concluye con palabras de juez. <q>Por esto juzgo yo que no se debe molestar a los
+            gentiles que se conviertan a Dios.</q> La Escritura no es dejada de lado. Es leída con autoridad.</p>
+          <div class="tags"><span class="a">Autoridad</span></div>
+          <span class="ref">Hechos 15, 13-21</span>
+        </li>
+        <li class="cstep" data-t="a e v">
+          <span class="mk">6</span>
+          <div class="place">El decreto</div>
+          <h4>«Hemos decidido el Espíritu Santo y nosotros»</h4>
+          <p>Escriben una carta a las Iglesias. No dicen «nos parece prudente sugerir». Atribuyen la
+            decisión, a la vez, al Espíritu y a la asamblea.</p>
+          <div class="tags"><span class="a">Autoridad</span><span class="e">Espíritu</span><span class="v">Vinculante</span></div>
+          <span class="ref">Hechos 15, 22-29</span>
+        </li>
+        <li class="cstep" data-t="v">
+          <span class="mk">7</span>
+          <div class="place">Las Iglesias</div>
+          <h4>Las decisiones se entregan para ser observadas</h4>
+          <p><q>Conforme iban pasando por las ciudades, les entregaban las decisiones tomadas por los
+            apóstoles y presbíteros de Jerusalén, para que las observaran.</q> Y las Iglesias se
+            afianzaban en la fe.</p>
+          <div class="tags"><span class="v">Vinculante</span></div>
+          <span class="ref">Hechos 16, 4-5</span>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:20px">
+    <div class="sc big">
+      <p>Hemos decidido el Espíritu Santo y nosotros no imponeros más cargas que las indispensables.</p>
+      <span class="sc-ref">Hechos 15, 28</span>
+    </div>
+
+    <p>Tres cosas aparecen juntas en este relato, y ninguna de ellas por separado basta para explicarlo.
+      Hay una autoridad visible, reconocible, con nombres propios, a la que se puede subir por un camino
+      concreto. Hay una asistencia del Espíritu que esa autoridad no se atribuye por soberbia sino que
+      confiesa como origen de su decisión. Y hay un carácter vinculante que Lucas subraya con una palabra
+      precisa. Lo que Pablo y Timoteo entregaban a las ciudades eran <em>dógmata</em>, la misma palabra
+      que el evangelista usa para el edicto de César Augusto que puso en camino a José y María hacia Belén
+      (Lc 2, 1).<a class="fn" href="#n14" aria-label="Nota 14">14</a> No eran consejos. Eran decisiones
+      para ser observadas.</p>
+
+    <p>Y el resultado no fue una comunidad humillada sino una comunidad confirmada. «Las Iglesias se
+      afianzaban en la fe y crecían en número de día en día» (Hch 16, 5). La autoridad no apagó a Pablo.
+      Lo envió con una carta en la mano.</p>
+  </div>
+
+  <div class="wrap narrow reveal">
+    <div class="orn" aria-hidden="true">✦ ✦ ✦</div>
+    <h3>Después de los apóstoles</h3>
+    <p>La objeción es seria y merece una respuesta seria. Se dirá que todo esto valía para los apóstoles,
+      testigos directos de la Resurrección, y que esa autoridad se extinguió con el último de ellos.
+      Desde entonces quedaría solo la Escritura que dejaron.</p>
+
+    <p>Pero el Nuevo Testamento no describe una autoridad pensada para morir con sus primeros portadores.
+      Jesús había dicho a los suyos «quien a vosotros os escucha, a mí me escucha» (Lc 10, 16), y les
+      había prometido el Espíritu de la verdad que los guiaría «hasta la verdad completa» (Jn 16, 13).
+      La promesa se extiende «todos los días hasta el fin del mundo» (Mt 28, 20), y no hay
+      apóstol que viva hasta el fin del mundo. Cuando Judas deja vacío su lugar, Pedro recuerda el salmo
+      «que otro ocupe su cargo» y la comunidad elige a Matías (Hch 1, 20-26). La palabra griega para
+      ese cargo es <em>episkopé</em>. Y Pablo, al final de su vida, describe a Timoteo una cadena de
+      transmisión que llega ya a la cuarta generación.</p>
+
+    <div class="sc">
+      <p>Y cuanto me has oído en presencia de muchos testigos confíalo a hombres fieles,
+        que sean capaces, a su vez, de instruir a otros.</p>
+      <span class="sc-ref">2 Timoteo 2, 2</span>
+    </div>
+
+    <p>A los tesalonicenses, Pablo ya les había pedido que conservaran las tradiciones recibidas «de viva voz
+      o por carta» (2 Tes 2, 15). La Palabra llegaba por dos caminos, y ambos pasaban por personas. Es lo que
+      la Iglesia llama <a class="gl" href="#g-apostolica">sucesión apostólica</a>.</p>
+
+    <p>Los primeros testigos fuera del Nuevo Testamento lo entendieron así. Hacia el año 96, Clemente de Roma
+      escribe a los corintios que los apóstoles, previendo que habría disputas por el episcopado,
+      establecieron a los ministros y dispusieron que, cuando estos murieran, otros hombres probados les
+      sucedieran en su ministerio.<a class="fn" href="#n15" aria-label="Nota 15">15</a> Pocos años después,
+      camino del martirio, Ignacio de Antioquía escribe a los de Esmirna.</p>
+
+    <div class="quotecard">Donde aparezca el obispo, allí esté la comunidad, así como donde está
+      Jesucristo, allí está la Iglesia católica.
+      <span class="who">San Ignacio de Antioquía · Carta a los de Esmirna, 8, 2 (hacia el año 110)</span></div>
+
+    <p>Es la primera vez que en un texto cristiano conservado aparece la expresión «Iglesia católica».<a class="fn" href="#n16" aria-label="Nota 16">16</a>
+      Y aparece unida, desde su primera línea, a la figura visible del obispo. Setenta años más tarde,
+      Ireneo de Lyon responde a los gnósticos, que decían poseer una tradición secreta, con un argumento
+      que todavía hoy conserva su fuerza.</p>
+
+    <div class="quotecard">La Tradición de los apóstoles, manifestada en el mundo entero, puede ser
+      contemplada en toda Iglesia por todos los que quieran ver la verdad; y podemos enumerar a los que
+      fueron instituidos obispos por los apóstoles en las Iglesias, y a sus sucesores hasta nosotros.
+      <span class="who">San Ireneo de Lyon · Contra las herejías, III, 3, 1</span></div>
+
+    <p>Y en el capítulo siguiente plantea exactamente nuestra pregunta. Si surgiera una controversia
+      sobre alguna cuestión, aunque fuera pequeña, ¿no convendría recurrir a las Iglesias más antiguas,
+      aquellas en las que vivieron los apóstoles, y recibir de ellas lo que es cierto y claro sobre la
+      cuestión presente?<a class="fn" href="#n17" aria-label="Nota 17">17</a> Ireneo veneraba la Escritura
+      tanto como cualquiera, y sabía también que había sido confiada a alguien.</p>
+  </div>
+
+  <div class="wrap split reveal" style="margin-top:56px">
+    <figure>
+      <div class="plate">
+        <img loading="lazy" src="img/nicea-damaskinos.jpg" width="1000" height="1276"
+          alt="Icono del Primer Concilio de Nicea, de Miguel Damaskinós: obispos con halo sentados en semicírculo alrededor de un trono vacío sobre el que descansa el Evangelio abierto; en el centro, el emperador Constantino; abajo, en una cavidad oscura, Arrio cabizbajo.">
+      </div>
+      <figcaption>Miguel Damaskinós · <i>El Primer Concilio de Nicea</i> (1591) · Heraklion, Creta
+        <span>En el trono del centro no se sienta nadie. Allí está el Evangelio abierto, y los obispos
+          lo rodean para escucharlo.</span></figcaption>
+    </figure>
+    <div>
+      <p>Lo que se hizo en Jerusalén volvió a hacerse en Nicea, primer <a class="gl" href="#g-concilio">concilio ecuménico</a>, en el año 325, cuando la divinidad del
+        Hijo fue negada por un presbítero de Alejandría que también citaba la Escritura con fervor.
+        El icono de Damaskinós lo pintó con una precisión teológica admirable. El Libro ocupa el lugar
+        más alto, sobre un trono vacío. Ningún obispo se sienta por encima de él. Y sin embargo es la
+        asamblea de los obispos la que pronuncia, a la luz de ese Libro, qué significa confesar que el
+        Hijo es «de la misma sustancia que el Padre».</p>
+      <p>San Atanasio, que vivió aquella lucha, hizo notar una diferencia de tono en las palabras de
+        los padres de Nicea. Sobre la fecha de la Pascua escribieron «nos ha parecido». Sobre la fe
+        escribieron «así cree la Iglesia católica».<a class="fn" href="#n18" aria-label="Nota 18">18</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ V · HEREJÍA ============ -->
+<section id="c5" class="band light" data-title="Lo que la Iglesia llama herejía">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">V</span> Precisiones</div>
+    <h2>Lo que la Iglesia llama herejía</h2>
+    <p class="chapsub">Código de Derecho Canónico, cánones 750-752 · Catecismo, 2089</p>
+
+    <p class="dropcap">La palabra griega <em>haíresis</em> viene de un verbo que significa tomar,
+      escoger. Antes de convertirse en un término técnico describía un gesto muy humano, el de la mano
+      que recorre una mesa servida y elige solo lo que le apetece. La Iglesia ha conservado esa imagen
+      en el centro de su definición. Hereje no es el que duda en la oscuridad ni el que ignora sin culpa.
+      Es el que, sabiendo que algo ha sido revelado y propuesto como tal, lo aparta de su plato.</p>
+
+    <div class="tb">
+      <div class="tbt">Canon 751</div>
+      <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.2rem;line-height:1.5">Se llama
+        herejía la negación pertinaz, después de recibido el bautismo, de una verdad que ha de creerse con
+        fe divina y católica, o la duda pertinaz sobre la misma; apostasía, el rechazo total de la fe
+        cristiana; cisma, el rechazo de la sujeción al Sumo Pontífice o de la comunión con los miembros
+        de la Iglesia a él sometidos.</p>
+      <p class="note" style="margin-top:8px">Código de Derecho Canónico (1983), c. 751; recogido en el Catecismo, n. 2089.</p>
+    </div>
+
+    <p>Cada palabra está pesada. Se trata de un <a class="gl" href="#g-bautizado">bautizado</a>, porque
+      la herejía es un pecado contra una fe recibida. Hay <a class="gl" href="#g-pertinacia">pertinacia</a>,
+      es decir, persistencia consciente frente a lo que se sabe enseñado por la Iglesia. Y el objeto es una
+      verdad «de fe divina y católica», expresión que el canon anterior define con cuidado. Es lo que se
+      contiene en la Palabra de Dios escrita o transmitida y que, además, la Iglesia propone como revelado,
+      ya sea por su magisterio solemne, ya por su magisterio ordinario y universal.<a class="fn" href="#n19" aria-label="Nota 19">19</a></p>
+
+    <p>El canon supone algo que a menudo pasa inadvertido. Para que la herejía pueda definirse con
+      precisión debe existir un cuerpo de verdades públicamente identificables como propuestas por la
+      Iglesia. No es la opinión de un párroco ni el gusto de una época. Es un contenido que puede
+      consultarse, citarse y enseñarse a un niño.</p>
+
+    <p>Pero no todo lo que la Iglesia dice obliga del mismo modo, y no toda discrepancia es herejía.
+      Esta es una de las distinciones más olvidadas, tanto por quienes critican a la Iglesia como por
+      algunos que la defienden con más celo que conocimiento.</p>
+  </div>
+
+  <div class="wrap narrow reveal">
+    <div class="ladder">
+      <div class="rung" style="--c:#7a2230"><div class="lv"><a class="gl" href="#g-dogma">Dogma</a><small>fe divina y católica</small></div>
+        <div><p>Verdad revelada que la Iglesia propone definitivamente como tal. Por ejemplo, la divinidad
+          de Cristo o su presencia real en la Eucaristía. Negarla con pertinacia es herejía.</p></div></div>
+      <div class="rung" style="--c:#9a3a3a"><div class="lv"><a class="gl" href="#g-definitiva">Doctrina definitiva</a><small>c. 750 § 2</small></div>
+        <div><p>Verdades propuestas de modo definitivo porque están necesariamente unidas a lo revelado,
+          aunque no se definan como reveladas. Deben aceptarse y mantenerse firmemente. Quien las rechaza
+          se opone a la doctrina católica, aunque técnicamente no incurra en herejía.</p></div></div>
+      <div class="rung" style="--c:#a9842a"><div class="lv"><a class="gl" href="#g-autentico">Magisterio auténtico</a><small>c. 752 · religioso obsequio</small></div>
+        <div><p>Enseñanzas del Papa o de los obispos que no se proponen como definitivas. Piden un
+          «religioso obsequio del entendimiento y de la voluntad», un asentimiento leal y real, distinto
+          del asentimiento de fe. No son infalibles.</p></div></div>
+      <div class="rung" style="--c:#c9b37a"><div class="lv"><a class="gl" href="#g-opinion">Opinión teológica</a><small>libre discusión</small></div>
+        <div><p>Cuestiones abiertas, donde los teólogos católicos discrepan legítimamente. Como la escuela
+          tomista y la molinista sobre la eficacia de la gracia.</p></div></div>
+      <div class="rung" style="--c:#8c8c8c"><div class="lv"><a class="gl" href="#g-material">Error material</a><small>sin culpa personal</small></div>
+        <div><p>Sostener de buena fe algo contrario a la fe, por ignorancia invencible o por haber sido
+          educado así. Es un error objetivo, pero no un pecado de herejía. Es la situación de muchos
+          cristianos no católicos.</p></div></div>
+      <div class="rung" style="--c:#3a3a3a"><div class="lv"><a class="gl" href="#g-formal">Herejía formal</a><small>c. 751</small></div>
+        <div><p>Negación o duda pertinaz, por un bautizado, de una verdad de fe divina y católica,
+          sabiendo que la Iglesia la propone como revelada.</p></div></div>
+    </div>
+
+    <div class="tb">
+      <div class="tbt">No todo es infalible</div>
+      <p>La <a class="gl" href="#g-infalibilidad">infalibilidad</a> tiene condiciones precisas. La posee el Romano Pontífice cuando, como pastor y
+        maestro supremo de todos los fieles, proclama por un acto definitivo una doctrina de fe o costumbres;
+        y la posee el colegio de los obispos en comunión con él cuando enseña de ese modo, sobre todo en
+        un concilio ecuménico. Fuera de esos casos, la enseñanza ordinaria merece obsequio religioso, pero
+        no es una definición infalible.<a class="fn" href="#n20" aria-label="Nota 20">20</a>
+        Un católico que discute con respeto un juicio prudencial no se convierte por eso en hereje.</p>
+    </div>
+
+    <p>Las comunidades protestantes también conocen la noción de herejía, y muchas de sus confesiones la
+      definen con rigor. Lo que les falta no es el concepto sino una instancia común. Una herejía para el
+      sínodo de una comunión puede ser doctrina oficial en la comunión vecina, y ambas apelan a la misma
+      Escritura. Es la paradoja de la herejía sin tribunal común.</p>
+  </div>
+</section>
+
+<!-- ============ VI · OBJECIONES ============ -->
+<section id="c6" class="band tint" data-title="Cuatro objeciones serias">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">VI</span> Escuchar al otro</div>
+    <h2>Cuatro objeciones serias</h2>
+    <p class="chapsub">Presentadas en su forma más sólida, y respondidas sin prisa</p>
+    <p>Un argumento que solo vence a caricaturas no ha vencido nada. Las objeciones que siguen son las que
+      un protestante culto y piadoso podría formular, y en varias de ellas hay verdades que el católico
+      comparte. Desplegá cada una.</p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:20px">
+
+    <details class="obj">
+      <summary><span class="on">Primera objeción</span><span class="ot">La Escritura basta, si se lee con el Espíritu</span></summary>
+      <div class="body">
+        <div class="objection">
+          <p>La Palabra de Dios, interpretada con la asistencia del Espíritu Santo, es suficiente para
+            distinguir la verdad del error. No todo en ella es igualmente claro, pero lo necesario para
+            la salvación está expuesto con tal claridad en uno u otro lugar que cualquiera, usando los
+            medios ordinarios, puede comprenderlo. La Confesión de Westminster lo formula así, y añade que
+            el juez supremo de todas las controversias de religión no puede ser otro que el Espíritu Santo
+            hablando en la Escritura.<a class="fn" href="#n21" aria-label="Nota 21">21</a> Un Magisterio
+            infalible sería, en el mejor de los casos, innecesario.</p>
+        </div>
+        <div class="answer">
+          <p>Hay mucho aquí que el católico suscribe. La Escritura es Palabra de Dios, inspirada y sin error
+            en lo que enseña para nuestra salvación. Y el Espíritu Santo es, en efecto, el intérprete
+            último de lo que Él mismo inspiró.</p>
+          <p>Pero conviene distinguir dos suficiencias. Una es la <a class="gl" href="#g-suficiencia">suficiencia de la revelación</a>,
+            la plenitud de lo que Dios ha dicho. Otra es la suficiencia de un <em>método</em> para que
+            lectores distintos lleguen a la misma conclusión. La primera no se discute. La segunda es
+            precisamente lo que Marburgo puso a prueba. Lutero y Zuinglio leían con fe, oraban, invocaban
+            al Espíritu, y el Espíritu no puede haber dicho a uno «es» y al otro «significa». Al menos
+            uno de los dos se equivocó, y el método no ofrece manera pública de saber cuál.</p>
+          <p>La cláusula sobre «lo necesario para la salvación», que expresa la doctrina de la
+            <a class="gl" href="#g-perspicuidad">perspicuidad</a>, no resuelve el problema, lo traslada.
+            Piénsese en el bautismo. Jesús dijo que quien no nazca del agua y del
+            Espíritu no puede entrar en el Reino (Jn 3, 5), y las comunidades que leen ese versículo
+            discrepan sobre si pertenece a lo necesario. Determinar qué es esencial es ya un acto de
+            interpretación, y es justamente el que está en disputa.</p>
+          <p>Los propios reformadores lo sabían. Redactaron confesiones, convocaron sínodos, como el de
+            Dordrecht en 1618, y excomulgaron a quienes consideraban herejes. Sintieron la necesidad de
+            una adjudicación. Lo que no pudieron darle fue jurisdicción sobre todos. Y la Escritura cuya
+            suficiencia se invoca es la misma que llama a la Iglesia, no al libro, «columna y fundamento
+            de la verdad».</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="obj">
+      <summary><span class="on">Segunda objeción</span><span class="ot">La Biblia es un estándar objetivo</span></summary>
+      <div class="body">
+        <div class="objection">
+          <p>La herejía es simplemente lo que contradice la Palabra de Dios. La falta de unidad institucional
+            no quita a nadie la capacidad de reconocer la verdad. Los de Berea examinaban cada día las
+            Escrituras para ver si lo que Pablo decía era así (Hch 17, 11), y Juan manda probar los espíritus
+            (1 Jn 4, 1). El patrón existe y es objetivo, aunque no haya un tribunal único.</p>
+        </div>
+        <div class="answer">
+          <p>La objetividad de la Escritura no está en discusión. El católico la afirma con la misma firmeza,
+            y la Iglesia se sabe medida por ella. La cuestión no es si existe un patrón objetivo, sino quién
+            tiene autoridad para determinar vinculantemente su sentido cuando lectores sinceros lo leen de
+            maneras opuestas. Un patrón objetivo leído de dos maneras contradictorias sigue siendo objetivo,
+            pero la comunidad que lo lee queda dividida.</p>
+          <p>Los ejemplos invocados dicen, leídos de cerca, algo más. Los de Berea examinaban la Escritura
+            para reconocer si el anuncio de un apóstol era verdadero, y una vez reconocido lo recibieron.
+            Usaron la razón para reconocer una autoridad, no para sustituirla. Y la misma carta de Juan que
+            manda probar los espíritus da, pocos versículos después, el criterio para hacerlo.</p>
+          <div class="sc" style="margin:16px 0">
+            <p>Nosotros somos de Dios. Quien conoce a Dios nos escucha; quien no es de Dios no nos escucha.
+              En esto conocemos el espíritu de la verdad y el espíritu del error.</p>
+            <span class="sc-ref">1 Juan 4, 6</span>
+          </div>
+          <p>El criterio de Juan no es solo un texto. Es un «nosotros» apostólico que habla y al que se escucha.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="obj">
+      <summary><span class="on">Tercera objeción</span><span class="ot">También los católicos discrepan entre sí</span></summary>
+      <div class="body">
+        <div class="objection">
+          <p>El catolicismo tampoco es un bloque. Hay sacerdotes, obispos y teólogos que sostienen posiciones
+            difícilmente compatibles con la doctrina oficial, y siguen enseñando. El franciscano Richard Rohr,
+            fundador del Centro para la Acción y la Contemplación de Albuquerque, tiene millones de lectores.
+            En <i>The Universal Christ</i> (2019) presenta a «Cristo» como algo más amplio que Jesús de Nazaret,
+            una presencia divina en toda la creación, y sostiene que «Cristo» no es el apellido de Jesús.
+            Muchos críticos católicos han visto en ello una cristología ambigua. Y sin embargo no ha sido
+            condenado. ¿Dónde está la ventaja del Magisterio?<a class="fn" href="#n22" aria-label="Nota 22">22</a></p>
+        </div>
+        <div class="answer">
+          <p>La objeción describe un hecho real, y doloroso. Hay disenso dentro de la Iglesia, y la autoridad
+            no siempre actúa con la rapidez que muchos fieles desearían. Conviene decirlo con honestidad.
+            También conviene ser justos con Rohr. Hasta donde consta en fuentes públicas, la Santa Sede no ha
+            emitido ninguna notificación ni condena sobre sus escritos, y no se le debe atribuir una que no existe.</p>
+          <p>Pero la objeción confunde dos cosas distintas, la existencia de discrepancias dentro de una
+            institución y la ausencia de una autoridad competente para resolverlas. Un católico que lee a Rohr
+            sabe con qué medirlo. El Concilio de Calcedonia, en el año 451, confesó a «uno y el mismo Cristo,
+            Hijo, Señor, unigénito, en dos naturalezas, sin confusión, sin cambio, sin división, sin separación».<a class="fn" href="#n23" aria-label="Nota 23">23</a>
+            Cualquier afirmación sobre Cristo puede ponerse junto a ese texto. Y cuando la Santa Sede ha juzgado
+            necesario intervenir sobre libros de este tipo, lo ha hecho de manera pública, como en las
+            notificaciones sobre algunas obras de Anthony de Mello en 1998 o de Roger Haight en 2004.<a class="fn" href="#n24" aria-label="Nota 24">24</a></p>
+          <p>Además, la contradicción de un dogma no modifica su contenido. Que un sacerdote enseñe algo contrario
+            a Calcedonia no convierte su posición en una interpretación católica legítima, como el que un juez
+            dicte una mala sentencia no cambia el texto de la ley. San Vicente de Lérins pedía que la doctrina
+            creciera, sí, pero «en el mismo dogma, en el mismo sentido y en la misma
+            sentencia».<a class="fn" href="#n25" aria-label="Nota 25">25</a></p>
+          <p>San Agustín conocía bien esta experiencia. Cuando llegaron de Roma las respuestas sobre la
+            controversia pelagiana, dijo a su pueblo de Hipona que la causa estaba terminada, y añadió
+            enseguida «ojalá termine alguna vez el error».<a class="fn" href="#n26" aria-label="Nota 26">26</a>
+            Sabía que una decisión no hace desaparecer a los que yerran. Sabía también que, desde ese
+            momento, todos podían saber dónde estaba la fe de la Iglesia. El disenso dentro de la Iglesia es
+            una herida real, pero puede ser juzgado. Donde no hay instancia común, el desacuerdo deja de ser
+            una herida y pasa a formar parte de la estructura.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="obj">
+      <summary><span class="on">Cuarta objeción</span><span class="ot">El católico también usa su juicio privado</span></summary>
+      <div class="body">
+        <div class="objection">
+          <p>Para someterse al Magisterio, el católico primero tuvo que decidir, con su propia razón, que la
+            Iglesia Católica es la verdadera. En el fondo ha hecho lo mismo que el protestante. Ha elegido.
+            Y peor aún, su argumento es circular. Prueba la autoridad de la Iglesia con la Escritura, y la
+            Escritura con la autoridad de la Iglesia.</p>
+        </div>
+        <div class="answer">
+          <p>Es la objeción más profunda, y tiene una parte de verdad. Nadie se adhiere a la Iglesia sin
+            usar la razón. La fe católica no lo pide, y el Concilio Vaticano I enseña que Dios quiso dar
+            signos exteriores de su revelación, adaptados a la inteligencia de todos, y que la misma Iglesia,
+            por su admirable propagación, su santidad, su fecundidad y su estabilidad, es un gran y perpetuo
+            motivo de credibilidad.<a class="fn" href="#n27" aria-label="Nota 27">27</a></p>
+          <p>Pero hay una diferencia entre el juicio racional por el que se reconoce una autoridad y la pretensión
+            de conservar indefinidamente la última palabra sobre cada una de sus enseñanzas. El enfermo usa su
+            juicio para elegir un médico, verificar su título, preguntar por su experiencia. Una vez que lo ha
+            reconocido como médico, acepta su diagnóstico incluso cuando no lo entiende del todo. Si se reservara
+            el derecho de aprobar o rechazar cada indicación según su parecer, ya no tendría un médico sino
+            un consejero. San Agustín, que había sido maniqueo y conocía bien el atractivo del juicio propio,
+            lo dijo sin rodeos.</p>
+          <div class="quotecard" style="margin:16px 0">Yo no creería en el Evangelio si no me moviera a ello
+            la autoridad de la Iglesia católica.
+            <span class="lat">Ego vero Evangelio non crederem, nisi me catholicae Ecclesiae commoveret auctoritas.</span>
+            <span class="who">San Agustín · Contra la carta de Manes llamada «del fundamento», 5, 6</span></div>
+          <p>En cuanto a la circularidad, la apologética católica clásica no procede en círculo sino en espiral.
+            Toma primero los evangelios como documentos históricos, sin presuponer su inspiración. Desde ellos
+            examina la persona de Cristo, sus palabras y su resurrección. Constata que fundó una comunidad
+            con autoridad, y solo entonces recibe de esa comunidad la certeza sobre qué libros son inspirados.
+            Ninguna premisa contiene ya la conclusión.</p>
+          <p>La justicia exige reconocer que el problema de fundamentación toca a ambos sistemas. El protestante
+            debe explicar cómo sabe qué libros forman la Biblia, ya que la Biblia no contiene su propio índice.
+            Calvino respondió con el testimonio interior del Espíritu, que haría a la Escritura evidente por sí
+            misma. Otros, en la tradición reformada contemporánea, han aceptado la fórmula difundida por
+            R. C. Sproul, que describe el canon como «una colección falible de libros infalibles».<a class="fn" href="#n28" aria-label="Nota 28">28</a> Son respuestas
+            serias. Pero muestran que también allí hay una autoridad previa, la de la conciencia iluminada que
+            reconoce el canon, y que esa autoridad no puede ofrecerse a otro como criterio común.</p>
+          <p>Finalmente, ningún argumento produce la fe. La razón despeja el camino, muestra que creer no es
+            irracional, y se detiene en el umbral. Lo que hace cruzarlo es la gracia. El católico no afirma
+            haber demostrado la Iglesia como se demuestra un teorema. Afirma que su fe es razonable, y que la
+            pregunta por la autoridad no puede evitarse.</p>
+        </div>
+      </div>
+    </details>
+
+  </div>
+</section>
+
+<!-- ============ VII · OBEDIENCIA DE LA FE ============ -->
+<section id="c7" class="band dark" data-title="Una verdad que no hemos fabricado">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">VII</span> Contemplación</div>
+    <h2>Una verdad que no hemos fabricado</h2>
+    <p class="chapsub">Juan 6, 60-69 · Lucas 22, 31-32 · Romanos 16, 26</p>
+
+    <p class="dropcap">Hasta aquí hemos hablado de otros. De Lutero y Zuinglio, de pastores imaginarios,
+      de un franciscano de Albuquerque. Es el momento de bajar la voz y hablar de nosotros, porque la
+      pregunta de esta página no se resuelve en una discusión. Se resuelve, o no se resuelve, en el
+      corazón de cada uno.</p>
+
+    <p>Existe una manera de elegir que no necesita salir de la Iglesia ni pasar por Wittenberg o Ginebra.
+      Es la del católico que acepta lo que la Iglesia enseña sobre la justicia social y aparta lo que enseña sobre la
+      sexualidad, o al revés. Es la del que reza el Credo los domingos y vive el resto de la semana como si
+      algunas de sus líneas fueran opcionales. San Agustín se lo dijo a un adversario con una frase que
+      parece escrita para nosotros.</p>
+  </div>
+
+  <div class="wrap narrow reveal">
+    <div class="quotecard">Vosotros, que en el Evangelio creéis lo que queréis y lo que no queréis no lo creéis,
+      más que al Evangelio os creéis a vosotros mismos.
+      <span class="who">San Agustín · Contra Fausto el maniqueo, XVII, 3</span></div>
+  </div>
+
+  <div class="wrap narrow reveal">
+    <p>Es la vieja <em>haíresis</em>, la mano sobre la mesa servida. Joseph Ratzinger, en la víspera
+      de ser elegido Papa, describía la atmósfera de nuestra época como una dictadura del relativismo
+      «que no reconoce nada como definitivo y que deja como última medida solo el propio yo y sus
+      antojos».<a class="fn" href="#n29" aria-label="Nota 29">29</a> Esa dictadura no necesita
+      perseguidores. Le basta con que cada uno se instale en el trono vacío del icono de Nicea.</p>
+
+    <p>La alternativa no es apagar la inteligencia. La Escritura habla de la <em>obediencia de la fe</em>
+      (Rom 16, 26), y el Concilio la describe como el acto por el cual el hombre se entrega entera y
+      libremente a Dios, ofreciéndole el homenaje del entendimiento y de la
+      voluntad.<a class="fn" href="#n30" aria-label="Nota 30">30</a> Obedecer, recuerda el Catecismo, viene
+      de <em>ob-audire</em>, escuchar inclinándose hacia quien habla. Es la postura de Pedro en el fresco
+      de Perugino. No está aplastado. Está de rodillas, y la diferencia es inmensa.</p>
+
+    <p>Agustín lo resumió en una fórmula que ha recorrido los siglos. Entiende para creer, cree para entender.<a class="fn" href="#n31" aria-label="Nota 31">31</a>
+      La razón llega hasta la puerta y la reconoce. Después la fe la atraviesa, y del otro lado la razón
+      encuentra más luz de la que tenía, no menos. Newman, que pagó con la pérdida de amigos y de posición
+      su entrada en la Iglesia, escribió que diez mil dificultades no hacen una
+      duda.<a class="fn" href="#n32" aria-label="Nota 32">32</a> Las dificultades son preguntas abiertas
+      de una inteligencia que confía. La duda voluntaria es otra cosa, una inteligencia que se ha retirado
+      la confianza.</p>
+  </div>
+
+  <div class="wrap split rev reveal" style="margin-top:50px">
+    <div>
+      <p>Hay un detalle en la autoridad de Pedro que desarma cualquier triunfalismo. La noche de la Cena,
+        poco antes de anunciarle que lo negaría tres veces, Jesús le dijo algo que no le dijo a ningún otro.</p>
+      <div class="sc">
+        <p>Simón, Simón, mira que Satanás ha solicitado el poder cribaros como trigo; pero yo he rogado por
+          ti, para que tu fe no desfallezca. Y tú, cuando hayas vuelto, confirma a tus hermanos.</p>
+        <span class="sc-ref">Lucas 22, 31-32</span>
+      </div>
+      <p>La firmeza de la Iglesia no descansa en la firmeza de Pedro, que se quebró junto a un brasero ante
+        una criada. Descansa en la oración de Cristo por Pedro. Por eso puede el católico someter su juicio
+        sin sentir que lo entrega a un hombre. Lo entrega a la fidelidad de Aquel que rezó por ese hombre.</p>
+    </div>
+    <figure>
+      <div class="plate">
+        <img loading="lazy" src="img/rubens-llaves.jpg" width="1000" height="1145"
+          alt="Cristo entrega las llaves del cielo a san Pedro, de Pedro Pablo Rubens: Cristo resucitado, envuelto en un manto rojo, entrega las llaves a un Pedro anciano que se inclina con las manos abiertas, rodeado de otros apóstoles.">
+      </div>
+      <figcaption>Pedro Pablo Rubens · <i>Cristo entrega las llaves a san Pedro</i> (c. 1613-1615) · Gemäldegalerie, Berlín
+        <span>Las manos de Pedro se abren para recibir. Son las mismas manos que, una noche, se calentaban
+          junto al fuego mientras negaba.</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:56px">
+    <p>Y queda una última escena, la más necesaria. En la sinagoga de Cafarnaún, Jesús acaba de decir que
+      su carne es verdadera comida y su sangre verdadera bebida. Muchos discípulos se escandalizan.
+      «Es duro este lenguaje. ¿Quién puede escucharlo?» Y Juan anota, con una tristeza contenida, que
+      desde entonces muchos se volvieron atrás y ya no andaban con Él. Jesús no corre tras ellos para
+      rebajar sus palabras. Se vuelve hacia los Doce.</p>
+
+    <div class="sc big">
+      <p>¿También vosotros queréis marcharos?</p>
+      <p>Señor, ¿a quién vamos a ir? Tú tienes palabras de vida eterna.</p>
+      <span class="sc-ref">Juan 6, 67-68</span>
+    </div>
+
+    <p>Pedro tampoco había entendido. No sabía todavía qué era la Eucaristía ni cómo podría darse esa carne.
+      Se quedó porque sabía quién hablaba. Toda la cuestión de la autoridad en la Iglesia, con sus cánones,
+      sus concilios y sus distinciones, desemboca en esa respuesta. No se cree a la Iglesia en lugar de
+      creer a Cristo. Se cree a la Iglesia porque se le cree a Cristo, que la quiso columna y fundamento
+      de la verdad, y que no la dejó sola.</p>
+  </div>
+
+  <div class="wrap split reveal" style="margin-top:56px">
+    <figure>
+      <div class="plate">
+        <img loading="lazy" src="img/agustin-champaigne.jpg" width="1000" height="1291"
+          alt="San Agustín, de Philippe de Champaigne: el santo, revestido de capa pluvial dorada, sostiene una pluma en una mano y un corazón en llamas en la otra, mientras levanta los ojos hacia la palabra VERITAS que resplandece en lo alto; a su lado, una Biblia abierta sobre un atril; a sus pies, libros y rollos caídos.">
+      </div>
+      <figcaption>Philippe de Champaigne · <i>San Agustín</i> (c. 1645-1650) · Los Angeles County Museum of Art
+        <span>La pluma está lista, pero el santo no escribe todavía. Primero mira hacia la Verdad, que no es suya.</span></figcaption>
+    </figure>
+    <div>
+      <p>Champaigne pintó a Agustín en el instante anterior a escribir. Tiene la pluma en una mano y el corazón
+        encendido en la otra. A su lado, la Escritura abierta. Pero sus ojos no están en el libro ni en el papel.
+        Están levantados hacia una palabra que resplandece en lo alto, <em>Veritas</em>.</p>
+      <p>Es quizá la imagen más exacta de lo que pide esta página. Una inteligencia que trabaja, que lee,
+        que escribe y discute, y que antes de todo eso se vuelve hacia una verdad que no ha fabricado y que
+        no le pertenece. La libertad no consiste en ser la medida de lo verdadero. Consiste en poder
+        adherirse a ello. «Conoceréis la verdad, y la verdad os hará libres» (Jn 8, 32).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIII · PARA LA VIDA ============ -->
+<section id="c8" class="band tint" data-title="Para la vida">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">VIII</span> Para la vida</div>
+    <h2>Lo que esto pide de nosotros</h2>
+    <p class="chapsub">Preguntas para la reflexión, examen de conciencia y propósitos</p>
+    <p>Las preguntas que siguen no son un examen escolar. Podés dejarlas abiertas, volver sobre ellas
+      en otro momento o escribir algo breve en el recuadro.</p>
+
+    <div class="reflect" id="reflect">
+      <div class="rq">
+        <label for="r1">¿Hay alguna enseñanza de la Iglesia que, sin decirlo en voz alta, hayas puesto entre paréntesis porque te incomoda?</label>
+        <textarea id="r1" data-k="r1" placeholder="Escribí aquí, si querés…"></textarea>
+      </div>
+      <div class="rq">
+        <label for="r2">Cuando una verdad de fe choca con tu opinión, ¿a cuál de las dos le concedés primero el beneficio de la duda?</label>
+        <textarea id="r2" data-k="r2" placeholder="Escribí aquí, si querés…"></textarea>
+      </div>
+      <div class="rq">
+        <label for="r3">¿Conocés lo que la Iglesia enseña con la misma seriedad con que conocés lo que se dice contra ella?</label>
+        <textarea id="r3" data-k="r3" placeholder="Escribí aquí, si querés…"></textarea>
+      </div>
+      <div class="rq">
+        <label for="r4">¿Cómo hablás de los cristianos de otras confesiones cuando ellos no están presentes?</label>
+        <textarea id="r4" data-k="r4" placeholder="Escribí aquí, si querés…"></textarea>
+      </div>
+    </div>
+    <p class="privacy" id="privacy">Lo que escribas se guarda solo en este dispositivo y no se envía a ningún lugar.
+      <button type="button" id="clearR">Borrar mis notas</button></p>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:50px">
+    <div class="card" style="background:#141936;border-color:rgba(211,173,78,.35);color:#e9e4d6">
+      <div class="tag" style="color:var(--gold-bright)">Examen de conciencia</div>
+      <p style="font-style:italic;color:#cfc8ba;margin-bottom:6px">Despacio, en presencia de Dios. Después de cada pregunta, un momento de silencio.</p>
+      <ol class="examen">
+        <li>¿Me he acercado a las verdades de la fe como quien recibe un don, o como quien revisa una propuesta?</li>
+        <li>¿He hablado de la Iglesia, del Papa o de los obispos con ligereza, con desprecio o con amargura?</li>
+        <li>¿He confundido mi opinión sobre cuestiones discutibles con la fe de la Iglesia, exigiendo a otros lo que la Iglesia no exige?</li>
+        <li>¿He dejado de estudiar lo que creo, por pereza o por miedo a encontrar algo que me pida cambiar?</li>
+        <li>¿He tratado a los hermanos separados con caridad, o los he usado para ganar una discusión?</li>
+        <li>¿He rezado por la unidad de los cristianos, que Cristo pidió al Padre la noche antes de morir?</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="wrap narrow reveal" style="margin-top:46px">
+    <h3 style="text-align:center">Propósitos sencillos</h3>
+    <p style="text-align:center">Quizá baste con tomar uno.</p>
+    <div class="grid g2">
+      <div class="card"><div class="tag good">Conocer</div>
+        <p style="margin:0">Leer cada semana unos pocos números del Catecismo, empezando por los que tratan
+          de la Revelación (nn. 50-141), para conocer de primera mano lo que la Iglesia enseña.</p></div>
+      <div class="card"><div class="tag good">Antes de opinar</div>
+        <p style="margin:0">Cuando una enseñanza difícil aparezca en una conversación, buscar el texto en su
+          fuente antes de defenderla o de rechazarla.</p></div>
+      <div class="card"><div class="tag good">Rezar por los pastores</div>
+        <p style="margin:0">Rezar cada día por el Papa y por el propio obispo, para que confirmen a sus
+          hermanos como Cristo pidió a Pedro.</p></div>
+      <div class="card"><div class="tag good">Por la unidad</div>
+        <p style="margin:0">Ofrecer una vez por semana la oración de Jesús, «que todos sean uno» (Jn 17, 21),
+          pensando en algún cristiano concreto de otra confesión.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IX · ORACIÓN ============ -->
+<section id="oracion" class="oratorio" data-title="Oración">
+  <div class="wrap narrow">
+    <div class="flame" aria-hidden="true"><i></i></div>
+    <div class="eyebrow"><span class="num">IX</span> Oración</div>
+    <h2>Columna y fundamento</h2>
+    <p class="invite">Si podés, leé esta oración en voz baja, deteniéndote donde algo te detenga.</p>
+
+    <div id="prayer">
+      <p class="stanza">Señor Jesucristo,
+        que pusiste las llaves en las manos de Pedro
+        y no en las nuestras,
+        y que rezaste por él para que su fe no desfalleciera,
+        enséñanos a recibir lo que no hemos inventado.</p>
+      <p class="stanza">Danos la humildad del etíope en su carro,
+        que no se avergonzó de pedir un guía,
+        y la docilidad de los hermanos de Antioquía,
+        que recibieron con alegría lo que el Espíritu Santo
+        y los apóstoles habían decidido.</p>
+      <p class="stanza">Líbranos de la mano que elige en tu Evangelio
+        lo que le agrada y deja lo que le pesa.
+        Cuando tu palabra nos resulte dura,
+        no permitas que nos marchemos.
+        Pon en nuestros labios la respuesta de Pedro.
+        ¿A quién iremos? Tú tienes palabras de vida eterna.</p>
+      <p class="stanza">Guarda a tu Iglesia, columna y fundamento de la verdad,
+        y a quienes la sirven enseñando.
+        Reúne en la unidad que pediste al Padre
+        a todos los que invocan tu nombre,
+        y haznos fieles, hasta el final,
+        a la fe transmitida una vez para siempre.
+        Tú que vives y reinas por los siglos de los siglos.</p>
+      <div class="amen">Amén</div>
+    </div>
+    <button type="button" class="slow" id="slowBtn" aria-pressed="false">Rezar estrofa por estrofa</button>
+  </div>
+</section>
+
+<!-- ============ GLOSARIO ============ -->
+<section id="glosario" class="band light" data-title="Glosario">
+  <div class="wrap reveal">
+    <div class="eyebrow"><span class="num">✦</span> Glosario</div>
+    <h2 class="narrow">Conceptos para no confundirse</h2>
+    <label class="sr-only" for="glf">Buscar en el glosario</label>
+    <input class="glfilter narrow" id="glf" type="search" placeholder="Buscar un término…" autocomplete="off">
+    <dl class="glossary" id="gl">
+      <div id="g-apostolica"><dt>Sucesión apostólica</dt><dd>Transmisión ininterrumpida del ministerio de los apóstoles a los obispos mediante la imposición de manos, por la que estos continúan la misión de enseñar, santificar y gobernar (Catecismo, 77 y 861-862).</dd></div>
+      <div id="g-autentico"><dt>Magisterio auténtico no definitivo</dt><dd>Enseñanza del Papa o de los obispos que no se propone como definitiva. Pide un religioso obsequio del entendimiento y de la voluntad, pero no es infalible (c. 752; Catecismo, 892).</dd></div>
+      <div id="g-bautizado"><dt>Bautizado</dt><dd>En el sentido del canon 751, solo puede ser hereje quien ha recibido el bautismo, porque la herejía es un pecado contra una fe ya recibida. El no bautizado que no cree no es hereje.</dd></div>
+      <div id="g-cisma"><dt>Cisma</dt><dd>Rechazo de la sujeción al Romano Pontífice o de la comunión con los miembros de la Iglesia sometidos a él (c. 751). No niega necesariamente un dogma.</dd></div>
+      <div id="g-concilio"><dt>Concilio ecuménico</dt><dd>Asamblea del colegio de los obispos con el Papa y bajo su autoridad, que enseña y decide para toda la Iglesia (Catecismo, 884).</dd></div>
+      <div id="g-confesion"><dt>Confesión de fe (protestante)</dt><dd>Documento doctrinal de una comunión protestante, como la Confesión de Augsburgo o la de Westminster. Obliga dentro de esa comunión como norma subordinada a la Escritura.</dd></div>
+      <div id="g-deposito"><dt>Depósito de la fe</dt><dd>El conjunto de lo revelado, contenido en la Escritura y la Tradición, confiado por los apóstoles a toda la Iglesia (1 Tim 6, 20; Catecismo, 84).</dd></div>
+      <div id="g-definitiva"><dt>Doctrina definitiva</dt><dd>Verdad propuesta de modo definitivo por estar necesariamente unida a lo revelado, aunque no se defina como revelada. Debe aceptarse y mantenerse firmemente (c. 750 § 2).</dd></div>
+      <div id="g-dogma"><dt>Dogma</dt><dd>Verdad contenida en la Revelación que la Iglesia propone, por definición solemne o por su magisterio ordinario y universal, como divinamente revelada y que obliga a una adhesión de fe (c. 750 § 1; Catecismo, 88).</dd></div>
+      <div id="g-material"><dt>Error material</dt><dd>Sostener de buena fe algo contrario a la fe, sin saber que la Iglesia lo enseña como revelado o sin culpa en esa ignorancia. Es un error objetivo, pero no el pecado de herejía.</dd></div>
+      <div id="g-excathedra"><dt>Ex cathedra</dt><dd>«Desde la cátedra». Se dice del Romano Pontífice cuando, como pastor y maestro de todos los fieles, define con autoridad suprema una doctrina de fe o costumbres (Vaticano I, Pastor aeternus, cap. 4).</dd></div>
+      <div id="g-formal"><dt>Herejía formal</dt><dd>Negación o duda pertinaz, por parte de un bautizado, de una verdad de fe divina y católica, sabiendo que la Iglesia la propone como revelada (c. 751).</dd></div>
+      <div id="g-infalibilidad"><dt>Infalibilidad</dt><dd>Don del Espíritu por el que la Iglesia no puede errar al definir la fe. Lo ejercen el Papa al definir ex cathedra y el colegio de los obispos con él. No significa impecabilidad ni que toda palabra del Papa sea infalible (Lumen gentium, 25; Catecismo, 891).</dd></div>
+      <div id="g-libreexamen"><dt>Libre examen</dt><dd>Principio según el cual cada creyente, iluminado por el Espíritu, puede y debe juzgar por sí mismo el sentido de la Escritura. Las tradiciones protestantes clásicas lo matizan con confesiones y la lectura comunitaria.</dd></div>
+      <div id="g-magisterio"><dt>Magisterio</dt><dd>La función de enseñar con autoridad recibida de Cristo, que ejercen el Papa y los obispos en comunión con él, al servicio de la Palabra de Dios (Dei Verbum, 10; Catecismo, 85-86).</dd></div>
+      <div id="g-opinion"><dt>Opinión teológica</dt><dd>Posición sobre una cuestión que la Iglesia no ha resuelto. Los católicos pueden sostener opiniones distintas sin faltar a la fe.</dd></div>
+      <div id="g-pertinacia"><dt>Pertinacia</dt><dd>Persistencia consciente y voluntaria en negar o dudar de una verdad, después de conocer que la Iglesia la propone como de fe. Sin pertinacia no hay herejía formal.</dd></div>
+      <div id="g-perspicuidad"><dt>Perspicuidad de la Escritura</dt><dd>Doctrina protestante según la cual lo necesario para la salvación está expuesto en la Escritura con suficiente claridad para ser entendido por todos usando los medios ordinarios (Confesión de Westminster, I, 7).</dd></div>
+      <div id="g-sensus"><dt>Sentido sobrenatural de la fe</dt><dd><i>Sensus fidei</i>. Capacidad que el Espíritu da a todo el Pueblo de Dios, guiado por el Magisterio, de reconocer y adherirse indefectiblemente a la fe (Lumen gentium, 12; Catecismo, 889).</dd></div>
+      <div id="g-solascriptura"><dt>Sola Scriptura</dt><dd>Principio de la Reforma según el cual la Escritura es la única norma infalible de fe. Los reformadores clásicos no rechazaban los credos antiguos, pero los subordinaban a ella.</dd></div>
+      <div id="g-suficiencia"><dt>Suficiencia de la revelación</dt><dd>Plenitud de lo que Dios ha revelado en Cristo, que no espera nuevas revelaciones públicas (Catecismo, 66). Debe distinguirse de la suficiencia de un método de interpretación.</dd></div>
+      <div id="g-tradicion"><dt>Tradición</dt><dd>La transmisión viva de la Palabra de Dios confiada por Cristo y el Espíritu a los apóstoles y a sus sucesores. Forma con la Escritura un solo depósito (Dei Verbum, 9-10; 2 Tes 2, 15).</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ REFERENCIAS ============ -->
+<section id="referencias" class="band tint" data-title="Notas, fuentes y créditos">
+  <div class="wrap narrow reveal">
+    <div class="eyebrow"><span class="num">✦</span> Para quien quiera verificar</div>
+    <h2>Notas, fuentes y créditos</h2>
+
+    <details class="refs" id="notas">
+      <summary>Notas</summary>
+      <div class="inner">
+        <ol class="notes">
+          <li id="n1">Pietro Perugino, <i>La entrega de las llaves a san Pedro</i>, fresco, 1481-1482, en el ciclo de la vida de Cristo de la Capilla Sixtina. En el grupo de la derecha se suelen identificar retratos de contemporáneos del pintor. El cónclave para la elección del Romano Pontífice se celebra en esa capilla.</li>
+          <li id="n2">Catecismo de la Iglesia Católica, n. 553: «El poder de "atar y desatar" significa la autoridad para absolver los pecados, pronunciar sentencias doctrinales y tomar decisiones disciplinares en la Iglesia». Sobre la llave del mayordomo, Is 22, 20-22.</li>
+          <li id="n3">Catecismo, n. 818, citando a Vaticano II, decreto <i>Unitatis redintegratio</i>, 3.</li>
+          <li id="n4">Judas 3. La expresión griega <i>hápax</i> indica algo dado una sola vez y de modo definitivo.</li>
+          <li id="n5">San Vicente de Lérins, <i>Conmonitorio</i> (434), cap. 2: «ut paene quot homines sunt, tot illinc sententiae erui posse videantur». En el mismo capítulo formula su célebre regla: mantener «lo que ha sido creído en todas partes, siempre y por todos».</li>
+          <li id="n6">El alcance exacto de 2 Pe 1, 20 se discute entre los exegetas: puede referirse al origen de la profecía, que no nace de la iniciativa del profeta, o a su interpretación. Ambas lecturas coinciden en que la Escritura procede del Espíritu y no del arbitrio humano. Ver <i>Dei Verbum</i>, 12, que pide leer la Escritura «con el mismo Espíritu con que fue escrita».</li>
+          <li id="n7">San Ireneo de Lyon, <i>Adversus haereses</i>, I, 8, 1. La cita se ofrece como paráfrasis fiel del pasaje, que en el original es más extenso.</li>
+          <li id="n8">Concilio Vaticano II, constitución dogmática <i>Dei Verbum</i>, 10; Catecismo, nn. 85-87. El n. 87 recoge Lc 10, 16: «Quien a vosotros os escucha, a mí me escucha».</li>
+          <li id="n9">San Ireneo, <i>Adversus haereses</i>, III, 4, 1. Sobre el depósito, 1 Tim 6, 20 y 2 Tim 1, 14; Catecismo, nn. 84 y 97.</li>
+          <li id="n10">Coloquio de Marburgo, 1-4 de octubre de 1529. Los Artículos de Marburgo, firmados por Lutero, Zuinglio, Melanchthon, Ecolampadio y otros, recogen el acuerdo en catorce puntos y el desacuerdo, en el decimoquinto, sobre la presencia corporal de Cristo en el sacramento. El episodio de la tiza está en los relatos de los participantes y se repite en las biografías de Lutero.</li>
+          <li id="n11">Fuentes de las posiciones resumidas: Confesión de Augsburgo (1530), arts. IX y X, y Catecismo Menor de Lutero, sobre bautismo y Cena; Confesión de Westminster (1646), caps. III, IX y XVII; Artículos de la Remonstrancia (1610); Lutero, <i>De servo arbitrio</i> (1525); John Wesley, sermones sobre la gracia preveniente. Cada tradición conoce matices internos que aquí no pueden desarrollarse.</li>
+          <li id="n12">Concilio de Trento, sesión VI (1547), decreto sobre la justificación, cap. 12 y can. 4 (DS 1540, 1554); sesión VII (1547), cánones sobre el bautismo, can. 5 (DS 1618); sesión XIII (1551), decreto sobre la Eucaristía, can. 1 (DS 1651). Sobre la controversia <i>de auxiliis</i>, fórmula comunicada por orden de Pablo V el 5 de septiembre de 1607 (DS 1997).</li>
+          <li id="n13">Génesis 17, 9-14.</li>
+          <li id="n14">Hechos 16, 4 (<i>tà dógmata tà kekriména</i>); Lucas 2, 1 (<i>dógma parà Kaísaros Augoústou</i>).</li>
+          <li id="n15">San Clemente Romano, <i>Carta a los Corintios</i>, 42 y 44, 1-2.</li>
+          <li id="n16">San Ignacio de Antioquía, <i>Carta a los de Esmirna</i>, 8, 1-2. Es el testimonio escrito más antiguo conservado de la expresión <i>he katholiké ekklesía</i>.</li>
+          <li id="n17">San Ireneo, <i>Adversus haereses</i>, III, 3, 1 y III, 4, 1, aquí en paráfrasis.</li>
+          <li id="n18">San Atanasio, <i>De synodis</i>, 5, aquí en paráfrasis.</li>
+          <li id="n19">Código de Derecho Canónico, cc. 750 § 1-2, 751 y 752. Catecismo, nn. 88, 2088-2089.</li>
+          <li id="n20">Concilio Vaticano I, constitución <i>Pastor aeternus</i>, cap. 4 (DS 3074); Vaticano II, <i>Lumen gentium</i>, 25; Catecismo, nn. 888-892.</li>
+          <li id="n21">Confesión de fe de Westminster (1646), cap. I, 7 y I, 10, en traducción propia. Una formulación análoga del primado de la Escritura sobre las demás normas puede verse en la Fórmula de Concordia luterana (1577), Epítome, «Regla y norma». Los Treinta y nueve artículos anglicanos (1571) reconocen a la Iglesia «autoridad en las controversias de fe» (art. XX), y afirman a la vez que los concilios generales «pueden errar, y a veces han errado» (art. XXI).</li>
+          <li id="n22">Richard Rohr, OFM, <i>The Universal Christ: How a Forgotten Reality Can Change Everything We See, Hope For, and Believe</i>, Nueva York, Convergent Books, 2019. El Center for Action and Contemplation fue fundado por él en Albuquerque (Nuevo México) en 1987. Las críticas mencionadas proceden de comentaristas y teólogos, no de documentos de la Santa Sede.</li>
+          <li id="n23">Concilio de Calcedonia (451), definición de fe (DS 301-302); Catecismo, n. 467.</li>
+          <li id="n24">Congregación para la Doctrina de la Fe, <i>Notificación sobre los escritos del P. Anthony de Mello, SJ</i> (24 de junio de 1998); <i>Notificación sobre el libro «Jesus Symbol of God» del P. Roger Haight, SJ</i> (13 de diciembre de 2004). Se citan solo como ejemplos de que el procedimiento existe y se ejerce públicamente.</li>
+          <li id="n25">San Vicente de Lérins, <i>Conmonitorio</i>, cap. 23: «in eodem scilicet dogmate, eodem sensu eademque sententia».</li>
+          <li id="n26">Sobre San Agustín y la frase «Roma ha hablado, la causa está terminada»: no aparece así en sus obras. Es una condensación posterior de su <i>Sermón</i> 131, 10, donde dice, a propósito de la controversia pelagiana, que las decisiones de dos concilios fueron enviadas a la Sede Apostólica y de allí llegaron las respuestas: «causa finita est; utinam aliquando finiatur error». Por esa razón no se la cita en el cuerpo de esta página como frase literal.</li>
+          <li id="n27">Concilio Vaticano I, constitución <i>Dei Filius</i>, cap. 3 (DS 3009, 3013). Ver también Catecismo, n. 156.</li>
+          <li id="n28">Juan Calvino, <i>Institución de la religión cristiana</i>, I, 7, 4-5. La expresión de R. C. Sproul («a fallible collection of infallible books») aparece en varias de sus obras y conferencias sobre la Escritura.</li>
+          <li id="n29">Joseph Ratzinger, homilía en la Misa <i>pro eligendo Romano Pontifice</i>, Basílica de San Pedro, 18 de abril de 2005.</li>
+          <li id="n30">Concilio Vaticano II, <i>Dei Verbum</i>, 5; Catecismo, nn. 143-144.</li>
+          <li id="n31">San Agustín, <i>Sermón</i> 43, 7, 9: «Intellege ut credas, verbum meum; crede ut intellegas, verbum Dei».</li>
+          <li id="n32">John Henry Newman, <i>Apologia pro vita sua</i> (1864), cap. V: «Ten thousand difficulties do not make one doubt». Sobre la duda voluntaria e involuntaria, Catecismo, n. 2088.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details class="refs">
+      <summary>Fuentes bíblicas y documentos</summary>
+      <div class="inner">
+        <p>Las citas bíblicas se ofrecen en traducción castellana próxima a la <i>Biblia de Jerusalén</i>,
+          cotejada con el texto griego, con leves adaptaciones de estilo. Pasajes principales: 1 Tim 3, 14-16;
+          Mt 16, 18-19; Mt 18, 17-18; Mt 28, 19-20; Lc 10, 16; Lc 22, 31-32; Jn 6, 60-69; Jn 16, 13; Jn 17, 21;
+          Hch 1, 20-26; Hch 8, 26-38; Hch 15, 1-35; Hch 16, 4-5; 2 Tes 2, 15; 2 Tim 2, 2; 2 Pe 1, 20-21; 2 Pe 3, 16;
+          1 Jn 4, 1-6; Jds 3.</p>
+        <p>Magisterio: Código de Derecho Canónico (1983), cc. 750-752; Catecismo de la Iglesia Católica,
+          nn. 85-87, 88, 156, 553, 818, 888-892, 2088-2089; Concilio Vaticano II, <i>Dei Verbum</i>, 5 y 10,
+          <i>Lumen gentium</i>, 12 y 25, <i>Unitatis redintegratio</i>, 3; Concilio Vaticano I, <i>Dei Filius</i> y
+          <i>Pastor aeternus</i>; Concilio de Trento, sesiones VI, VII y XIII.</p>
+        <p>Padres: San Clemente Romano, <i>Carta a los Corintios</i>; San Ignacio de Antioquía, <i>Carta a los
+          de Esmirna</i>; San Ireneo de Lyon, <i>Contra las herejías</i>; San Atanasio, <i>De synodis</i>;
+          San Agustín, <i>Contra la carta de Manes llamada «del fundamento»</i>, <i>Contra Fausto</i>,
+          <i>Sermones</i> 43 y 131; San Vicente de Lérins, <i>Conmonitorio</i>.</p>
+        <p>Fuentes protestantes: Artículos de Marburgo (1529); Confesión de Augsburgo (1530); Treinta y nueve
+          artículos (1571); Fórmula de Concordia (1577); Confesión de Westminster (1646); Juan Calvino,
+          <i>Institución</i>, I, 7.</p>
+        <p>Las citas patrísticas marcadas como paráfrasis resumen el pasaje sin pretender literalidad.</p>
+      </div>
+    </details>
+
+    <details class="refs" id="creditos">
+      <summary>Créditos de las imágenes</summary>
+      <div class="inner">
+        <p>Todas las obras son de dominio público por antigüedad. Las reproducciones proceden de Wikimedia
+          Commons, donde están catalogadas como fotografías fieles de obras bidimensionales en dominio público
+          (licencia <i>PD-Art</i>), sin que la reproducción genere nuevos derechos. No se ha usado ninguna
+          imagen generada por inteligencia artificial.</p>
+        <table class="credits">
+          <thead><tr><th>Obra</th><th>Autor y fecha</th><th>Ubicación</th><th>Fuente y derechos</th></tr></thead>
+          <tbody>
+            <tr><td data-h="Obra"><i>La entrega de las llaves a san Pedro</i> (portada)</td><td data-h="Autor">Pietro Perugino, 1481-1482, fresco</td><td data-h="Ubicación">Capilla Sixtina, Ciudad del Vaticano</td>
+              <td data-h="Fuente"><a href="https://commons.wikimedia.org/wiki/File:Perugino_-_Entrega_de_las_llaves_a_San_Pedro_(Capilla_Sixtina,_1481-82).jpg" rel="noopener">Wikimedia Commons</a> · PD-Art (PD-old, autor fallecido en 1523)</td></tr>
+            <tr><td data-h="Obra"><i>La disputa del Sacramento</i></td><td data-h="Autor">Rafael Sanzio, 1509-1510, fresco</td><td data-h="Ubicación">Stanza della Segnatura, Museos Vaticanos</td>
+              <td data-h="Fuente"><a href="https://commons.wikimedia.org/wiki/File:Raphael1a.jpg" rel="noopener">Wikimedia Commons</a> · PD-Art (PD-old, autor fallecido en 1520). Recorte de la luneta.</td></tr>
+            <tr><td data-h="Obra"><i>El Primer Concilio de Nicea</i></td><td data-h="Autor">Miguel Damaskinós, 1591, temple sobre tabla</td><td data-h="Ubicación">Heraklion (Creta), colección de Santa Catalina de los Sinaítas</td>
+              <td data-h="Fuente"><a href="https://commons.wikimedia.org/wiki/File:First_Council_of_Nicaea_Michael_Damaskinos.png" rel="noopener">Wikimedia Commons</a> · PD-old-70 / PD-US-expired</td></tr>
+            <tr><td data-h="Obra"><i>Cristo entrega las llaves del cielo a san Pedro</i></td><td data-h="Autor">Pedro Pablo Rubens, c. 1613-1615, óleo</td><td data-h="Ubicación">Gemäldegalerie, Staatliche Museen zu Berlin (cat. B.116)</td>
+              <td data-h="Fuente"><a href="https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_(1577-1640)_-_Christ_Giving_the_Keys_of_Heaven_to_Saint_Peter_-_B.116_-_Gem%C3%A4ldegalerie.jpg" rel="noopener">Wikimedia Commons</a> · PD-Art (PD-old, autor fallecido en 1640)</td></tr>
+            <tr><td data-h="Obra"><i>San Agustín</i></td><td data-h="Autor">Philippe de Champaigne, c. 1645-1650, óleo sobre lienzo</td><td data-h="Ubicación">Los Angeles County Museum of Art (M.88.177)</td>
+              <td data-h="Fuente"><a href="https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_Saint_Augustine_-_LACMA_-_without_frame.jpg" rel="noopener">Wikimedia Commons</a> · PD-Art (PD-old, autor fallecido en 1674)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+</main>
+
+<button type="button" class="fab" id="fab" aria-expanded="false" aria-controls="navpanel">
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+  Índice <span class="cur" id="fabcur"></span>
+</button>
+<nav class="navpanel" id="navpanel" hidden aria-label="Navegación por capítulos"></nav>
+<div id="glpop" role="tooltip" hidden></div>
+
+<footer>
+  <svg class="rosette" viewBox="0 0 100 100" fill="none" stroke="#d3ad4e" stroke-width="1" aria-hidden="true">
+    <circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="6" fill="#d3ad4e" stroke="none"/>
+    <g opacity=".8"><circle cx="50" cy="20" r="14"/><circle cx="50" cy="80" r="14"/><circle cx="20" cy="50" r="14"/><circle cx="80" cy="50" r="14"/></g>
+  </svg>
+  <p class="big">“Señor, ¿a quién vamos a ir? Tú tienes palabras de vida eterna.”<br>
+    <span style="font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;font-family:'Cinzel',serif;color:#a8997d;font-style:normal">Juan 6, 68</span></p>
+  <p>Apologética y meditación sobre la autoridad de la Iglesia · para estudiar, orar y compartir.<br>
+    Obras de dominio público (Perugino, Rafael, Damaskinós, Rubens, Champaigne · vía Wikimedia Commons).</p>
+  <p class="lat">Ad maiorem Dei gloriam</p>
+</footer>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* progreso de lectura */
+  const bar=document.getElementById('progress');
+  function prog(){const h=document.documentElement;const max=h.scrollHeight-h.clientHeight;
+    const p=max>0?Math.min(100,h.scrollTop/max*100):0;bar.style.width=p+'%';bar.setAttribute('aria-valuenow',Math.round(p));}
+  addEventListener('scroll',prog,{passive:true});prog();
+
+  /* aparición suave */
+  if(!reduce && 'IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.08});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  } else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+
+  /* índice flotante + capítulo actual */
+  const secs=[...document.querySelectorAll('section[data-title]')];
+  const fab=document.getElementById('fab'),panel=document.getElementById('navpanel'),cur=document.getElementById('fabcur');
+  const roman=['I','II','III','IV','V','VI','VII','VIII','IX'];
+  secs.forEach((s,i)=>{const a=document.createElement('a');a.href='#'+s.id;
+    a.innerHTML='<span class="n">'+(roman[i]||'✦')+'</span>'+s.dataset.title;
+    a.addEventListener('click',()=>togglePanel(false));panel.appendChild(a);});
+  function togglePanel(open){panel.hidden=!open;fab.setAttribute('aria-expanded',open);}
+  fab.addEventListener('click',()=>togglePanel(panel.hidden));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){togglePanel(false);hideGl();}});
+  document.addEventListener('click',e=>{if(!panel.hidden&&!panel.contains(e.target)&&!fab.contains(e.target))togglePanel(false);});
+  const lectio=document.getElementById('lectio');
+  function onScroll(){
+    fab.classList.toggle('show',lectio.getBoundingClientRect().top<innerHeight*.3);
+    let active=null;for(const s of secs){if(s.getBoundingClientRect().top<innerHeight*.4)active=s;}
+    cur.textContent=active?'· '+active.dataset.title:'';
+    panel.querySelectorAll('a').forEach(a=>a.classList.toggle('on',active&&a.hash==='#'+active.id));
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* notas desplegables en línea */
+  document.querySelectorAll('a.fn').forEach(a=>{
+    a.setAttribute('role','button');a.setAttribute('aria-expanded','false');
+    a.addEventListener('click',e=>{
+      e.preventDefault();
+      const host=a.closest('p,.quotecard,.objection,.answer,.tb,.note')||a.parentElement;
+      const id=a.hash.slice(1);
+      const existing=host.nextElementSibling;
+      if(existing&&existing.classList.contains('fn-pop')&&existing.dataset.n===id){existing.remove();a.setAttribute('aria-expanded','false');return;}
+      const src=document.getElementById(id);if(!src)return;
+      const pop=document.createElement('div');pop.className='fn-pop';pop.dataset.n=id;pop.setAttribute('role','note');
+      pop.innerHTML='<button class="close" aria-label="Cerrar nota">✕</button><strong>Nota '+a.textContent+'.</strong> '+src.innerHTML;
+      pop.querySelector('.close').addEventListener('click',()=>{pop.remove();a.setAttribute('aria-expanded','false');a.focus();});
+      if(existing&&existing.classList.contains('fn-pop'))existing.remove();
+      host.after(pop);a.setAttribute('aria-expanded','true');
+    });
+  });
+
+  /* glosario emergente */
+  const pop=document.getElementById('glpop');let glFrom=null;
+  function hideGl(){pop.hidden=true;if(glFrom){glFrom.setAttribute('aria-expanded','false');glFrom=null;}}
+  document.querySelectorAll('a.gl').forEach(a=>{
+    a.setAttribute('role','button');a.setAttribute('aria-expanded','false');a.setAttribute('aria-describedby','glpop');
+    a.addEventListener('click',e=>{
+      e.preventDefault();e.stopPropagation();
+      if(glFrom===a){hideGl();return;}
+      const d=document.getElementById(a.hash.slice(1));if(!d)return;
+      pop.innerHTML='<span class="t">'+d.querySelector('dt').textContent+'</span>'+d.querySelector('dd').innerHTML+
+        '<br><a class="more" href="'+a.hash+'">Ver en el glosario →</a>';
+      pop.hidden=false;
+      const r=a.getBoundingClientRect();const w=Math.min(340,innerWidth-24);
+      pop.style.left=Math.max(12,Math.min(r.left+scrollX,scrollX+innerWidth-w-12))+'px';
+      pop.style.top=(r.bottom+scrollY+8)+'px';
+      if(glFrom)glFrom.setAttribute('aria-expanded','false');
+      glFrom=a;a.setAttribute('aria-expanded','true');
+      pop.querySelector('.more').addEventListener('click',()=>hideGl());
+    });
+  });
+  document.addEventListener('click',e=>{if(!pop.hidden&&!pop.contains(e.target))hideGl();});
+  addEventListener('resize',hideGl);
+
+  /* filtro del glosario */
+  const glf=document.getElementById('glf');
+  glf.addEventListener('input',()=>{const q=glf.value.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+    document.querySelectorAll('#gl > div').forEach(d=>{const t=d.textContent.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');d.hidden=q&&!t.includes(q);});});
+
+  /* dos pastores: pestañas */
+  const tabs=[...document.querySelectorAll('.chips [role=tab]')];
+  function sel(t,focus){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;
+    document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});if(focus)t.focus();}
+  tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));
+    t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();
+      sel(tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length],true);}});});
+  sel(tabs[0]);
+
+  /* Concilio de Jerusalén: resaltar elementos */
+  const council=document.getElementById('council'),cex=document.getElementById('cexplain');
+  const EXPL={a:'Autoridad visible. Personas concretas, reunidas en un lugar, a las que se puede acudir y que deciden.',
+    e:'Asistencia del Espíritu. La asamblea reconoce la acción de Dios y le atribuye su decisión.',
+    v:'Carácter vinculante. Lo decidido se entrega a las Iglesias para ser observado, no solo considerado.'};
+  const fbtns=[...council.querySelectorAll('.cfilters button')];
+  fbtns.forEach(b=>b.addEventListener('click',()=>{
+    const on=b.getAttribute('aria-pressed')!=='true';
+    fbtns.forEach(x=>x.setAttribute('aria-pressed',x===b&&on));
+    council.classList.toggle('filtering',on);
+    council.querySelectorAll('.cstep').forEach(s=>s.classList.toggle('hit',on&&s.dataset.t.split(' ').includes(b.dataset.f)));
+    cex.textContent=on?EXPL[b.dataset.f]:'El recorrido completo, de la controversia a la recepción.';
+  }));
+
+  /* abrir <details> cuando un enlace apunta dentro de ellos */
+  function openTarget(){const id=location.hash.slice(1);if(!id)return;const t=document.getElementById(id);if(!t)return;
+    let d=t.closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details');}
+    if(t.tagName==='DETAILS')t.open=true;}
+  addEventListener('hashchange',openTarget);openTarget();
+
+  /* reflexión: guardado local */
+  const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},
+    set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}},
+    del(k){try{localStorage.removeItem(k)}catch(e){}}};
+  const tas=[...document.querySelectorAll('#reflect textarea')];let canSave=true;
+  tas.forEach(t=>{const v=store.get('lf-custodia-'+t.dataset.k);if(v)t.value=v;
+    t.addEventListener('input',()=>{canSave=store.set('lf-custodia-'+t.dataset.k,t.value)&&canSave;
+      if(!canSave)document.getElementById('privacy').firstChild.textContent='En este navegador no es posible guardar notas; lo que escribas se perderá al cerrar la página. ';});});
+  document.getElementById('clearR').addEventListener('click',()=>{tas.forEach(t=>{t.value='';store.del('lf-custodia-'+t.dataset.k);});});
+
+  /* oración estrofa por estrofa */
+  const ora=document.getElementById('oracion'),sb=document.getElementById('slowBtn');
+  const st=[...ora.querySelectorAll('.stanza')];let idx=-1;
+  sb.addEventListener('click',()=>{
+    if(!ora.classList.contains('slowmode')){ora.classList.add('slowmode');idx=0;}
+    else idx++;
+    if(idx>=st.length){ora.classList.remove('slowmode');st.forEach(s=>s.classList.remove('lit'));idx=-1;
+      sb.textContent='Rezar estrofa por estrofa';sb.setAttribute('aria-pressed','false');return;}
+    st.forEach((s,i)=>s.classList.toggle('lit',i<=idx));
+    sb.setAttribute('aria-pressed','true');
+    sb.textContent=idx<st.length-1?'Siguiente estrofa':'Mostrar toda la oración';
+    st[idx].scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
+  });
+})();
+</script>
+</body>
+</html>
