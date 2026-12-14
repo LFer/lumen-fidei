@@ -472,6 +472,27 @@
   .oratorio.slowmode .stanza.lit{opacity:1}
   @media(max-width:600px){.oratorio .stanza{font-size:1.2rem}}
 
+  /* ---------- escuchar ---------- */
+  .listen{display:flex;align-items:center;gap:14px;margin:-8px 0 30px;padding:10px 16px 10px 10px;
+    background:var(--card);border:1px solid rgba(169,132,42,.35);border-radius:40px;max-width:520px;
+    box-shadow:0 12px 30px -24px rgba(33,27,18,.6)}
+  .listen .play{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);cursor:pointer;
+    background:var(--oxblood);color:#fbf5e7;display:flex;align-items:center;justify-content:center;transition:.2s}
+  .listen .play:hover{background:var(--oxblood-deep)}
+  .listen .play svg{width:16px;height:16px}
+  .listen .meta{flex:1;min-width:0}
+  .listen .lt{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);font-weight:600;display:flex;justify-content:space-between;gap:10px}
+  .listen .lt .time{font-family:'EB Garamond',serif;letter-spacing:0;text-transform:none;font-size:.85rem;color:var(--ink-soft);font-weight:400}
+  .listen .bar{position:relative;height:4px;background:rgba(169,132,42,.25);border-radius:2px;margin-top:8px;cursor:pointer}
+  .listen .bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--gold),var(--oxblood));border-radius:2px}
+  .listen .bar:focus-visible{outline:2px solid var(--gold-bright);outline-offset:4px}
+  .listen .rate{flex:none;font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.08em;font-weight:600;background:none;
+    border:1px solid rgba(169,132,42,.45);color:var(--gold-ink);border-radius:20px;padding:5px 9px;cursor:pointer;min-width:44px}
+  .listen .who{display:block;font-family:'EB Garamond',serif;font-style:italic;font-size:.8rem;letter-spacing:0;text-transform:none;color:var(--ink-soft);font-weight:400;margin-top:4px}
+  .band.dark .listen{background:rgba(255,255,255,.05);border-color:rgba(211,173,78,.35)}
+  .listen .lt .time{white-space:nowrap}
+  @media(max-width:600px){.listen{border-radius:14px;gap:10px}.listen .lt .long{display:none}}
+
   /* ---------- referencias ---------- */
   details.refs{background:var(--card);border:1px solid rgba(169,132,42,.32);border-radius:4px;margin-bottom:14px}
   details.refs > summary{cursor:pointer;padding:18px 22px;font-family:'Cinzel',serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oxblood);font-weight:600}
@@ -621,6 +642,17 @@
     <div class="eyebrow"><span class="num">I</span> La pregunta</div>
     <h2>Unas llaves sobre la plaza</h2>
     <p class="chapsub">Mateo 16, 13-19 · Isaías 22, 22</p>
+    <div class="listen" data-src="audio/01-llaves.mp3" data-dur="4:01">
+      <button type="button" class="play" aria-label="Escuchar el capítulo I">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> este capítulo</span></span><span class="time">4:01</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
 
     <p class="dropcap">En una pared de la Capilla Sixtina, Pietro Perugino pintó una plaza inmensa,
       de losas claras que se alejan hasta un templo de cúpula dorada. Delante de todo, Cristo tiende
@@ -1943,6 +1975,37 @@
     let d=t.closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details');}
     if(t.tagName==='DETAILS')t.open=true;}
   addEventListener('hashchange',openTarget);openTarget();
+
+  /* escuchar: reproductor por capítulo */
+  const PLAY='M7 4.5v15l12-7.5z',PAUSE='M6 4.5h4v15H6zM14 4.5h4v15h-4z';
+  const fmt=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0');};
+  const players=[];
+  document.querySelectorAll('.listen').forEach(box=>{
+    const au=new Audio();au.preload='none';
+    const btn=box.querySelector('.play'),ico=box.querySelector('.ico'),bar=box.querySelector('.bar'),fill=bar.querySelector('i'),
+      tm=box.querySelector('.time'),rate=box.querySelector('.rate');
+    const rates=[1,1.25,1.5,0.85];let ri=0;
+    players.push(au);
+    function ui(){const on=!au.paused;ico.setAttribute('d',on?PAUSE:PLAY);
+      btn.setAttribute('aria-label',(on?'Pausar':'Escuchar')+' el capítulo');}
+    btn.addEventListener('click',()=>{
+      if(!au.src)au.src=box.dataset.src;
+      if(au.paused){players.forEach(p=>{if(p!==au)p.pause();});au.play().catch(()=>{});}else au.pause();
+    });
+    au.addEventListener('play',ui);au.addEventListener('pause',ui);au.addEventListener('ended',()=>{au.currentTime=0;ui();});
+    au.addEventListener('timeupdate',()=>{const p=au.duration?au.currentTime/au.duration*100:0;
+      fill.style.width=p+'%';bar.setAttribute('aria-valuenow',Math.round(p));
+      tm.textContent=fmt(au.currentTime)+' / '+(au.duration?fmt(au.duration):box.dataset.dur);});
+    function seek(frac){if(!au.src)au.src=box.dataset.src;
+      const go=()=>{au.currentTime=Math.min(.999,Math.max(0,frac))*au.duration;};
+      if(au.duration)go();else au.addEventListener('loadedmetadata',go,{once:true}),au.load();}
+    bar.addEventListener('click',e=>{const r=bar.getBoundingClientRect();seek((e.clientX-r.left)/r.width);});
+    bar.addEventListener('keydown',e=>{if(!au.duration)return;
+      if(e.key==='ArrowRight'){e.preventDefault();au.currentTime=Math.min(au.duration,au.currentTime+10);}
+      if(e.key==='ArrowLeft'){e.preventDefault();au.currentTime=Math.max(0,au.currentTime-10);}});
+    rate.addEventListener('click',()=>{ri=(ri+1)%rates.length;au.playbackRate=rates[ri];
+      rate.textContent=String(rates[ri]).replace('.',',')+'×';});
+  });
 
   /* reflexión: guardado local */
   const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},
