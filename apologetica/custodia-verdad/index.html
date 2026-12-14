@@ -489,7 +489,11 @@
   .listen .rate{flex:none;font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.08em;font-weight:600;background:none;
     border:1px solid rgba(169,132,42,.45);color:var(--gold-ink);border-radius:20px;padding:5px 9px;cursor:pointer;min-width:44px}
   .listen .who{display:block;font-family:'EB Garamond',serif;font-style:italic;font-size:.8rem;letter-spacing:0;text-transform:none;color:var(--ink-soft);font-weight:400;margin-top:4px}
-  .band.dark .listen{background:rgba(255,255,255,.05);border-color:rgba(211,173,78,.35)}
+  .band.dark .listen,.oratorio .listen{background:rgba(255,255,255,.05);border-color:rgba(211,173,78,.35)}
+  .band.dark .listen .lt,.oratorio .listen .lt{color:var(--gold-bright)}
+  .band.dark .listen .lt .time,.band.dark .listen .who,.oratorio .listen .lt .time,.oratorio .listen .who{color:#cfc8ba}
+  .band.dark .listen .rate,.oratorio .listen .rate{color:var(--gold-pale);border-color:rgba(211,173,78,.45)}
+  .oratorio .listen{margin:0 auto 40px;text-align:left}
   .listen .lt .time{white-space:nowrap}
   @media(max-width:600px){.listen{border-radius:14px;gap:10px}.listen .lt .long{display:none}}
 
@@ -723,6 +727,17 @@
     <div class="eyebrow"><span class="num">II</span> Pensar con orden</div>
     <h2>La verdad, quien la conoce y quien juzga</h2>
     <p class="chapsub">Hechos 8, 26-35 · Judas 3 · 2 Pedro 3, 16</p>
+    <div class="listen" data-src="audio/02-verdad.mp3" data-dur="5:45">
+      <button type="button" class="play" aria-label="Escuchar el capítulo II">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> este capítulo</span></span><span class="time">5:45</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
 
     <p class="dropcap">Por el camino que baja de Jerusalén a Gaza avanza un carro. Lo ocupa un alto
       funcionario de la reina de Etiopía que vuelve de adorar y lee en voz alta al profeta Isaías,
@@ -840,6 +855,17 @@
     <div class="eyebrow"><span class="num">III</span> La paradoja</div>
     <h2>Dos pastores y una misma Biblia</h2>
     <p class="chapsub">Marburgo, octubre de 1529 · El problema de la adjudicación doctrinal</p>
+    <div class="listen" data-src="audio/03-pastores.mp3" data-dur="6:52">
+      <button type="button" class="play" aria-label="Escuchar el capítulo III">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> este capítulo</span></span><span class="time">6:52</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
 
     <p class="dropcap">En octubre de 1529, el landgrave Felipe de Hesse reunió en su castillo de
       Marburgo a Martín Lutero y a Ulrico Zuinglio. Quería una alianza entre los reformadores, y para
@@ -1058,6 +1084,17 @@
     <div class="eyebrow"><span class="num">IV</span> El primer concilio</div>
     <h2>Lo que ocurrió en Jerusalén</h2>
     <p class="chapsub">Hechos 15, 1-35 · Hechos 16, 4-5</p>
+    <div class="listen" data-src="audio/04-jerusalen.mp3" data-dur="7:31">
+      <button type="button" class="play" aria-label="Escuchar el capítulo IV">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> este capítulo</span></span><span class="time">7:31</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
 
     <p class="dropcap">Antioquía, hacia el año 49. La comunidad cristiana crece entre paganos convertidos
       y la alegría es grande. Entonces llegan algunos venidos de Judea y enseñan a los hermanos una
@@ -1253,6 +1290,17 @@
     <div class="eyebrow"><span class="num">V</span> Precisiones</div>
     <h2>Lo que la Iglesia llama herejía</h2>
     <p class="chapsub">Código de Derecho Canónico, cánones 750-752 · Catecismo, 2089</p>
+    <div class="listen" data-src="audio/05-herejia.mp3" data-dur="4:43">
+      <button type="button" class="play" aria-label="Escuchar el capítulo V">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> este capítulo</span></span><span class="time">4:43</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
 
     <p class="dropcap">La palabra griega <em>haíresis</em> viene de un verbo que significa tomar,
       escoger. Antes de convertirse en un término técnico describía un gesto muy humano, el de la mano
@@ -1335,6 +1383,17 @@
     <div class="eyebrow"><span class="num">VI</span> Escuchar al otro</div>
     <h2>Cuatro objeciones serias</h2>
     <p class="chapsub">Presentadas en su forma más sólida, y respondidas sin prisa</p>
+    <div class="listen" data-src="audio/06-objeciones.mp3" data-dur="10:24">
+      <button type="button" class="play" aria-label="Escuchar el capítulo VI">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> este capítulo</span></span><span class="time">10:24</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
     <p>Un argumento que solo vence a caricaturas no ha vencido nada. Las objeciones que siguen son las que
       un protestante culto y piadoso podría formular, y en varias de ellas hay verdades que el católico
       comparte. Desplegá cada una.</p>
@@ -1503,6 +1562,17 @@
     <div class="eyebrow"><span class="num">VII</span> Contemplación</div>
     <h2>Una verdad que no hemos fabricado</h2>
     <p class="chapsub">Juan 6, 60-69 · Lucas 22, 31-32 · Romanos 16, 26</p>
+    <div class="listen" data-src="audio/07-verdad-no-fabricada.mp3" data-dur="5:27">
+      <button type="button" class="play" aria-label="Escuchar el capítulo VII">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> este capítulo</span></span><span class="time">5:27</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
 
     <p class="dropcap">Hasta aquí hemos hablado de otros. De Lutero y Zuinglio, de pastores imaginarios,
       de un franciscano de Albuquerque. Es el momento de bajar la voz y hablar de nosotros, porque la
@@ -1616,6 +1686,17 @@
     <div class="eyebrow"><span class="num">VIII</span> Para la vida</div>
     <h2>Lo que esto pide de nosotros</h2>
     <p class="chapsub">Preguntas para la reflexión, examen de conciencia y propósitos</p>
+    <div class="listen" data-src="audio/08-para-la-vida.mp3" data-dur="2:10">
+      <button type="button" class="play" aria-label="Escuchar el capítulo VIII">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> este capítulo</span></span><span class="time">2:10</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
     <p>Las preguntas que siguen no son un examen escolar. Podés dejarlas abiertas, volver sobre ellas
       en otro momento o escribir algo breve en el recuadro.</p>
 
@@ -1683,6 +1764,17 @@
     <div class="eyebrow"><span class="num">IX</span> Oración</div>
     <h2>Columna y fundamento</h2>
     <p class="invite">Si podés, leé esta oración en voz baja, deteniéndote donde algo te detenga.</p>
+    <div class="listen" data-src="audio/09-oracion.mp3" data-dur="1:06">
+      <button type="button" class="play" aria-label="Escuchar la oración">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="ico" d="M7 4.5v15l12-7.5z"/></svg>
+      </button>
+      <div class="meta">
+        <div class="lt"><span>Escuchar<span class="long"> la oración</span></span><span class="time">1:06</span></div>
+        <div class="bar" role="slider" tabindex="0" aria-label="Posición del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+        <span class="who">Narración con voz sintética (ElevenLabs)</span>
+      </div>
+      <button type="button" class="rate" aria-label="Velocidad de reproducción">1×</button>
+    </div>
 
     <div id="prayer">
       <p class="stanza">Señor Jesucristo,
@@ -1988,11 +2080,12 @@
     players.push(au);
     function ui(){const on=!au.paused;ico.setAttribute('d',on?PAUSE:PLAY);
       btn.setAttribute('aria-label',(on?'Pausar':'Escuchar')+' el capítulo');}
+    au._start=()=>{if(!au.src)au.src=box.dataset.src;players.forEach(p=>{if(p!==au)p.pause();});au.play().catch(()=>{});};
     btn.addEventListener('click',()=>{
       if(!au.src)au.src=box.dataset.src;
       if(au.paused){players.forEach(p=>{if(p!==au)p.pause();});au.play().catch(()=>{});}else au.pause();
     });
-    au.addEventListener('play',ui);au.addEventListener('pause',ui);au.addEventListener('ended',()=>{au.currentTime=0;ui();});
+    au.addEventListener('play',ui);au.addEventListener('pause',ui);au.addEventListener('ended',()=>{au.currentTime=0;ui();const nx=players[players.indexOf(au)+1];if(nx)nx._start();});
     au.addEventListener('timeupdate',()=>{const p=au.duration?au.currentTime/au.duration*100:0;
       fill.style.width=p+'%';bar.setAttribute('aria-valuenow',Math.round(p));
       tm.textContent=fmt(au.currentTime)+' / '+(au.duration?fmt(au.duration):box.dataset.dur);});
