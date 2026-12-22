@@ -180,8 +180,16 @@ em.verse{font-style:italic;color:var(--gold3)}
 .home-link svg{width:12px;height:12px}
 @media(max-width:600px){.home-link{font-size:8px;padding:6px 10px;top:14px;left:14px}}
 </style>
+<link rel="stylesheet" href="../../assets/escuchar.css">
+<style>
+:root{--gold-bright:var(--gold2);--gold-pale:var(--gold3);--gold-ink:var(--gold);--oxblood:var(--red);--oxblood-deep:#5a1626;--ink-soft:var(--td)}
+.oratorio .listen{margin:0 auto 34px}
+.listen-all-wrap{margin-top:30px}
+#hero .shint{display:none}
+</style>
+<script src="../../assets/escuchar.js" defer></script>
 </head>
-<body>
+<body class="oratorio">
 <div id="pb"></div>
 <a class="home-link" href="../../" title="Volver al inicio">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
@@ -238,35 +246,43 @@ em.verse{font-style:italic;color:var(--gold3)}
   <p class="hsub">Para implorar, por intercesión de la Madre Dolorosa, la gracia de conocer los pecados, fallas y vicios ocultos del alma, crecer en contrición y humildad, y alcanzar una firme enmienda de vida</p>
   <div class="hdiv"><div class="hdl"></div><span style="color:var(--gold);font-size:10px">✦</span><div class="hdl"></div></div>
   <p class="hlat"><em>Stabat Mater dolorosa, iuxta crucem lacrimosa,<br>dum pendebat Filius.</em></p>
+  <div class="listen-all-wrap">
+    <button type="button" class="listen-all" id="listenAll">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+      Escuchar toda la novena <span class="tot"></span>
+    </button>
+  </div>
   <div class="shint"><span>Comenzar</span><span>▼</span></div>
 </section>
 
 <!-- ══════════ INTRODUCCIÓN ══════════ -->
-<div class="ib" id="introduccion"><div class="content"><div class="chapter visible">
+<div class="ib" id="introduccion" data-listen-sec><div class="content"><div class="chapter visible">
   <div class="cnum">Introducción</div>
   <h2 class="ctitle">La Escuela del Corazón Traspasado</h2>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
-  <p class="lead">Entre todas las devociones que la Iglesia ha custodiado a lo largo de los siglos, pocas son tan antiguas, tan sobrias y tan fecundas como la devoción a los Dolores de la Santísima Virgen María.</p>
-  <p>No es una devoción triste, aunque contemple el dolor; ni sentimental, aunque hable al corazón. Es la contemplación, sostenida y amorosa, de aquella Madre que permaneció de pie junto a la Cruz cuando todo parecía perdido, y cuya alma fue atravesada —según la profecía del anciano Simeón— por una espada de dolor. La Iglesia la honra bajo este título desde hace siglos: los hijos de San Felipe Benicio y los Siervos de María propagaron el rezo de los Siete Dolores, y la fiesta de Nuestra Señora de los Dolores quedó fijada en el calendario el 15 de septiembre, al día siguiente de la Exaltación de la Santa Cruz, porque no hay Cruz sin Madre al pie de ella.</p>
-  <p>¿Por qué acudir precisamente a la Dolorosa para pedir <em class="gold">luz sobre los propios pecados</em>? Porque nadie ha visto como ella lo que el pecado es y lo que el pecado hace. Los santos enseñan que María, al pie de la Cruz, contempló en la carne de su Hijo el estrago de todos los pecados del mundo —también de los nuestros, también de los más secretos—. Ella conoce el pecado no por haberlo cometido, sino por haberlo llorado; y por eso puede alcanzarnos la gracia más difícil de todas: ver la verdad sobre nosotros mismos <em class="gold">sin desesperar</em>, porque la vio siempre bañada en la sangre redentora.</p>
-  <div class="sc"><p>¿Quién advierte sus propios yerros? Purifícame, Señor, de las faltas que me están ocultas.</p><div class="sc-ref">Salmo 18, 13 — Ab occultis meis munda me</div></div>
-  <p>Ésta es la petición que sostiene toda la novena. Hay pecados que conocemos y confesamos; pero hay también miserias que no vemos: apegos desordenados que llamamos costumbres, orgullo que llamamos carácter, tibieza que llamamos prudencia, vicios que se esconden detrás de virtudes aparentes. El alma que no pide luz acaba creyendo su propia versión de sí misma. Por eso vamos a la Madre: para que nos mire con aquellos ojos que vieron la Pasión, y nos obtenga del Espíritu Santo el don santísimo del <em class="gold">conocimiento propio</em>, que según todos los maestros de la vida espiritual es la puerta de la humildad, y la humildad la puerta de toda conversión verdadera.</p>
-  <div class="fq"><div class="fn">San Agustín — Soliloquios</div><p>Noverim me, noverim Te: que me conozca, Señor, y que te conozca a Ti. Que me conozca para humillarme; que te conozca para amarte.</p></div>
+  <div class="listen" data-src="audio/introduccion.mp3" data-dur="3:26" data-label="la introducción"></div>
+  <p data-at="4.8" class="lead">Entre todas las devociones que la Iglesia ha custodiado a lo largo de los siglos, pocas son tan antiguas, tan sobrias y tan fecundas como la devoción a los Dolores de la Santísima Virgen María.</p>
+  <p data-at="20.16">No es una devoción triste, aunque contemple el dolor; ni sentimental, aunque hable al corazón. Es la contemplación, sostenida y amorosa, de aquella Madre que permaneció de pie junto a la Cruz cuando todo parecía perdido, y cuya alma fue atravesada —según la profecía del anciano Simeón— por una espada de dolor. La Iglesia la honra bajo este título desde hace siglos: los hijos de San Felipe Benicio y los Siervos de María propagaron el rezo de los Siete Dolores, y la fiesta de Nuestra Señora de los Dolores quedó fijada en el calendario el 15 de septiembre, al día siguiente de la Exaltación de la Santa Cruz, porque no hay Cruz sin Madre al pie de ella.</p>
+  <p data-at="77.46">¿Por qué acudir precisamente a la Dolorosa para pedir <em class="gold">luz sobre los propios pecados</em>? Porque nadie ha visto como ella lo que el pecado es y lo que el pecado hace. Los santos enseñan que María, al pie de la Cruz, contempló en la carne de su Hijo el estrago de todos los pecados del mundo —también de los nuestros, también de los más secretos—. Ella conoce el pecado no por haberlo cometido, sino por haberlo llorado; y por eso puede alcanzarnos la gracia más difícil de todas: ver la verdad sobre nosotros mismos <em class="gold">sin desesperar</em>, porque la vio siempre bañada en la sangre redentora.</p>
+  <div class="sc"><p data-at="129.14">¿Quién advierte sus propios yerros? Purifícame, Señor, de las faltas que me están ocultas.</p><div class="sc-ref">Salmo 18, 13 — Ab occultis meis munda me</div></div>
+  <p data-at="137.46">Ésta es la petición que sostiene toda la novena. Hay pecados que conocemos y confesamos; pero hay también miserias que no vemos: apegos desordenados que llamamos costumbres, orgullo que llamamos carácter, tibieza que llamamos prudencia, vicios que se esconden detrás de virtudes aparentes. El alma que no pide luz acaba creyendo su propia versión de sí misma. Por eso vamos a la Madre: para que nos mire con aquellos ojos que vieron la Pasión, y nos obtenga del Espíritu Santo el don santísimo del <em class="gold">conocimiento propio</em>, que según todos los maestros de la vida espiritual es la puerta de la humildad, y la humildad la puerta de toda conversión verdadera.</p>
+  <div class="fq"><div class="fn">San Agustín — Soliloquios</div><p data-at="196.42">Noverim me, noverim Te: que me conozca, Señor, y que te conozca a Ti. Que me conozca para humillarme; que te conozca para amarte.</p></div>
 </div></div></div>
 
 <!-- ══════════ CÓMO REZARLA ══════════ -->
-<div class="sw alt" id="comorezar"><div class="content"><div class="chapter">
+<div class="sw alt" id="comorezar" data-listen-sec><div class="content"><div class="chapter">
   <div class="cnum">Disposiciones</div>
   <h2 class="ctitle">Cómo Conviene Rezar esta Novena</h2>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
-  <p>Una novena no es una fórmula que obra por sí sola: es nueve días de audiencia ante la Madre de Dios. Lo que se pide aquí —ver el propio pecado— es una gracia grande, y las gracias grandes piden disposiciones serias. Conviene, pues, rezarla así:</p>
+  <div class="listen" data-src="audio/comorezar.mp3" data-dur="2:35" data-label="las disposiciones"></div>
+  <p data-at="2.9">Una novena no es una fórmula que obra por sí sola: es nueve días de audiencia ante la Madre de Dios. Lo que se pide aquí —ver el propio pecado— es una gracia grande, y las gracias grandes piden disposiciones serias. Conviene, pues, rezarla así:</p>
   <div class="cgrid">
-    <div class="ci"><div class="cit">Con recogimiento</div><p>Buscar cada día un momento de silencio, a ser posible a la misma hora y en el mismo lugar, ante una imagen de la Dolorosa o un crucifijo, y si se puede, ante el Santísimo Sacramento. Rezar despacio: la prisa es enemiga de la luz.</p></div>
-    <div class="ci"><div class="cit">Con examen de conciencia</div><p>Dedicar unos minutos, al terminar el rezo de cada día, a examinar la conciencia sobre la materia del día. No para atormentarse, sino para dejar que la luz pedida empiece a obrar.</p></div>
-    <div class="ci"><div class="cit">Con propósito de confesión</div><p>Ordenar la novena hacia una buena confesión sacramental, durante los nueve días o al terminarlos. Lo que la luz descubra, el sacramento lo perdona: ése es el término natural de este camino.</p></div>
-    <div class="ci"><div class="cit">Con confianza y constancia</div><p>Sin escrúpulo y sin desaliento. Si un día se omite, se retoma al siguiente sin turbación. Dios no desprecia jamás un corazón que lo busca con humildad y perseverancia.</p></div>
+    <div class="ci"><div class="cit">Con recogimiento</div><p data-at="25.84">Buscar cada día un momento de silencio, a ser posible a la misma hora y en el mismo lugar, ante una imagen de la Dolorosa o un crucifijo, y si se puede, ante el Santísimo Sacramento. Rezar despacio: la prisa es enemiga de la luz.</p></div>
+    <div class="ci"><div class="cit">Con examen de conciencia</div><p data-at="52.5">Dedicar unos minutos, al terminar el rezo de cada día, a examinar la conciencia sobre la materia del día. No para atormentarse, sino para dejar que la luz pedida empiece a obrar.</p></div>
+    <div class="ci"><div class="cit">Con propósito de confesión</div><p data-at="72.1">Ordenar la novena hacia una buena confesión sacramental, durante los nueve días o al terminarlos. Lo que la luz descubra, el sacramento lo perdona: ése es el término natural de este camino.</p></div>
+    <div class="ci"><div class="cit">Con confianza y constancia</div><p data-at="93.26">Sin escrúpulo y sin desaliento. Si un día se omite, se retoma al siguiente sin turbación. Dios no desprecia jamás un corazón que lo busca con humildad y perseverancia.</p></div>
   </div>
-  <p>Cada día de la novena está completo en sí mismo: basta abrir el día que corresponde y rezarlo de principio a fin. La estructura es siempre la misma: oración inicial e intención fija, contemplación del dolor del día, meditación, intención particular, oración del día, y los rezos finales —un Padrenuestro, siete Avemarías en honor de los Siete Dolores, un Gloria y la jaculatoria—. Quien no pueda rezar las siete Avemarías, rece al menos tres: la Virgen mira más el corazón que la cuenta.</p>
+  <p data-at="109.2">Cada día de la novena está completo en sí mismo: basta abrir el día que corresponde y rezarlo de principio a fin. La estructura es siempre la misma: oración inicial e intención fija, contemplación del dolor del día, meditación, intención particular, oración del día, y los rezos finales —un Padrenuestro, siete Avemarías en honor de los Siete Dolores, un Gloria y la jaculatoria—. Quien no pueda rezar las siete Avemarías, rece al menos tres: la Virgen mira más el corazón que la cuenta.</p>
 </div></div></div>
 
 <!-- ══════════ ORACIÓN INICIAL ══════════ -->
@@ -302,12 +318,13 @@ em.verse{font-style:italic;color:var(--gold3)}
 </div></div></div>
 
 <!-- ══════════ DÍA 1 ══════════ -->
-<div class="sw" id="dia1"><div class="content"><div class="chapter">
+<div class="sw" id="dia1" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">🗡 Día Primero · Primer Dolor</div>
   <div class="cnum">Día I</div>
   <h2 class="ctitle">La Profecía de Simeón</h2>
   <p class="csub">Primer Dolor de la Santísima Virgen</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia1.mp3" data-dur="7:30" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Corazón traspasado por una espada">
@@ -328,55 +345,56 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.5">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.3">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Dolor que se contempla</div>
-    <p>María presenta al Niño en el Templo, y oye de labios del anciano Simeón que su Hijo será signo de contradicción, y que una espada de dolor atravesará su propia alma.</p>
+    <p data-at="116.22">María presenta al Niño en el Templo, y oye de labios del anciano Simeón que su Hijo será signo de contradicción, y que una espada de dolor atravesará su propia alma.</p>
   </div>
 
-  <p>Cuarenta días después de Belén, la Madre sube al Templo con el Niño en brazos, para cumplir la ley y ofrecer al Señor su primogénito. Es un día de luz: el anciano Simeón, que esperaba el consuelo de Israel, recibe en sus brazos al Mesías y bendice a Dios porque sus ojos han visto la salvación. Y entonces, en medio de aquella alegría, el profeta se vuelve hacia la Madre, y pronuncia la primera profecía de la Pasión.</p>
-  <div class="sc"><p>Éste está puesto para caída y elevación de muchos en Israel, y para ser señal de contradicción —y a ti misma una espada te atravesará el alma—, a fin de que queden al descubierto los pensamientos de muchos corazones.</p><div class="sc-ref">Lucas 2, 34-35</div></div>
-  <p>Reparemos en lo que suele pasarse por alto: la espada de María tiene un propósito. No se anuncia el dolor de la Madre como una desgracia sin sentido, sino <em class="gold">«a fin de que queden al descubierto los pensamientos de muchos corazones»</em>. La Cruz de Cristo y la espada de su Madre son, juntas, la luz que pone de manifiesto lo que cada corazón esconde. Ante el Crucificado y la Dolorosa nadie permanece neutral: allí se revela lo que somos. Por eso esta novena comienza aquí: pedimos ser contados entre esos «muchos corazones» cuyos pensamientos quedan al descubierto —no en el último día, cuando ya no haya remedio, sino ahora, cuando todavía hay misericordia y enmienda.</p>
-  <p>María oyó la profecía y no huyó de ella. No pidió explicaciones, no se defendió de la palabra oscura: la guardó en su corazón, y vivió treinta y tres años con la espada anunciada pendiendo sobre su alma. Ella nos enseña la primera disposición del conocimiento propio: <em class="gold">aceptar de antemano la verdad</em>, venga cuando venga y duela lo que duela. Nosotros, en cambio, ¡cuántas veces preferimos no saber! El alma se defiende de la luz con mil razones: que no es para tanto, que todos hacen lo mismo, que ya habrá tiempo. María nunca se defendió de la verdad; por eso puede alcanzarnos la gracia de no defendernos de ella.</p>
-  <div class="fq"><div class="fn">San Bernardo de Claraval — Sermón sobre los Dolores de la Virgen</div><p>Verdaderamente, oh Madre bendita, una espada atravesó tu alma; porque no pudo penetrar la carne de tu Hijo sin atravesar el alma de la Madre. Jesús expiró, y la lanza cruel que abrió su costado ya no tocó su alma; pero atravesó la tuya.</p></div>
+  <p data-at="128.86">Cuarenta días después de Belén, la Madre sube al Templo con el Niño en brazos, para cumplir la ley y ofrecer al Señor su primogénito. Es un día de luz: el anciano Simeón, que esperaba el consuelo de Israel, recibe en sus brazos al Mesías y bendice a Dios porque sus ojos han visto la salvación. Y entonces, en medio de aquella alegría, el profeta se vuelve hacia la Madre, y pronuncia la primera profecía de la Pasión.</p>
+  <div class="sc"><p data-at="169.42">Éste está puesto para caída y elevación de muchos en Israel, y para ser señal de contradicción —y a ti misma una espada te atravesará el alma—, a fin de que queden al descubierto los pensamientos de muchos corazones.</p><div class="sc-ref">Lucas 2, 34-35</div></div>
+  <p data-at="188.12">Reparemos en lo que suele pasarse por alto: la espada de María tiene un propósito. No se anuncia el dolor de la Madre como una desgracia sin sentido, sino <em class="gold">«a fin de que queden al descubierto los pensamientos de muchos corazones»</em>. La Cruz de Cristo y la espada de su Madre son, juntas, la luz que pone de manifiesto lo que cada corazón esconde. Ante el Crucificado y la Dolorosa nadie permanece neutral: allí se revela lo que somos. Por eso esta novena comienza aquí: pedimos ser contados entre esos «muchos corazones» cuyos pensamientos quedan al descubierto —no en el último día, cuando ya no haya remedio, sino ahora, cuando todavía hay misericordia y enmienda.</p>
+  <p data-at="244.3">María oyó la profecía y no huyó de ella. No pidió explicaciones, no se defendió de la palabra oscura: la guardó en su corazón, y vivió treinta y tres años con la espada anunciada pendiendo sobre su alma. Ella nos enseña la primera disposición del conocimiento propio: <em class="gold">aceptar de antemano la verdad</em>, venga cuando venga y duela lo que duela. Nosotros, en cambio, ¡cuántas veces preferimos no saber! El alma se defiende de la luz con mil razones: que no es para tanto, que todos hacen lo mismo, que ya habrá tiempo. María nunca se defendió de la verdad; por eso puede alcanzarnos la gracia de no defendernos de ella.</p>
+  <div class="fq"><div class="fn">San Bernardo de Claraval — Sermón sobre los Dolores de la Virgen</div><p data-at="303.58">Verdaderamente, oh Madre bendita, una espada atravesó tu alma; porque no pudo penetrar la carne de tu Hijo sin atravesar el alma de la Madre. Jesús expiró, y la lanza cruel que abrió su costado ya no tocó su alma; pero atravesó la tuya.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir la gracia de no temer la verdad sobre uno mismo: aceptar de antemano, como María, todo lo que Dios quiera mostrarme de mi alma durante esta novena, sin defenderme de la luz, sin excusarme y sin huir de ella.</p>
+    <p data-at="328.16">Pedir la gracia de no temer la verdad sobre uno mismo: aceptar de antemano, como María, todo lo que Dios quiera mostrarme de mi alma durante esta novena, sin defenderme de la luz, sin excusarme y sin huir de ella.</p>
   </div>
 
   <div class="prayer">
-    <p>Virgen purísima, que al presentar en el Templo al Autor de la vida recibiste a cambio el anuncio de la espada:</p>
-    <p>alcánzame la gracia de recibir, como tú, la palabra que hiere y que salva. Tu alma fue atravesada para que quedaran al descubierto los pensamientos de los corazones: descubre, Madre, los pensamientos del mío. Pon delante de mis ojos lo que he querido no mirar; deshaz las excusas con que me defiendo; y enséñame que la luz de Dios nunca hiere para destruir, sino para sanar.</p>
-    <p>Que yo no tema saber quién soy, porque sé de quién soy hijo. Y que esta espada de la verdad, que hoy te pido, abra en mí el camino de la contrición, de la confesión y de la enmienda de mi vida.<span class="amen">Amén</span></p>
+    <p data-at="348.52">Virgen purísima, que al presentar en el Templo al Autor de la vida recibiste a cambio el anuncio de la espada:</p>
+    <p data-at="358.16">alcánzame la gracia de recibir, como tú, la palabra que hiere y que salva. Tu alma fue atravesada para que quedaran al descubierto los pensamientos de los corazones: descubre, Madre, los pensamientos del mío. Pon delante de mis ojos lo que he querido no mirar; deshaz las excusas con que me defiendo; y enséñame que la luz de Dios nunca hiere para destruir, sino para sanar.</p>
+    <p data-at="393.84">Que yo no tema saber quién soy, porque sé de quién soy hijo. Y que esta espada de la verdad, que hoy te pido, abra en mí el camino de la contrición, de la confesión y de la enmienda de mi vida.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="419.14"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Virgen Dolorosísima, alcánzame conocer y llorar mis pecados.»</p>
-    <p class="rub">Examen breve del día</p>
-    <p>¿De qué verdad sobre mí mismo me he estado defendiendo? ¿Qué es eso que prefiero no mirar?</p>
+    <p data-at="434.76" class="jac">«Virgen Dolorosísima, alcánzame conocer y llorar mis pecados.»</p>
+    <p data-at="441.12" class="rub">Examen breve del día</p>
+    <p data-at="443.42">¿De qué verdad sobre mí mismo me he estado defendiendo? ¿Qué es eso que prefiero no mirar?</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ DÍA 2 ══════════ -->
-<div class="sw alt" id="dia2"><div class="content"><div class="chapter">
+<div class="sw alt" id="dia2" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">🗡 Día Segundo · Segundo Dolor</div>
   <div class="cnum">Día II</div>
   <h2 class="ctitle">La Huida a Egipto</h2>
   <p class="csub">Segundo Dolor de la Santísima Virgen</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia2.mp3" data-dur="7:13" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Corazón traspasado por dos espadas">
@@ -398,55 +416,56 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.48">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.46">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Dolor que se contempla</div>
-    <p>María, avisada por el ángel en medio de la noche, huye a Egipto con San José y el Niño, para librar a Jesús de Herodes, que lo busca para matarlo.</p>
+    <p data-at="116.7">María, avisada por el ángel en medio de la noche, huye a Egipto con San José y el Niño, para librar a Jesús de Herodes, que lo busca para matarlo.</p>
   </div>
 
-  <p>Apenas se han ido los Magos, la noche de Belén se llena de amenaza. Un ángel despierta a José: hay que partir ahora, sin esperar al alba, porque el rey quiere la muerte del Niño. Y la Madre se levanta en la oscuridad, envuelve a su tesoro, y emprende el camino del destierro: noches a la intemperie, un país extranjero, la pobreza de los desterrados. En sus brazos lleva al Dueño del universo, proscrito en su propio mundo.</p>
-  <div class="sc"><p>Levántate, toma contigo al Niño y a su Madre, y huye a Egipto; y estate allí hasta que yo te diga, porque Herodes va a buscar al Niño para matarlo.</p><div class="sc-ref">Mateo 2, 13</div></div>
-  <p>Herodes murió hace veinte siglos; pero su sombra no ha muerto. Cada pecado grave es un Herodes que busca al Niño para matarlo: para matar la vida de la gracia en el alma. Y los apegos desordenados reinan en nosotros como reinaba Herodes: con miedo a perder el trono. Preguntémonos hoy, delante de la Madre: <em class="gold">¿qué hay en mí que no quiere que Cristo reine?</em> Los vicios ocultos rara vez se presentan con su nombre; se visten de derechos adquiridos, de gustos legítimos, de «mi manera de ser», de costumbres que «no hacen mal a nadie». Pero se les conoce por esta señal: se inquietan y se defienden cuando la gracia amenaza su dominio.</p>
-  <p>María nos enseña hoy el remedio más antiguo y más humilde de la vida espiritual: <em class="gold">la huida</em>. Con la tentación reconocida y con la ocasión próxima de pecado no se dialoga ni se negocia: se huye, pronto y sin mirar atrás, como José se levantó de noche sin esperar al día. Huir no es cobardía: es obediencia. Quien se cree fuerte para quedarse junto al fuego sin quemarse, ya ha empezado a arder. Pidamos hoy conocer cuáles son nuestras ocasiones de caída —los lugares, las compañías, las pantallas, las horas— y la prontitud de María para poner tierra de por medio.</p>
-  <div class="fq"><div class="fn">San Bernardo de Claraval — Homilía «Super Missus Est»</div><p>Si se levantan los vientos de las tentaciones, si tropiezas con los escollos de las tribulaciones, mira a la estrella, invoca a María. Si la sigues, no te extravías; si le ruegas, no desesperas; si en ella piensas, no yerras. Si ella te sostiene, no caes; si ella te protege, nada temes.</p></div>
+  <p data-at="129.26">Apenas se han ido los Magos, la noche de Belén se llena de amenaza. Un ángel despierta a José: hay que partir ahora, sin esperar al alba, porque el rey quiere la muerte del Niño. Y la Madre se levanta en la oscuridad, envuelve a su tesoro, y emprende el camino del destierro: noches a la intemperie, un país extranjero, la pobreza de los desterrados. En sus brazos lleva al Dueño del universo, proscrito en su propio mundo.</p>
+  <div class="sc"><p data-at="169.32">Levántate, toma contigo al Niño y a su Madre, y huye a Egipto; y estate allí hasta que yo te diga, porque Herodes va a buscar al Niño para matarlo.</p><div class="sc-ref">Mateo 2, 13</div></div>
+  <p data-at="183.04">Herodes murió hace veinte siglos; pero su sombra no ha muerto. Cada pecado grave es un Herodes que busca al Niño para matarlo: para matar la vida de la gracia en el alma. Y los apegos desordenados reinan en nosotros como reinaba Herodes: con miedo a perder el trono. Preguntémonos hoy, delante de la Madre: <em class="gold">¿qué hay en mí que no quiere que Cristo reine?</em> Los vicios ocultos rara vez se presentan con su nombre; se visten de derechos adquiridos, de gustos legítimos, de «mi manera de ser», de costumbres que «no hacen mal a nadie». Pero se les conoce por esta señal: se inquietan y se defienden cuando la gracia amenaza su dominio.</p>
+  <p data-at="235.9">María nos enseña hoy el remedio más antiguo y más humilde de la vida espiritual: <em class="gold">la huida</em>. Con la tentación reconocida y con la ocasión próxima de pecado no se dialoga ni se negocia: se huye, pronto y sin mirar atrás, como José se levantó de noche sin esperar al día. Huir no es cobardía: es obediencia. Quien se cree fuerte para quedarse junto al fuego sin quemarse, ya ha empezado a arder. Pidamos hoy conocer cuáles son nuestras ocasiones de caída —los lugares, las compañías, las pantallas, las horas— y la prontitud de María para poner tierra de por medio.</p>
+  <div class="fq"><div class="fn">San Bernardo de Claraval — Homilía «Super Missus Est»</div><p data-at="290.36">Si se levantan los vientos de las tentaciones, si tropiezas con los escollos de las tribulaciones, mira a la estrella, invoca a María. Si la sigues, no te extravías; si le ruegas, no desesperas; si en ella piensas, no yerras. Si ella te sostiene, no caes; si ella te protege, nada temes.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir la gracia de conocer mis apegos desordenados y las ocasiones próximas que me hacen caer; y la prontitud de María y de José para huir de ellas sin demora, sin negociar y sin volver la mirada.</p>
+    <p data-at="320.26">Pedir la gracia de conocer mis apegos desordenados y las ocasiones próximas que me hacen caer; y la prontitud de María y de José para huir de ellas sin demora, sin negociar y sin volver la mirada.</p>
   </div>
 
   <div class="prayer">
-    <p>Madre peregrina del destierro, que cruzaste el desierto de noche llevando en brazos al perseguido:</p>
-    <p>enséñame a guardar la vida de la gracia como tú guardaste al Niño. Descúbreme los Herodes que reinan en mi corazón: los apegos que temen perder su trono, los hábitos que se disfrazan de inocencia, las ocasiones que rondan mi debilidad. Y alcánzame de tu Hijo la obediencia pronta de aquella noche santa: levantarme sin tardanza, huir sin discutir, y preferir cualquier destierro antes que la muerte del alma.</p>
-    <p>Virgen fiel: que ningún pecado me parezca pequeño si entristece a Dios, y que ninguna renuncia me parezca grande si me conserva en su amistad.<span class="amen">Amén</span></p>
+    <p data-at="340.58">Madre peregrina del destierro, que cruzaste el desierto de noche llevando en brazos al perseguido:</p>
+    <p data-at="348.8">enséñame a guardar la vida de la gracia como tú guardaste al Niño. Descúbreme los Herodes que reinan en mi corazón: los apegos que temen perder su trono, los hábitos que se disfrazan de inocencia, las ocasiones que rondan mi debilidad. Y alcánzame de tu Hijo la obediencia pronta de aquella noche santa: levantarme sin tardanza, huir sin discutir, y preferir cualquier destierro antes que la muerte del alma.</p>
+    <p data-at="383.98">Virgen fiel: que ningún pecado me parezca pequeño si entristece a Dios, y que ninguna renuncia me parezca grande si me conserva en su amistad.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="402.58"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Madre Dolorosa, líbrame de los Herodes que reinan en mi corazón.»</p>
-    <p class="rub">Examen breve del día</p>
-    <p>¿Cuáles son las ocasiones en que casi siempre caigo? ¿Qué hago —concretamente— para evitarlas?</p>
+    <p data-at="416.8" class="jac">«Madre Dolorosa, líbrame de los Herodes que reinan en mi corazón.»</p>
+    <p data-at="422.64" class="rub">Examen breve del día</p>
+    <p data-at="425.08">¿Cuáles son las ocasiones en que casi siempre caigo? ¿Qué hago —concretamente— para evitarlas?</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ DÍA 3 ══════════ -->
-<div class="sw" id="dia3"><div class="content"><div class="chapter">
+<div class="sw" id="dia3" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">🗡 Día Tercero · Tercer Dolor</div>
   <div class="cnum">Día III</div>
   <h2 class="ctitle">El Niño Jesús Perdido en el Templo</h2>
   <p class="csub">Tercer Dolor de la Santísima Virgen</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia3.mp3" data-dur="7:41" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Corazón traspasado por tres espadas">
@@ -469,55 +488,56 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.48">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.44">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Dolor que se contempla</div>
-    <p>María pierde al Niño Jesús en Jerusalén, lo busca durante tres días con angustia indecible, y lo halla en el Templo, entre los doctores, en las cosas de su Padre.</p>
+    <p data-at="117.54">María pierde al Niño Jesús en Jerusalén, lo busca durante tres días con angustia indecible, y lo halla en el Templo, entre los doctores, en las cosas de su Padre.</p>
   </div>
 
-  <p>Terminada la fiesta de Pascua, la caravana de Nazaret emprende el regreso. María camina una jornada entera creyendo que el Niño va con los parientes; José piensa que va con la Madre. Al caer la tarde se buscan, se preguntan, y descubren la verdad que hiela el alma: <em class="gold">Jesús no está</em>. Tres días lo buscan por los caminos y por la ciudad, sin comer apenas, sin dormir, preguntando a todos por el Hijo perdido. Ningún dolor de María, dicen los santos, fue más desconcertante que éste: en los demás sabía dónde estaba su Hijo; en éste, lo había perdido sin saber cómo.</p>
-  <div class="sc"><p>Hijo, ¿por qué nos has hecho esto? Mira que tu padre y yo te buscábamos con dolor. — ¿Por qué me buscabais? ¿No sabíais que yo debo ocuparme en las cosas de mi Padre?</p><div class="sc-ref">Lucas 2, 48-49</div></div>
-  <p>Hay aquí una figura terrible del alma tibia: se puede caminar una jornada entera —y años enteros— creyendo que Jesús «viene en la caravana», y que todo está bien porque nada duele. La gracia no se pierde solamente por grandes pecados estruendosos: también se va apagando por negligencias consentidas, oraciones abandonadas poco a poco, confesiones aplazadas mes tras mes, pequeñas infidelidades que nadie ve. La tibieza es el arte de perder a Dios sin sentirlo. Y su disfraz favorito es la presunción: <em class="gold">«Jesús vendrá con los demás; en mi vida todo está en orden».</em> Pidamos hoy la gracia de detener la caravana y preguntarnos con verdad: ¿está Jesús conmigo, o hace tiempo que camino sin Él?</p>
-  <p>Pero María no sólo nos muestra la pérdida: nos enseña la búsqueda. Buscó <em class="gold">con dolor</em> —porque la ausencia de Dios debe doler más que toda otra ausencia— y buscó <em class="gold">sin descanso</em>, hasta hallarlo. ¿Y dónde lo halló? En el Templo, en las cosas de su Padre. Al Dios que se perdió se lo vuelve a encontrar donde se lo dejó: en la oración abandonada, en los sacramentos postergados, en la casa del Padre. Quien lo busca allí con dolor y humildad, lo encuentra siempre; nadie lo buscó jamás con lágrimas y volvió con las manos vacías.</p>
-  <div class="fq"><div class="fn">San Alfonso María de Ligorio — Sobre el Tercer Dolor</div><p>Llore quien ha perdido a Dios por su propia culpa; pero llore y búsquelo como María: no con desaliento, sino con amor. Quien busca a Jesús con dolor de haberlo perdido, lo hallará más pronto de lo que teme; porque Él se deja encontrar de quien lo busca con todo el corazón.</p></div>
+  <p data-at="131.66">Terminada la fiesta de Pascua, la caravana de Nazaret emprende el regreso. María camina una jornada entera creyendo que el Niño va con los parientes; José piensa que va con la Madre. Al caer la tarde se buscan, se preguntan, y descubren la verdad que hiela el alma: <em class="gold">Jesús no está</em>. Tres días lo buscan por los caminos y por la ciudad, sin comer apenas, sin dormir, preguntando a todos por el Hijo perdido. Ningún dolor de María, dicen los santos, fue más desconcertante que éste: en los demás sabía dónde estaba su Hijo; en éste, lo había perdido sin saber cómo.</p>
+  <div class="sc"><p data-at="188.66">Hijo, ¿por qué nos has hecho esto? Mira que tu padre y yo te buscábamos con dolor. — ¿Por qué me buscabais? ¿No sabíais que yo debo ocuparme en las cosas de mi Padre?</p><div class="sc-ref">Lucas 2, 48-49</div></div>
+  <p data-at="203.68">Hay aquí una figura terrible del alma tibia: se puede caminar una jornada entera —y años enteros— creyendo que Jesús «viene en la caravana», y que todo está bien porque nada duele. La gracia no se pierde solamente por grandes pecados estruendosos: también se va apagando por negligencias consentidas, oraciones abandonadas poco a poco, confesiones aplazadas mes tras mes, pequeñas infidelidades que nadie ve. La tibieza es el arte de perder a Dios sin sentirlo. Y su disfraz favorito es la presunción: <em class="gold">«Jesús vendrá con los demás; en mi vida todo está en orden».</em> Pidamos hoy la gracia de detener la caravana y preguntarnos con verdad: ¿está Jesús conmigo, o hace tiempo que camino sin Él?</p>
+  <p data-at="266.8">Pero María no sólo nos muestra la pérdida: nos enseña la búsqueda. Buscó <em class="gold">con dolor</em> —porque la ausencia de Dios debe doler más que toda otra ausencia— y buscó <em class="gold">sin descanso</em>, hasta hallarlo. ¿Y dónde lo halló? En el Templo, en las cosas de su Padre. Al Dios que se perdió se lo vuelve a encontrar donde se lo dejó: en la oración abandonada, en los sacramentos postergados, en la casa del Padre. Quien lo busca allí con dolor y humildad, lo encuentra siempre; nadie lo buscó jamás con lágrimas y volvió con las manos vacías.</p>
+  <div class="fq"><div class="fn">San Alfonso María de Ligorio — Sobre el Tercer Dolor</div><p data-at="320.76">Llore quien ha perdido a Dios por su propia culpa; pero llore y búsquelo como María: no con desaliento, sino con amor. Quien busca a Jesús con dolor de haberlo perdido, lo hallará más pronto de lo que teme; porque Él se deja encontrar de quien lo busca con todo el corazón.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir dolor por la tibieza: la gracia de sentir la pérdida de Dios como la mayor de todas las pérdidas, de conocer las negligencias con que he ido dejando enfriar mi alma, y de buscar al Señor con la diligencia de María hasta hallarlo.</p>
+    <p data-at="346.26">Pedir dolor por la tibieza: la gracia de sentir la pérdida de Dios como la mayor de todas las pérdidas, de conocer las negligencias con que he ido dejando enfriar mi alma, y de buscar al Señor con la diligencia de María hasta hallarlo.</p>
   </div>
 
   <div class="prayer">
-    <p>Madre afligida, que buscaste tres días entre lágrimas al Hijo de tu alma:</p>
-    <p>alcánzame la gracia de no perder jamás a Jesús por el pecado; y si por mi miseria lo he perdido, no permitas que siga caminando tranquilo como si Él viniera conmigo. Despierta mi alma de la tibieza; muéstrame las oraciones que abandoné, los sacramentos que dejé enfriar, las pequeñas infidelidades que fueron apagando tu luz en mí.</p>
-    <p>Y dame, Señora, tu santa impaciencia: ese dolor de la ausencia de Dios que no descansa hasta encontrarlo; para que lo busque donde se deja hallar —en la oración, en su Palabra, en el sacramento del perdón— y, hallándolo, no vuelva a apartarme de Él jamás.<span class="amen">Amén</span></p>
+    <p data-at="367.36">Madre afligida, que buscaste tres días entre lágrimas al Hijo de tu alma:</p>
+    <p data-at="373.88">alcánzame la gracia de no perder jamás a Jesús por el pecado; y si por mi miseria lo he perdido, no permitas que siga caminando tranquilo como si Él viniera conmigo. Despierta mi alma de la tibieza; muéstrame las oraciones que abandoné, los sacramentos que dejé enfriar, las pequeñas infidelidades que fueron apagando tu luz en mí.</p>
+    <p data-at="401.2">Y dame, Señora, tu santa impaciencia: ese dolor de la ausencia de Dios que no descansa hasta encontrarlo; para que lo busque donde se deja hallar —en la oración, en su Palabra, en el sacramento del perdón— y, hallándolo, no vuelva a apartarme de Él jamás.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="428.36"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Madre mía, no permitas que pierda a Jesús; y si lo he perdido, ayúdame a buscarlo hasta hallarlo.»</p>
-    <p class="rub">Examen breve del día</p>
-    <p>¿Qué prácticas de oración y de vida cristiana he ido abandonando sin darme cuenta? ¿Cuándo me confesé por última vez?</p>
+    <p data-at="441.88" class="jac">«Madre mía, no permitas que pierda a Jesús; y si lo he perdido, ayúdame a buscarlo hasta hallarlo.»</p>
+    <p data-at="450.76" class="rub">Examen breve del día</p>
+    <p data-at="452.76">¿Qué prácticas de oración y de vida cristiana he ido abandonando sin darme cuenta? ¿Cuándo me confesé por última vez?</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ DÍA 4 ══════════ -->
-<div class="sw alt" id="dia4"><div class="content"><div class="chapter">
+<div class="sw alt" id="dia4" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">🗡 Día Cuarto · Cuarto Dolor</div>
   <div class="cnum">Día IV</div>
   <h2 class="ctitle">María Encuentra a Jesús Camino del Calvario</h2>
   <p class="csub">Cuarto Dolor de la Santísima Virgen — La Calle de la Amargura</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia4.mp3" data-dur="7:17" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Corazón traspasado por cuatro espadas">
@@ -541,16 +561,16 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.5">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.54">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Dolor que se contempla</div>
-    <p>María sale al encuentro de Jesús en la calle de la Amargura, y lo ve pasar cargado con la Cruz, coronado de espinas, camino del Calvario.</p>
+    <p data-at="118.76">María sale al encuentro de Jesús en la calle de la Amargura, y lo ve pasar cargado con la Cruz, coronado de espinas, camino del Calvario.</p>
   </div>
 
   <div class="pframe">
@@ -573,43 +593,44 @@ em.verse{font-style:italic;color:var(--gold3)}
     </div>
   </div>
 
-  <p>La tradición y los santos lo han contemplado siempre: en algún recodo de la calle que sube al Calvario, la Madre logró abrirse paso entre la muchedumbre, y los ojos de Jesús y los ojos de María se encontraron. Él iba deshecho: el rostro cubierto de sangre y de polvo, las espaldas desgarradas por la flagelación, el madero sobre la herida viva del hombro. Ella no pudo abrazarlo, ni curarlo, ni cargar la Cruz en su lugar: sólo pudo mirarlo, y ser vista. Y en ese cruce de miradas se consumó uno de los dolores más hondos que ha conocido corazón humano.</p>
-  <div class="sc"><p>Él soportaba nuestros sufrimientos y cargaba con nuestros dolores. Fue traspasado por nuestras rebeliones, triturado por nuestras culpas; el castigo que nos trae la paz cayó sobre Él, y por sus llagas hemos sido curados.</p><div class="sc-ref">Isaías 53, 4-5</div></div>
-  <p>Detengámonos aquí, porque éste es el corazón de la novena: <em class="gold">lo que María vio pasar por la calle de la Amargura eran nuestros pecados hechos visibles</em>. El pecado «en abstracto» no convierte a nadie: una lista de faltas puede dejarnos fríos. Pero verlo en la carne de Cristo —cada mentira en aquellas llagas, cada impureza en aquella carne desgarrada, cada soberbia en aquella corona de espinas, cada tibieza en aquel peso que lo derribaba— eso cambia el corazón. Y también los pecados que llamamos <em class="gold">ocultos</em> iban sobre aquella Cruz: nada de lo que yo escondo a los hombres dejó de pesar allí. Lo que nadie sabe de mí, Él lo cargó.</p>
-  <p>Y la mirada de María, que entonces se clavó en su Hijo, se vuelve ahora hacia nosotros. No es una mirada que acusa: es una mirada que traspasa, como la espada que la atravesaba a ella. Quien se deja mirar por la Madre Dolorosa empieza a ver sus pecados de otra manera: ya no como infracciones de un reglamento, sino como heridas infligidas a Alguien que ama. Ésa es la luz que pedimos: ver el pecado como lo ve ella —con toda su gravedad, y a la vez dentro de un amor más grande que toda gravedad.</p>
-  <div class="fq"><div class="fn">Stabat Mater — Secuencia medieval</div><p>Eia, Mater, fons amoris, me sentire vim doloris fac, ut tecum lugeam. — Oh Madre, fuente de amor: hazme sentir la fuerza de tu dolor, para que llore contigo.</p></div>
+  <p data-at="130.04">La tradición y los santos lo han contemplado siempre: en algún recodo de la calle que sube al Calvario, la Madre logró abrirse paso entre la muchedumbre, y los ojos de Jesús y los ojos de María se encontraron. Él iba deshecho: el rostro cubierto de sangre y de polvo, las espaldas desgarradas por la flagelación, el madero sobre la herida viva del hombro. Ella no pudo abrazarlo, ni curarlo, ni cargar la Cruz en su lugar: sólo pudo mirarlo, y ser vista. Y en ese cruce de miradas se consumó uno de los dolores más hondos que ha conocido corazón humano.</p>
+  <div class="sc"><p data-at="180.88">Él soportaba nuestros sufrimientos y cargaba con nuestros dolores. Fue traspasado por nuestras rebeliones, triturado por nuestras culpas; el castigo que nos trae la paz cayó sobre Él, y por sus llagas hemos sido curados.</p><div class="sc-ref">Isaías 53, 4-5</div></div>
+  <p data-at="202.32">Detengámonos aquí, porque éste es el corazón de la novena: <em class="gold">lo que María vio pasar por la calle de la Amargura eran nuestros pecados hechos visibles</em>. El pecado «en abstracto» no convierte a nadie: una lista de faltas puede dejarnos fríos. Pero verlo en la carne de Cristo —cada mentira en aquellas llagas, cada impureza en aquella carne desgarrada, cada soberbia en aquella corona de espinas, cada tibieza en aquel peso que lo derribaba— eso cambia el corazón. Y también los pecados que llamamos <em class="gold">ocultos</em> iban sobre aquella Cruz: nada de lo que yo escondo a los hombres dejó de pesar allí. Lo que nadie sabe de mí, Él lo cargó.</p>
+  <p data-at="261.22">Y la mirada de María, que entonces se clavó en su Hijo, se vuelve ahora hacia nosotros. No es una mirada que acusa: es una mirada que traspasa, como la espada que la atravesaba a ella. Quien se deja mirar por la Madre Dolorosa empieza a ver sus pecados de otra manera: ya no como infracciones de un reglamento, sino como heridas infligidas a Alguien que ama. Ésa es la luz que pedimos: ver el pecado como lo ve ella —con toda su gravedad, y a la vez dentro de un amor más grande que toda gravedad.</p>
+  <div class="fq"><div class="fn">Stabat Mater — Secuencia medieval</div><p data-at="303.62">Eia, Mater, fons amoris, me sentire vim doloris fac, ut tecum lugeam. — Oh Madre, fuente de amor: hazme sentir la fuerza de tu dolor, para que llore contigo.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir la gracia de sentir el peso real de mis pecados —también de los que nadie conoce— viéndolos no en abstracto, sino en la carne llagada de Cristo; y el don de las lágrimas de la compunción, para llorarlos con María.</p>
+    <p data-at="316.9">Pedir la gracia de sentir el peso real de mis pecados —también de los que nadie conoce— viéndolos no en abstracto, sino en la carne llagada de Cristo; y el don de las lágrimas de la compunción, para llorarlos con María.</p>
   </div>
 
   <div class="prayer">
-    <p>Madre de la Amargura, que saliste al encuentro de tu Hijo y lo viste pasar bajo el peso de mis pecados:</p>
-    <p>alcánzame un puesto a tu lado en aquella calle. Que yo vea lo que tú viste, y sienta algo de lo que tú sentiste; que descubra mis mentiras en sus llagas, mi soberbia en sus espinas, mi tibieza en el peso que lo derriba; y que nunca más llame pequeño a lo que tanto le costó.</p>
-    <p>Mírame, Señora, como lo miraste a Él; y que tu mirada traspase mis disimulos, deshaga mi dureza, y abra en mi corazón la fuente de las lágrimas que purifican. Por el dolor de aquel encuentro, concédeme no esconder nada a Dios, ya que nada de lo mío le fue escondido a tu Hijo en la Cruz.<span class="amen">Amén</span></p>
+    <p data-at="337.98">Madre de la Amargura, que saliste al encuentro de tu Hijo y lo viste pasar bajo el peso de mis pecados:</p>
+    <p data-at="346.92">alcánzame un puesto a tu lado en aquella calle. Que yo vea lo que tú viste, y sienta algo de lo que tú sentiste; que descubra mis mentiras en sus llagas, mi soberbia en sus espinas, mi tibieza en el peso que lo derriba; y que nunca más llame pequeño a lo que tanto le costó.</p>
+    <p data-at="370.82">Mírame, Señora, como lo miraste a Él; y que tu mirada traspase mis disimulos, deshaga mi dureza, y abra en mi corazón la fuente de las lágrimas que purifican. Por el dolor de aquel encuentro, concédeme no esconder nada a Dios, ya que nada de lo mío le fue escondido a tu Hijo en la Cruz.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="400.58"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Madre de la Amargura, hazme sentir el peso de mis pecados y llorarlos contigo.»</p>
-    <p class="rub">Examen breve del día</p>
-    <p>¿Veo mis pecados como ofensas a un Dios vivo que me ama, o como meras imperfecciones sin importancia? ¿Cuáles he estado llamando «pequeños» para no mirarlos?</p>
+    <p data-at="414.34" class="jac">«Madre de la Amargura, hazme sentir el peso de mis pecados y llorarlos contigo.»</p>
+    <p data-at="421.34" class="rub">Examen breve del día</p>
+    <p data-at="423.66">¿Veo mis pecados como ofensas a un Dios vivo que me ama, o como meras imperfecciones sin importancia? ¿Cuáles he estado llamando «pequeños» para no mirarlos?</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ DÍA 5 ══════════ -->
-<div class="sw" id="dia5"><div class="content"><div class="chapter">
+<div class="sw" id="dia5" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">🗡 Día Quinto · Quinto Dolor</div>
   <div class="cnum">Día V</div>
   <h2 class="ctitle">Jesús Muere en la Cruz</h2>
   <p class="csub">Quinto Dolor de la Santísima Virgen — Stabat Mater</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia5.mp3" data-dur="7:58" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Corazón traspasado por cinco espadas">
@@ -634,16 +655,16 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.48">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.48">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Dolor que se contempla</div>
-    <p>María permanece de pie junto a la Cruz durante las tres horas de la agonía, une su dolor a la ofrenda de su Hijo, y lo ve inclinar la cabeza y morir.</p>
+    <p data-at="117.72">María permanece de pie junto a la Cruz durante las tres horas de la agonía, une su dolor a la ofrenda de su Hijo, y lo ve inclinar la cabeza y morir.</p>
   </div>
 
   <div class="pframe">
@@ -666,44 +687,45 @@ em.verse{font-style:italic;color:var(--gold3)}
     </div>
   </div>
 
-  <p>El Evangelio lo dice con una sola palabra, y esa palabra ha bastado a veinte siglos de contemplación: <em class="gold">stabat</em> — «estaba de pie». No desmayada, no arrastrada, no escondida entre la multitud: de pie junto a la Cruz, erguida en medio de la ruina de todo, cuando los discípulos habían huido y el cielo mismo se había vestido de tinieblas. Allí estuvo tres horas, recibiendo en el alma cada palabra, cada estertor, cada gota; uniendo su dolor de Madre, en silencio, a la ofrenda con que el Hijo reconciliaba al mundo.</p>
-  <div class="sc"><p>Junto a la cruz de Jesús estaba su Madre... Jesús, viendo a su Madre y junto a ella al discípulo a quien amaba, dice a su Madre: «Mujer, he ahí a tu hijo». Luego dice al discípulo: «He ahí a tu Madre».</p><div class="sc-ref">Juan 19, 25-27</div></div>
-  <p>Si queremos saber qué es el pecado, no hay otra escuela: hay que mirarlo desde el pie de la Cruz, al lado de María. Desde cualquier otro lugar, el pecado se disimula, se relativiza, se explica. Desde aquí, no: aquí se ve lo que cuesta. <em class="gold">«Mirarán al que traspasaron»</em>, había escrito el profeta Zacarías; y esa mirada —la mirada al Traspasado— es la que funde los corazones de piedra. Cada pecado mío estuvo presente en aquella hora; también los secretos, también los que aún no he querido reconocer. Y sin embargo, de aquella Cruz no bajó una maldición, sino un testamento de amor: el perdón para los verdugos, el Paraíso para el ladrón, y la Madre para nosotros.</p>
-  <p>Porque ése es el prodigio del quinto dolor: en la hora en que nuestros pecados le quitaban al Hijo, el Hijo nos daba a su Madre. <em class="gold">«He ahí a tu Madre»</em>: la palabra fue dicha a Juan, pero en Juan estábamos todos los pecadores redimidos. María quedó constituida Madre nuestra precisamente entonces, precisamente allí, al precio de aquel dolor. Por eso nadie como ella tiene derecho a mostrarnos nuestros pecados; y nadie como ella sabe hacerlo sin destruirnos, porque nos recibió como hijos en el momento en que más le costábamos.</p>
-  <div class="fq"><div class="fn">San Ambrosio de Milán — Sobre la Virgen junto a la Cruz</div><p>Estaba en pie la Madre ante la Cruz y, mientras los hombres huían, ella permanecía intrépida. Contemplaba con ojos de piedad las heridas de su Hijo, porque sabía que por ellas vendría la redención de todos.</p></div>
-  <div class="tb"><div class="tbt">El coloquio ante el Crucificado — San Ignacio de Loyola</div><p>Imaginándome a Cristo nuestro Señor delante y puesto en cruz, hacer un coloquio: preguntarme <em class="gold">qué he hecho por Cristo, qué hago por Cristo, qué debo hacer por Cristo</em>. Y así, viéndole tal, y colgado en la cruz, decirle lo que se me ofreciere del corazón.</p></div>
+  <p data-at="129.78">El Evangelio lo dice con una sola palabra, y esa palabra ha bastado a veinte siglos de contemplación: <em class="gold">stabat</em> — «estaba de pie». No desmayada, no arrastrada, no escondida entre la multitud: de pie junto a la Cruz, erguida en medio de la ruina de todo, cuando los discípulos habían huido y el cielo mismo se había vestido de tinieblas. Allí estuvo tres horas, recibiendo en el alma cada palabra, cada estertor, cada gota; uniendo su dolor de Madre, en silencio, a la ofrenda con que el Hijo reconciliaba al mundo.</p>
+  <div class="sc"><p data-at="178.34">Junto a la cruz de Jesús estaba su Madre... Jesús, viendo a su Madre y junto a ella al discípulo a quien amaba, dice a su Madre: «Mujer, he ahí a tu hijo». Luego dice al discípulo: «He ahí a tu Madre».</p><div class="sc-ref">Juan 19, 25-27</div></div>
+  <p data-at="198.86">Si queremos saber qué es el pecado, no hay otra escuela: hay que mirarlo desde el pie de la Cruz, al lado de María. Desde cualquier otro lugar, el pecado se disimula, se relativiza, se explica. Desde aquí, no: aquí se ve lo que cuesta. <em class="gold">«Mirarán al que traspasaron»</em>, había escrito el profeta Zacarías; y esa mirada —la mirada al Traspasado— es la que funde los corazones de piedra. Cada pecado mío estuvo presente en aquella hora; también los secretos, también los que aún no he querido reconocer. Y sin embargo, de aquella Cruz no bajó una maldición, sino un testamento de amor: el perdón para los verdugos, el Paraíso para el ladrón, y la Madre para nosotros.</p>
+  <p data-at="259.4">Porque ése es el prodigio del quinto dolor: en la hora en que nuestros pecados le quitaban al Hijo, el Hijo nos daba a su Madre. <em class="gold">«He ahí a tu Madre»</em>: la palabra fue dicha a Juan, pero en Juan estábamos todos los pecadores redimidos. María quedó constituida Madre nuestra precisamente entonces, precisamente allí, al precio de aquel dolor. Por eso nadie como ella tiene derecho a mostrarnos nuestros pecados; y nadie como ella sabe hacerlo sin destruirnos, porque nos recibió como hijos en el momento en que más le costábamos.</p>
+  <div class="fq"><div class="fn">San Ambrosio de Milán — Sobre la Virgen junto a la Cruz</div><p data-at="309.24">Estaba en pie la Madre ante la Cruz y, mientras los hombres huían, ella permanecía intrépida. Contemplaba con ojos de piedad las heridas de su Hijo, porque sabía que por ellas vendría la redención de todos.</p></div>
+  <div class="tb"><div class="tbt">El coloquio ante el Crucificado — San Ignacio de Loyola</div><p data-at="332.98">Imaginándome a Cristo nuestro Señor delante y puesto en cruz, hacer un coloquio: preguntarme <em class="gold">qué he hecho por Cristo, qué hago por Cristo, qué debo hacer por Cristo</em>. Y así, viéndole tal, y colgado en la cruz, decirle lo que se me ofreciere del corazón.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir la gracia de contemplar lo que mi pecado costó —mirando al Traspasado hasta que el corazón se conmueva— y de recibir de veras a María como Madre y maestra de mi alma, dejándome corregir y enseñar por ella.</p>
+    <p data-at="359.38">Pedir la gracia de contemplar lo que mi pecado costó —mirando al Traspasado hasta que el corazón se conmueva— y de recibir de veras a María como Madre y maestra de mi alma, dejándome corregir y enseñar por ella.</p>
   </div>
 
   <div class="prayer">
-    <p>Madre Dolorosa, que estuviste de pie junto a la Cruz cuando todos huyeron:</p>
-    <p>obténme la gracia de no huir yo también. De no huir de la Cruz, donde se ve la verdad de mi pecado; de no huir de la luz, que me muestra lo que soy; de no huir del amor, que me espera con los brazos extendidos y clavados. Que yo mire al que traspasé con mis culpas, hasta que mi corazón de piedra se rompa y se haga corazón de carne.</p>
-    <p>Y pues tu Hijo, al morir, me entregó a ti como hijo, recíbeme, Madre, con todas mis miserias; muéstramelas tú, que sabes mostrarlas sin desesperarme; y no te apartes de mi lado hasta que mi vida entera sea una respuesta a aquella pregunta: ¿qué debo hacer por Cristo?<span class="amen">Amén</span></p>
+    <p data-at="378.62">Madre Dolorosa, que estuviste de pie junto a la Cruz cuando todos huyeron:</p>
+    <p data-at="384.76">obténme la gracia de no huir yo también. De no huir de la Cruz, donde se ve la verdad de mi pecado; de no huir de la luz, que me muestra lo que soy; de no huir del amor, que me espera con los brazos extendidos y clavados. Que yo mire al que traspasé con mis culpas, hasta que mi corazón de piedra se rompa y se haga corazón de carne.</p>
+    <p data-at="413.72">Y pues tu Hijo, al morir, me entregó a ti como hijo, recíbeme, Madre, con todas mis miserias; muéstramelas tú, que sabes mostrarlas sin desesperarme; y no te apartes de mi lado hasta que mi vida entera sea una respuesta a aquella pregunta: ¿qué debo hacer por Cristo?<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="445.5"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Madre, alcánzame estar contigo al pie de la Cruz, y no huir de ella jamás.»</p>
-    <p class="rub">Examen breve del día</p>
-    <p>Ante el Crucificado: ¿qué he hecho por Cristo? ¿Qué hago por Cristo? ¿Qué voy a hacer por Cristo?</p>
+    <p data-at="459.28" class="jac">«Madre, alcánzame estar contigo al pie de la Cruz, y no huir de ella jamás.»</p>
+    <p data-at="466.74" class="rub">Examen breve del día</p>
+    <p data-at="469.1">Ante el Crucificado: ¿qué he hecho por Cristo? ¿Qué hago por Cristo? ¿Qué voy a hacer por Cristo?</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ DÍA 6 ══════════ -->
-<div class="sw alt" id="dia6"><div class="content"><div class="chapter">
+<div class="sw alt" id="dia6" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">🗡 Día Sexto · Sexto Dolor</div>
   <div class="cnum">Día VI</div>
   <h2 class="ctitle">María Recibe en sus Brazos el Cuerpo de Jesús</h2>
   <p class="csub">Sexto Dolor de la Santísima Virgen — La Piedad</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia6.mp3" data-dur="7:12" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Corazón traspasado por seis espadas">
@@ -729,55 +751,56 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.48">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.46">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Dolor que se contempla</div>
-    <p>Bajado de la Cruz el cuerpo sin vida de Jesús, María lo recibe en sus brazos y en su regazo, y contempla una por una las heridas de su Hijo.</p>
+    <p data-at="118.08">Bajado de la Cruz el cuerpo sin vida de Jesús, María lo recibe en sus brazos y en su regazo, y contempla una por una las heridas de su Hijo.</p>
   </div>
 
-  <p>Los mismos brazos que lo recibieron en Belén lo reciben ahora en el Calvario. Entonces era un niño tibio de vida, envuelto en pañales; ahora es un cuerpo helado, envuelto en sangre. José de Arimatea y Nicodemo lo han bajado del madero con reverencia infinita, y lo han puesto sobre el regazo de la Madre. Y María hace entonces lo que sólo el amor sabe hacer ante el estrago del mal: no aparta los ojos. Contempla una por una las heridas: las manos taladradas, la cabeza rota por las espinas, el costado abierto, las espaldas surcadas. Las cuenta, las venera, las llora.</p>
-  <div class="sc"><p>¿No os conmueve a cuantos pasáis por el camino? Mirad y ved si hay dolor comparable al dolor que me atormenta.</p><div class="sc-ref">Lamentaciones 1, 12 — Aplicado por la Iglesia a la Madre Dolorosa</div></div>
-  <p>Cada una de aquellas heridas tiene nombre, y muchos de esos nombres son los nuestros. Lo dice la Escritura sin atenuantes: fue traspasado <em class="gold">por nuestras rebeliones</em>, triturado <em class="gold">por nuestras culpas</em>. En el regazo de María está, visible y tangible, la obra completa del pecado: esto es lo que el pecado hace cuando se le deja llegar hasta el final. Y aquí se aprende la contrición verdadera, que no es el mero miedo al castigo, sino el dolor de haber herido al Amor. El siervo teme el látigo; el hijo llora por haber lastimado a su padre. La Dolorosa nos enseña a llorar como hijos.</p>
-  <p>Pidamos hoy la valentía de María: la de no apartar los ojos. Nosotros desviamos la mirada de nuestras miserias porque tememos que la verdad nos aplaste. Pero junto a la Madre se puede mirar todo sin desesperar, porque ese cuerpo llagado que ella sostiene no es la condena de nuestros pecados: es su <em class="gold">precio ya pagado</em>. Mirar las llagas con María es ver, al mismo tiempo, la gravedad de la culpa y la sobreabundancia del perdón. Quien aprende a mirar así, ya no se esconde de Dios: se arroja en sus brazos.</p>
-  <div class="fq"><div class="fn">Stabat Mater — Secuencia medieval</div><p>Sancta Mater, istud agas: crucifixi fige plagas cordi meo valide. — Santa Madre, esto te pido: que las llagas del Crucificado queden grabadas hondamente en mi corazón.</p></div>
+  <p data-at="129.08">Los mismos brazos que lo recibieron en Belén lo reciben ahora en el Calvario. Entonces era un niño tibio de vida, envuelto en pañales; ahora es un cuerpo helado, envuelto en sangre. José de Arimatea y Nicodemo lo han bajado del madero con reverencia infinita, y lo han puesto sobre el regazo de la Madre. Y María hace entonces lo que sólo el amor sabe hacer ante el estrago del mal: no aparta los ojos. Contempla una por una las heridas: las manos taladradas, la cabeza rota por las espinas, el costado abierto, las espaldas surcadas. Las cuenta, las venera, las llora.</p>
+  <div class="sc"><p data-at="185.06">¿No os conmueve a cuantos pasáis por el camino? Mirad y ved si hay dolor comparable al dolor que me atormenta.</p><div class="sc-ref">Lamentaciones 1, 12 — Aplicado por la Iglesia a la Madre Dolorosa</div></div>
+  <p data-at="196.16">Cada una de aquellas heridas tiene nombre, y muchos de esos nombres son los nuestros. Lo dice la Escritura sin atenuantes: fue traspasado <em class="gold">por nuestras rebeliones</em>, triturado <em class="gold">por nuestras culpas</em>. En el regazo de María está, visible y tangible, la obra completa del pecado: esto es lo que el pecado hace cuando se le deja llegar hasta el final. Y aquí se aprende la contrición verdadera, que no es el mero miedo al castigo, sino el dolor de haber herido al Amor. El siervo teme el látigo; el hijo llora por haber lastimado a su padre. La Dolorosa nos enseña a llorar como hijos.</p>
+  <p data-at="245.16">Pidamos hoy la valentía de María: la de no apartar los ojos. Nosotros desviamos la mirada de nuestras miserias porque tememos que la verdad nos aplaste. Pero junto a la Madre se puede mirar todo sin desesperar, porque ese cuerpo llagado que ella sostiene no es la condena de nuestros pecados: es su <em class="gold">precio ya pagado</em>. Mirar las llagas con María es ver, al mismo tiempo, la gravedad de la culpa y la sobreabundancia del perdón. Quien aprende a mirar así, ya no se esconde de Dios: se arroja en sus brazos.</p>
+  <div class="fq"><div class="fn">Stabat Mater — Secuencia medieval</div><p data-at="292.1">Sancta Mater, istud agas: crucifixi fige plagas cordi meo valide. — Santa Madre, esto te pido: que las llagas del Crucificado queden grabadas hondamente en mi corazón.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir la contrición que nace del amor: no sólo el temor del castigo, sino el dolor de haber herido a Dios, que es mi Padre y mi Redentor; y la gracia de mirar mis miserias sin apartar los ojos y sin desesperar.</p>
+    <p data-at="305.78">Pedir la contrición que nace del amor: no sólo el temor del castigo, sino el dolor de haber herido a Dios, que es mi Padre y mi Redentor; y la gracia de mirar mis miserias sin apartar los ojos y sin desesperar.</p>
   </div>
 
   <div class="prayer">
-    <p>Madre de la Piedad, que recibiste en tu regazo el cuerpo deshecho de tu Hijo y contemplaste sus heridas una por una:</p>
-    <p>déjame mirar contigo. Pon ante mis ojos esas llagas santas, y junto a ellas mis pecados que las abrieron; y no permitas que aparte la vista, ni por cobardía ni por falso consuelo. Pero tampoco permitas, Señora, que la verdad me hunda: enséñame a leer en cada herida, al mismo tiempo, lo que hizo mi culpa y lo que hizo su amor.</p>
-    <p>Graba, Madre, las llagas del Crucificado en lo más hondo de mi corazón: para que me duelan más mis pecados que todos mis fracasos, y me consuele más su misericordia que todos mis méritos. Y que de tanto mirar al Amor traspasado, aprenda al fin a no traspasarlo más.<span class="amen">Amén</span></p>
+    <p data-at="325.56">Madre de la Piedad, que recibiste en tu regazo el cuerpo deshecho de tu Hijo y contemplaste sus heridas una por una:</p>
+    <p data-at="336.08">déjame mirar contigo. Pon ante mis ojos esas llagas santas, y junto a ellas mis pecados que las abrieron; y no permitas que aparte la vista, ni por cobardía ni por falso consuelo. Pero tampoco permitas, Señora, que la verdad me hunda: enséñame a leer en cada herida, al mismo tiempo, lo que hizo mi culpa y lo que hizo su amor.</p>
+    <p data-at="366.72">Graba, Madre, las llagas del Crucificado en lo más hondo de mi corazón: para que me duelan más mis pecados que todos mis fracasos, y me consuele más su misericordia que todos mis méritos. Y que de tanto mirar al Amor traspasado, aprenda al fin a no traspasarlo más.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="397.86"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Dulce Madre de la Piedad, graba en mi corazón las llagas de tu Hijo.»</p>
-    <p class="rub">Examen breve del día</p>
-    <p>De mis pecados, ¿cuál ha herido más al Corazón de Dios? ¿Le he pedido perdón por él con todo el corazón, o sólo de paso?</p>
+    <p data-at="412.72" class="jac">«Dulce Madre de la Piedad, graba en mi corazón las llagas de tu Hijo.»</p>
+    <p data-at="419.44" class="rub">Examen breve del día</p>
+    <p data-at="421.58">De mis pecados, ¿cuál ha herido más al Corazón de Dios? ¿Le he pedido perdón por él con todo el corazón, o sólo de paso?</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ DÍA 7 ══════════ -->
-<div class="sw" id="dia7"><div class="content"><div class="chapter">
+<div class="sw" id="dia7" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">🗡 Día Séptimo · Séptimo Dolor</div>
   <div class="cnum">Día VII</div>
   <h2 class="ctitle">Jesús es Sepultado</h2>
   <p class="csub">Séptimo Dolor de la Santísima Virgen — La Soledad</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia7.mp3" data-dur="7:52" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Corazón traspasado por siete espadas">
@@ -804,55 +827,56 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.48">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.48">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Dolor que se contempla</div>
-    <p>María acompaña el cuerpo de su Hijo hasta el sepulcro nuevo, lo ve sepultar tras la gran piedra, y vuelve en soledad, guardando ella sola, en la noche del mundo, la fe y la esperanza de la Resurrección.</p>
+    <p data-at="117.18">María acompaña el cuerpo de su Hijo hasta el sepulcro nuevo, lo ve sepultar tras la gran piedra, y vuelve en soledad, guardando ella sola, en la noche del mundo, la fe y la esperanza de la Resurrección.</p>
   </div>
 
-  <p>Cae la tarde del viernes. José de Arimatea ha envuelto el cuerpo en una sábana limpia; Nicodemo ha traído la mirra y el áloe. Lo llevan a un sepulcro nuevo, excavado en la roca, en un huerto cercano al Calvario. María acompaña cada paso de aquel cortejo brevísimo, y asiste al momento que resume todos sus dolores: la gran piedra rueda, y el cuerpo de su Hijo —el rostro que ella besó en Belén— queda oculto a sus ojos. Después, el silencio. La Madre vuelve por las calles que ya oscurecen, con las manos vacías. Es la hora de la Soledad.</p>
-  <div class="sc"><p>José tomó el cuerpo, lo envolvió en una sábana limpia y lo puso en su sepulcro nuevo, que había hecho excavar en la roca; luego hizo rodar una gran piedra a la entrada del sepulcro, y se fue.</p><div class="sc-ref">Mateo 27, 59-60</div></div>
-  <p>Y sin embargo, en aquella noche sin luz, una lámpara quedó encendida. Es enseñanza venerable de la tradición que en el Sábado Santo, cuando la fe de los discípulos yacía sepultada con el Maestro, <em class="gold">la fe de toda la Iglesia se refugió en el corazón de María</em>: ella sola siguió creyendo, esperando contra toda esperanza la palabra del tercer día. Para nosotros es lección preciosa: cuando el conocimiento propio nos muestre la noche de nuestra alma —y la mostrará, si la luz pedida obra de veras— no es hora de desesperar, sino de velar con María. El sábado del alma también termina en aurora.</p>
-  <p>Hay además, en este sepulcro, una gracia que pedir. Escribe el Apóstol que por el bautismo <em class="gold">fuimos sepultados con Cristo en la muerte, para caminar en una vida nueva</em> (Romanos 6, 4). El hombre viejo —los hábitos de pecado, los apegos descubiertos en estos días— debe quedar enterrado con Cristo: no escondido, sino muerto y sepultado de verdad, con ruptura firme. Y una cosa más, contra el escrúpulo: el pecado confesado y perdonado queda bajo la piedra. No es piedad desenterrarlo una y otra vez con turbación; Dios no resucita nuestras culpas perdonadas, y nosotros tampoco debemos hacerlo. Se recuerdan con humildad agradecida, no con angustia.</p>
-  <div class="fq"><div class="fn">San Alfonso María de Ligorio — Sobre el Séptimo Dolor</div><p>Considera el dolor de María al despedirse del cuerpo de su Hijo, cuando la piedra cerró el sepulcro. Pero aun entonces no desfalleció su esperanza: sabía que al tercer día la muerte sería vencida. Quien acompaña a María en su soledad, aprende de ella a esperar cuando todo parece perdido.</p></div>
+  <p data-at="135.46">Cae la tarde del viernes. José de Arimatea ha envuelto el cuerpo en una sábana limpia; Nicodemo ha traído la mirra y el áloe. Lo llevan a un sepulcro nuevo, excavado en la roca, en un huerto cercano al Calvario. María acompaña cada paso de aquel cortejo brevísimo, y asiste al momento que resume todos sus dolores: la gran piedra rueda, y el cuerpo de su Hijo —el rostro que ella besó en Belén— queda oculto a sus ojos. Después, el silencio. La Madre vuelve por las calles que ya oscurecen, con las manos vacías. Es la hora de la Soledad.</p>
+  <div class="sc"><p data-at="187.54">José tomó el cuerpo, lo envolvió en una sábana limpia y lo puso en su sepulcro nuevo, que había hecho excavar en la roca; luego hizo rodar una gran piedra a la entrada del sepulcro, y se fue.</p><div class="sc-ref">Mateo 27, 59-60</div></div>
+  <p data-at="204.08">Y sin embargo, en aquella noche sin luz, una lámpara quedó encendida. Es enseñanza venerable de la tradición que en el Sábado Santo, cuando la fe de los discípulos yacía sepultada con el Maestro, <em class="gold">la fe de toda la Iglesia se refugió en el corazón de María</em>: ella sola siguió creyendo, esperando contra toda esperanza la palabra del tercer día. Para nosotros es lección preciosa: cuando el conocimiento propio nos muestre la noche de nuestra alma —y la mostrará, si la luz pedida obra de veras— no es hora de desesperar, sino de velar con María. El sábado del alma también termina en aurora.</p>
+  <p data-at="253.22">Hay además, en este sepulcro, una gracia que pedir. Escribe el Apóstol que por el bautismo <em class="gold">fuimos sepultados con Cristo en la muerte, para caminar en una vida nueva</em> (Romanos 6, 4). El hombre viejo —los hábitos de pecado, los apegos descubiertos en estos días— debe quedar enterrado con Cristo: no escondido, sino muerto y sepultado de verdad, con ruptura firme. Y una cosa más, contra el escrúpulo: el pecado confesado y perdonado queda bajo la piedra. No es piedad desenterrarlo una y otra vez con turbación; Dios no resucita nuestras culpas perdonadas, y nosotros tampoco debemos hacerlo. Se recuerdan con humildad agradecida, no con angustia.</p>
+  <div class="fq"><div class="fn">San Alfonso María de Ligorio — Sobre el Séptimo Dolor</div><p data-at="316.36">Considera el dolor de María al despedirse del cuerpo de su Hijo, cuando la piedra cerró el sepulcro. Pero aun entonces no desfalleció su esperanza: sabía que al tercer día la muerte sería vencida. Quien acompaña a María en su soledad, aprende de ella a esperar cuando todo parece perdido.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir la gracia de sepultar definitivamente la vida vieja —con ruptura firme y sin componendas—, de no desenterrar con escrúpulo los pecados ya perdonados, y de esperar con María, contra toda esperanza, en las noches del alma.</p>
+    <p data-at="345.64">Pedir la gracia de sepultar definitivamente la vida vieja —con ruptura firme y sin componendas—, de no desenterrar con escrúpulo los pecados ya perdonados, y de esperar con María, contra toda esperanza, en las noches del alma.</p>
   </div>
 
   <div class="prayer">
-    <p>Virgen de la Soledad, que volviste del sepulcro con las manos vacías y el corazón lleno de fe:</p>
-    <p>acompáñame en esta hora de mi novena, cuando la luz recibida me ha mostrado mi noche. No permitas que me espante de lo que he visto en mí, ni que lo esconda de nuevo bajo excusas: dame sepultarlo contigo, de verdad y para siempre, en la muerte redentora de tu Hijo.</p>
-    <p>Enséñame también tu esperanza del Sábado Santo: a creer cuando no veo, a velar cuando todo calla, a no desenterrar jamás lo que Dios ya ha perdonado. Y que de este sepulcro, Madre, salga yo como tu Hijo: no remendado, sino nuevo; para caminar, desde ahora, en una vida nueva.<span class="amen">Amén</span></p>
+    <p data-at="368.02">Virgen de la Soledad, que volviste del sepulcro con las manos vacías y el corazón lleno de fe:</p>
+    <p data-at="376.32">acompáñame en esta hora de mi novena, cuando la luz recibida me ha mostrado mi noche. No permitas que me espante de lo que he visto en mí, ni que lo esconda de nuevo bajo excusas: dame sepultarlo contigo, de verdad y para siempre, en la muerte redentora de tu Hijo.</p>
+    <p data-at="400.34">Enséñame también tu esperanza del Sábado Santo: a creer cuando no veo, a velar cuando todo calla, a no desenterrar jamás lo que Dios ya ha perdonado. Y que de este sepulcro, Madre, salga yo como tu Hijo: no remendado, sino nuevo; para caminar, desde ahora, en una vida nueva.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="433.54"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Virgen de la Soledad, alcánzame sepultar al hombre viejo y esperar contra toda esperanza.»</p>
-    <p class="rub">Examen breve del día</p>
-    <p>¿Hay en mi vida pecados «mal enterrados», dejados a medias, con la puerta entreabierta? Y al revés: ¿sigo desenterrando con angustia lo que Dios ya perdonó?</p>
+    <p data-at="447.52" class="jac">«Virgen de la Soledad, alcánzame sepultar al hombre viejo y esperar contra toda esperanza.»</p>
+    <p data-at="456.22" class="rub">Examen breve del día</p>
+    <p data-at="458.82">¿Hay en mi vida pecados «mal enterrados», dejados a medias, con la puerta entreabierta? Y al revés: ¿sigo desenterrando con angustia lo que Dios ya perdonó?</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ DÍA 8 ══════════ -->
-<div class="sw alt" id="dia8"><div class="content"><div class="chapter">
+<div class="sw alt" id="dia8" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">🕯 Día Octavo · Petición</div>
   <div class="cnum">Día VIII</div>
   <h2 class="ctitle">Para Pedir Contrición Profunda y Conocimiento de Sí Mismo</h2>
   <p class="csub">Junto al Corazón traspasado de la Madre</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia8.mp3" data-dur="8:57" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Cirio encendido: la luz que examina el alma">
@@ -877,56 +901,57 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.48">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.46">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Gracia que se pide</div>
-    <p>Recorridos los Siete Dolores, se pide hoy, junto al Corazón traspasado de María, un examen veraz de la propia alma y una contrición profunda de los pecados conocidos y ocultos.</p>
+    <p data-at="118.9">Recorridos los Siete Dolores, se pide hoy, junto al Corazón traspasado de María, un examen veraz de la propia alma y una contrición profunda de los pecados conocidos y ocultos.</p>
   </div>
 
-  <p>Durante siete días hemos acompañado a la Madre por el camino de sus dolores: del Templo a Egipto, de Jerusalén al Calvario, de la Cruz al sepulcro. Hoy la novena se vuelve hacia dentro. Con la Dolorosa al lado —porque sin ella este trabajo espanta o engaña— ponemos el alma delante de Dios y le pedimos el doble don que da título a este día: <em class="gold">conocerme y dolerme</em>. Conocerme: ver mi alma como Dios la ve. Dolerme: que esa vista no quede en diagnóstico estéril, sino que se haga contrición.</p>
-  <div class="sc"><p>Ten piedad de mí, oh Dios, según tu gran misericordia; según la multitud de tus piedades, borra mi iniquidad. Pues yo reconozco mi culpa, y mi pecado está siempre ante mí... Un corazón contrito y humillado, oh Dios, tú no lo desprecias.</p><div class="sc-ref">Salmo 50 — Miserere</div></div>
-  <p>Tres velos esconden el alma a sus propios ojos. El primero es el <em class="gold">orgullo</em>, que no soporta verse pecador y por eso no mira, o mira sólo lo que puede absolverse a sí mismo. El segundo es la <em class="gold">tibieza</em>, que mira y no le importa: «cosas de todos», «ya me confesaré algún día». El tercero, el más sutil, es el <em class="gold">autoengaño</em>, que negocia con los nombres: llama carácter a la ira, sinceridad a la maledicencia, prudencia a la cobardía, descanso a la pereza, amor propio a la vanidad. Contra estos tres velos no bastan los propósitos: hace falta la luz del Espíritu Santo, y por eso se pide de rodillas. <em class="verse">«Si decimos que no tenemos pecado, nos engañamos a nosotros mismos y la verdad no está en nosotros»</em> (1 Juan 1, 8); pero el mismo apóstol añade la promesa: <em class="verse">«si confesamos nuestros pecados, fiel y justo es Él para perdonarnos»</em>.</p>
-  <div class="tb"><div class="tbt">Qué es la contrición — Concilio de Trento</div><p>La contrición es <em class="gold">«un dolor del alma y una detestación del pecado cometido, con propósito de no pecar en adelante»</em>. Es <em>perfecta</em> cuando nace del amor de Dios ofendido; <em>imperfecta</em> (atrición) cuando nace de la fealdad del pecado o del temor del castigo. Una y otra son don de Dios, y una y otra deben conducir al sacramento de la Penitencia, donde la perfecta alcanza su sello y la imperfecta su plenitud.</p></div>
-  <p>Una advertencia, para caminar seguro: el conocimiento propio que viene de Dios <em class="gold">humilla y pacifica a la vez</em>; el que viene del enemigo, o del orgullo herido, turba y desespera. El escrúpulo se mira a sí mismo sin mirar a Dios, y por eso se hunde; la santa compunción se mira a sí misma en presencia de la misericordia, y por eso, cuanto más llora, más espera. Si en estos días la luz te muestra miserias que no sospechabas, no te turbes: es buena señal. Los santos se tenían por los mayores pecadores no por exageración, sino porque veían más; y cuanto más veían, más confiaban.</p>
-  <div class="fq"><div class="fn">Santa Teresa de Jesús — Sobre el conocimiento propio</div><p>Mientras estamos en esta tierra, no hay cosa que más nos importe que la humildad. El propio conocimiento es el pan con que se han de comer todos los manjares, por delicados que sean, en este camino de oración: sin este pan, no se podría sustentar el alma.</p></div>
+  <p data-at="133.38">Durante siete días hemos acompañado a la Madre por el camino de sus dolores: del Templo a Egipto, de Jerusalén al Calvario, de la Cruz al sepulcro. Hoy la novena se vuelve hacia dentro. Con la Dolorosa al lado —porque sin ella este trabajo espanta o engaña— ponemos el alma delante de Dios y le pedimos el doble don que da título a este día: <em class="gold">conocerme y dolerme</em>. Conocerme: ver mi alma como Dios la ve. Dolerme: que esa vista no quede en diagnóstico estéril, sino que se haga contrición.</p>
+  <div class="sc"><p data-at="181.5">Ten piedad de mí, oh Dios, según tu gran misericordia; según la multitud de tus piedades, borra mi iniquidad. Pues yo reconozco mi culpa, y mi pecado está siempre ante mí... Un corazón contrito y humillado, oh Dios, tú no lo desprecias.</p><div class="sc-ref">Salmo 50 — Miserere</div></div>
+  <p data-at="207.72">Tres velos esconden el alma a sus propios ojos. El primero es el <em class="gold">orgullo</em>, que no soporta verse pecador y por eso no mira, o mira sólo lo que puede absolverse a sí mismo. El segundo es la <em class="gold">tibieza</em>, que mira y no le importa: «cosas de todos», «ya me confesaré algún día». El tercero, el más sutil, es el <em class="gold">autoengaño</em>, que negocia con los nombres: llama carácter a la ira, sinceridad a la maledicencia, prudencia a la cobardía, descanso a la pereza, amor propio a la vanidad. Contra estos tres velos no bastan los propósitos: hace falta la luz del Espíritu Santo, y por eso se pide de rodillas. <em class="verse">«Si decimos que no tenemos pecado, nos engañamos a nosotros mismos y la verdad no está en nosotros»</em> (1 Juan 1, 8); pero el mismo apóstol añade la promesa: <em class="verse">«si confesamos nuestros pecados, fiel y justo es Él para perdonarnos»</em>.</p>
+  <div class="tb"><div class="tbt">Qué es la contrición — Concilio de Trento</div><p data-at="288.35">La contrición es <em class="gold">«un dolor del alma y una detestación del pecado cometido, con propósito de no pecar en adelante»</em>. Es <em>perfecta</em> cuando nace del amor de Dios ofendido; <em>imperfecta</em> (atrición) cuando nace de la fealdad del pecado o del temor del castigo. Una y otra son don de Dios, y una y otra deben conducir al sacramento de la Penitencia, donde la perfecta alcanza su sello y la imperfecta su plenitud.</p></div>
+  <p data-at="325.29">Una advertencia, para caminar seguro: el conocimiento propio que viene de Dios <em class="gold">humilla y pacifica a la vez</em>; el que viene del enemigo, o del orgullo herido, turba y desespera. El escrúpulo se mira a sí mismo sin mirar a Dios, y por eso se hunde; la santa compunción se mira a sí misma en presencia de la misericordia, y por eso, cuanto más llora, más espera. Si en estos días la luz te muestra miserias que no sospechabas, no te turbes: es buena señal. Los santos se tenían por los mayores pecadores no por exageración, sino porque veían más; y cuanto más veían, más confiaban.</p>
+  <div class="fq"><div class="fn">Santa Teresa de Jesús — Sobre el conocimiento propio</div><p data-at="379.71">Mientras estamos en esta tierra, no hay cosa que más nos importe que la humildad. El propio conocimiento es el pan con que se han de comer todos los manjares, por delicados que sean, en este camino de oración: sin este pan, no se podría sustentar el alma.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir un examen de conciencia completo y veraz —que rasgue los velos del orgullo, de la tibieza y del autoengaño— y una contrición profunda, que duela por amor y descanse en la misericordia.</p>
+    <p data-at="403.87">Pedir un examen de conciencia completo y veraz —que rasgue los velos del orgullo, de la tibieza y del autoengaño— y una contrición profunda, que duela por amor y descanse en la misericordia.</p>
   </div>
 
   <div class="prayer">
-    <p>Madre del Corazón traspasado: tú que viste el pecado del mundo en la carne de tu Hijo, ayúdame hoy a verlo en mi propia alma.</p>
-    <p>Pide al Espíritu Santo que encienda su lámpara sobre mí: que alumbre los rincones que nunca examino, los pecados que he vestido con nombres amables, las omisiones que no quise contar, los apegos que defiendo sin saberlo. Rasga, Señora, los tres velos: mi orgullo, que no quiere verse; mi tibieza, a la que nada duele; mi autoengaño, que todo lo negocia.</p>
-    <p>Y cuando la luz me muestre lo que soy, alcánzame el don más precioso: un corazón contrito y humillado, que llore sus pecados por amor de Aquel a quien hirieron, y que llore esperando, porque sabe que un corazón así Dios no lo desprecia jamás.<span class="amen">Amén</span></p>
+    <p data-at="423.99">Madre del Corazón traspasado: tú que viste el pecado del mundo en la carne de tu Hijo, ayúdame hoy a verlo en mi propia alma.</p>
+    <p data-at="435.81">Pide al Espíritu Santo que encienda su lámpara sobre mí: que alumbre los rincones que nunca examino, los pecados que he vestido con nombres amables, las omisiones que no quise contar, los apegos que defiendo sin saberlo. Rasga, Señora, los tres velos: mi orgullo, que no quiere verse; mi tibieza, a la que nada duele; mi autoengaño, que todo lo negocia.</p>
+    <p data-at="468.05">Y cuando la luz me muestre lo que soy, alcánzame el don más precioso: un corazón contrito y humillado, que llore sus pecados por amor de Aquel a quien hirieron, y que llore esperando, porque sabe que un corazón así Dios no lo desprecia jamás.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="496.93"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Purifícame, Señor, de mis faltas ocultas; Madre Dolorosa, alcánzame un corazón contrito y humillado.»</p>
-    <p class="rub">Examen del día</p>
-    <p>Repasar despacio, por escrito si es posible, los exámenes de los siete días anteriores, y anotar lo que la luz haya ido mostrando: será la materia de la próxima confesión.</p>
+    <p data-at="510.21" class="jac">«Purifícame, Señor, de mis faltas ocultas; Madre Dolorosa, alcánzame un corazón contrito y humillado.»</p>
+    <p data-at="520.03" class="rub">Examen del día</p>
+    <p data-at="522.63">Repasar despacio, por escrito si es posible, los exámenes de los siete días anteriores, y anotar lo que la luz haya ido mostrando: será la materia de la próxima confesión.</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ DÍA 9 ══════════ -->
-<div class="sw" id="dia9"><div class="content"><div class="chapter">
+<div class="sw" id="dia9" data-listen-sec><div class="content"><div class="chapter">
   <div class="tbadge">⚓ Día Noveno · Petición</div>
   <div class="cnum">Día IX</div>
   <h2 class="ctitle">Para Pedir Conversión Firme, Santa Confesión y Perseverancia Final</h2>
   <p class="csub">Coronación de la novena</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/dia9.mp3" data-dur="8:27" data-label="el día"></div>
 
   <div class="emblem">
     <svg viewBox="0 0 320 240" aria-label="Ancla de la esperanza y de la perseverancia">
@@ -948,85 +973,86 @@ em.verse{font-style:italic;color:var(--gold3)}
   <div class="ritual">
     <div class="ritual-t">Para comenzar — como todos los días</div>
     <p class="rub">Señal de la Cruz</p>
-    <p>Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
+    <p data-at="0">Por la señal de la Santa Cruz, de nuestros enemigos líbranos, Señor, Dios nuestro. En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.</p>
     <p class="rub">Oración inicial</p>
-    <p>Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
+    <p data-at="13.5">Virgen Santísima de los Dolores, Madre fiel que permaneciste de pie junto a la Cruz de tu Hijo: vengo a tus plantas durante estos nueve días para alcanzar de Dios, por tu poderosa intercesión, la gracia de conocer mis pecados, mis fallas y mis miserias ocultas, y la gracia mayor de llorarlas y enmendarlas. Alcánzame del Espíritu Santo un rayo de su luz, para que vea mi alma como Dios la ve; un golpe de su gracia, para que mi corazón se quebrante de dolor por haber ofendido a tan buen Padre; y una esperanza firme e inquebrantable, porque sé que quien me muestra la herida es el mismo que quiere sanarla. Madre Dolorosa: por la espada que atravesó tu alma, no permitas que yo viva engañado sobre mí mismo, ni muera sin haber llorado mis pecados. Por Jesucristo, tu Hijo, nuestro Señor. Amén.</p>
     <p class="rub">Renovación de la intención</p>
-    <p>Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
+    <p data-at="85.48">Renuevo, Madre, la intención de toda esta novena: luz para conocer mis pecados y vicios ocultos, humildad para reconocerlos, dolor para llorarlos, fortaleza para enmendarme, y confianza inquebrantable en la misericordia de Dios. Amén.</p>
   </div>
 
   <div class="dolor">
     <div class="dl">Gracia que se pide</div>
-    <p>En este último día se pide el fruto maduro de toda la novena: una conversión firme y con obras, una santa confesión sacramental, y la gracia de las gracias: la perseverancia final.</p>
+    <p data-at="120.44">En este último día se pide el fruto maduro de toda la novena: una conversión firme y con obras, una santa confesión sacramental, y la gracia de las gracias: la perseverancia final.</p>
   </div>
 
-  <p>Una novena que termina en sentimientos y no en obras, no ha terminado: se ha evaporado. Por eso este último día pide tres gracias concretas, que son una sola gracia desplegada. La primera, la <em class="gold">conversión firme</em>: no el propósito vago de «ser mejor», sino la decisión, con nombre y fecha, de cortar lo que hay que cortar y comenzar lo que hay que comenzar. Dios no pide gestos espectaculares: pide el corazón entero.</p>
-  <div class="sc"><p>Convertíos a mí de todo corazón, con ayuno, con llanto, con luto. Rasgad los corazones y no las vestiduras; convertíos al Señor, vuestro Dios, porque es compasivo y misericordioso, lento a la ira y rico en clemencia.</p><div class="sc-ref">Joel 2, 12-13</div></div>
-  <p>La segunda gracia es la <em class="gold">santa confesión</em>. Toda la luz recibida en estos nueve días tiene un destino: el tribunal de la misericordia, donde el mismo Cristo, por el ministerio del sacerdote, pronuncia sobre el alma la palabra que ninguna meditación puede pronunciar: <em class="verse">«Yo te absuelvo de tus pecados»</em>. Él instituyó este sacramento la tarde de Pascua, cuando sopló sobre los Apóstoles: <em class="verse">«Recibid el Espíritu Santo: a quienes perdonéis los pecados, les quedan perdonados»</em> (Juan 20, 22-23). No hay vergüenza que valga más que esa absolución; y la Madre acompaña hasta la puerta del confesionario a todo hijo que se decide.</p>
-  <div class="tb"><div class="tbt">Las cinco cosas de una buena confesión</div><p><em class="gold">Examen</em> de conciencia, hecho con calma y verdad —el de estos nueve días—. <em class="gold">Dolor</em> de los pecados, por amor más que por temor. <em class="gold">Propósito</em> firme de la enmienda, que evita también las ocasiones. <em class="gold">Confesión</em> íntegra, humilde y sincera, sin callar por vergüenza ningún pecado grave. <em class="gold">Satisfacción</em>: cumplir la penitencia y reparar el daño hecho.</p></div>
-  <p>La tercera gracia es la mayor y la más olvidada: la <em class="gold">perseverancia final</em> —morir en gracia de Dios—. Los santos enseñan, con el Concilio de Trento, que es un don gratuito que no puede merecerse en estricta justicia, pero que se alcanza con la oración humilde y constante; y que quien la pide cada día por intercesión de María, pide bien. Nadie puede presumir: <em class="verse">«el que crea estar en pie, mire no caiga»</em> (1 Corintios 10, 12). San Felipe Neri repetía cada mañana: «Señor, no te fíes de Felipe, porque si no me sostienes, hoy te traicionará». Ésa es la humildad alegre del que persevera: desconfianza total de sí, confianza total en Dios, y la mano siempre en la mano de la Madre.</p>
-  <div class="fq"><div class="fn">San Agustín — Confesiones</div><p>¡Tarde te amé, hermosura tan antigua y tan nueva, tarde te amé! Tú estabas dentro de mí, y yo fuera, y por fuera te buscaba. Me llamaste y clamaste, y rompiste mi sordera; brillaste y resplandeciste, y curaste mi ceguera.</p></div>
+  <p data-at="136.1">Una novena que termina en sentimientos y no en obras, no ha terminado: se ha evaporado. Por eso este último día pide tres gracias concretas, que son una sola gracia desplegada. La primera, la <em class="gold">conversión firme</em>: no el propósito vago de «ser mejor», sino la decisión, con nombre y fecha, de cortar lo que hay que cortar y comenzar lo que hay que comenzar. Dios no pide gestos espectaculares: pide el corazón entero.</p>
+  <div class="sc"><p data-at="174.08">Convertíos a mí de todo corazón, con ayuno, con llanto, con luto. Rasgad los corazones y no las vestiduras; convertíos al Señor, vuestro Dios, porque es compasivo y misericordioso, lento a la ira y rico en clemencia.</p><div class="sc-ref">Joel 2, 12-13</div></div>
+  <p data-at="197.02">La segunda gracia es la <em class="gold">santa confesión</em>. Toda la luz recibida en estos nueve días tiene un destino: el tribunal de la misericordia, donde el mismo Cristo, por el ministerio del sacerdote, pronuncia sobre el alma la palabra que ninguna meditación puede pronunciar: <em class="verse">«Yo te absuelvo de tus pecados»</em>. Él instituyó este sacramento la tarde de Pascua, cuando sopló sobre los Apóstoles: <em class="verse">«Recibid el Espíritu Santo: a quienes perdonéis los pecados, les quedan perdonados»</em> (Juan 20, 22-23). No hay vergüenza que valga más que esa absolución; y la Madre acompaña hasta la puerta del confesionario a todo hijo que se decide.</p>
+  <div class="tb"><div class="tbt">Las cinco cosas de una buena confesión</div><p data-at="250.64"><em class="gold">Examen</em> de conciencia, hecho con calma y verdad —el de estos nueve días—. <em class="gold">Dolor</em> de los pecados, por amor más que por temor. <em class="gold">Propósito</em> firme de la enmienda, que evita también las ocasiones. <em class="gold">Confesión</em> íntegra, humilde y sincera, sin callar por vergüenza ningún pecado grave. <em class="gold">Satisfacción</em>: cumplir la penitencia y reparar el daño hecho.</p></div>
+  <p data-at="283.4">La tercera gracia es la mayor y la más olvidada: la <em class="gold">perseverancia final</em> —morir en gracia de Dios—. Los santos enseñan, con el Concilio de Trento, que es un don gratuito que no puede merecerse en estricta justicia, pero que se alcanza con la oración humilde y constante; y que quien la pide cada día por intercesión de María, pide bien. Nadie puede presumir: <em class="verse">«el que crea estar en pie, mire no caiga»</em> (1 Corintios 10, 12). San Felipe Neri repetía cada mañana: «Señor, no te fíes de Felipe, porque si no me sostienes, hoy te traicionará». Ésa es la humildad alegre del que persevera: desconfianza total de sí, confianza total en Dios, y la mano siempre en la mano de la Madre.</p>
+  <div class="fq"><div class="fn">San Agustín — Confesiones</div><p data-at="342.12">¡Tarde te amé, hermosura tan antigua y tan nueva, tarde te amé! Tú estabas dentro de mí, y yo fuera, y por fuera te buscaba. Me llamaste y clamaste, y rompiste mi sordera; brillaste y resplandeciste, y curaste mi ceguera.</p></div>
 
   <div class="tb"><div class="tbt">Intención particular del día</div>
-    <p>Pedir una conversión firme y con obras; resolver el día y la hora de la próxima confesión, y hacerla íntegra y sincera; y comenzar a pedir, desde hoy y cada día de la vida, la gracia de la perseverancia final.</p>
+    <p data-at="367.26">Pedir una conversión firme y con obras; resolver el día y la hora de la próxima confesión, y hacerla íntegra y sincera; y comenzar a pedir, desde hoy y cada día de la vida, la gracia de la perseverancia final.</p>
   </div>
 
   <div class="prayer">
-    <p>Madre Dolorosa, Refugio de los pecadores y Madre de la perseverancia:</p>
-    <p>al terminar esta novena no te pido sentimientos, sino obras. Alcánzame una conversión verdadera: que corte sin miedo lo que aparta de Dios, que repare el mal que hice, que cambie lo que llevo años prometiendo cambiar. Llévame pronto al sacramento del perdón, y acompáñame tú misma: que me confiese con la sinceridad de quien se sabe mirado por ti, sin callar nada, sin excusar nada, sin desesperar de nada.</p>
-    <p>Y una gracia más, la última y la más grande: la perseverancia final. Que no me aparte de tu Hijo ni una hora de cuantas me queden; que si caigo, me levante en seguida; y que en el paso de la muerte tú estés a mi lado, como estuviste junto a la Cruz, para entregarme en sus brazos. Madre mía: no me sueltes de tu mano hasta verme contigo en el cielo.<span class="amen">Amén</span></p>
+    <p data-at="388.94">Madre Dolorosa, Refugio de los pecadores y Madre de la perseverancia:</p>
+    <p data-at="396.18">al terminar esta novena no te pido sentimientos, sino obras. Alcánzame una conversión verdadera: que corte sin miedo lo que aparta de Dios, que repare el mal que hice, que cambie lo que llevo años prometiendo cambiar. Llévame pronto al sacramento del perdón, y acompáñame tú misma: que me confiese con la sinceridad de quien se sabe mirado por ti, sin callar nada, sin excusar nada, sin desesperar de nada.</p>
+    <p data-at="433.32">Y una gracia más, la última y la más grande: la perseverancia final. Que no me aparte de tu Hijo ni una hora de cuantas me queden; que si caigo, me levante en seguida; y que en el paso de la muerte tú estés a mi lado, como estuviste junto a la Cruz, para entregarme en sus brazos. Madre mía: no me sueltes de tu mano hasta verme contigo en el cielo.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Para concluir — rezos del día</div>
     <ul>
       <li><span class="n">I.</span><span>Un <strong>Padrenuestro</strong>, ofrecido al Padre Eterno por los méritos de la Pasión de su Hijo.</span></li>
-      <li><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
+      <li data-at="470.56"><span class="n">II.</span><span><strong>Siete Avemarías</strong>, una en honor de cada uno de los Siete Dolores de la Santísima Virgen <em>(quien no pueda, rece al menos tres)</em>.</span></li>
       <li><span class="n">III.</span><span>Un <strong>Gloria</strong>, en acción de gracias por la obra de la Redención.</span></li>
       <li><span class="n">IV.</span><span>La <strong>Oración final</strong> a Nuestra Señora de los Dolores, que se encuentra a continuación.</span></li>
     </ul>
     <p class="rub">Jaculatoria</p>
-    <p class="jac">«Madre de la perseverancia, no me sueltes de tu mano hasta verme contigo en el cielo.»</p>
-    <p class="rub">Resolución del día</p>
-    <p>Fijar hoy mismo el día y la hora de la confesión, y un propósito concreto —uno solo, pequeño y firme— de enmienda para los próximos treinta días.</p>
+    <p data-at="484.18" class="jac">«Madre de la perseverancia, no me sueltes de tu mano hasta verme contigo en el cielo.»</p>
+    <p data-at="491.86" class="rub">Resolución del día</p>
+    <p data-at="494.34">Fijar hoy mismo el día y la hora de la confesión, y un propósito concreto —uno solo, pequeño y firme— de enmienda para los próximos treinta días.</p>
   </div>
 </div></div></div>
 
 <!-- ══════════ ORACIONES FINALES ══════════ -->
-<div class="ib" id="finales"><div class="content"><div class="chapter">
+<div class="ib" id="finales" data-listen-sec><div class="content"><div class="chapter">
   <div class="cnum">Conclusión</div>
   <h2 class="ctitle">Oraciones Finales</h2>
   <p class="csub">Para el término de la novena — y para todos los días que se quiera</p>
   <div class="cdiv"><div class="cdl"></div><span style="color:var(--gold);font-size:10px">✦</span></div>
+  <div class="listen" data-src="audio/finales.mp3" data-dur="3:49" data-label="las oraciones finales"></div>
 
-  <p class="lead">Terminados los nueve días, conviene sellar la novena con esta oración a Nuestra Señora de los Dolores, que puede rezarse también, si se desea, al final de cada día.</p>
+  <p data-at="2.86" class="lead">Terminados los nueve días, conviene sellar la novena con esta oración a Nuestra Señora de los Dolores, que puede rezarse también, si se desea, al final de cada día.</p>
 
   <div class="prayer">
-    <p>Virgen Santísima de los Dolores, Reina de los Mártires y Madre de Misericordia:</p>
-    <p>recibe esta novena que he puesto en tus manos traspasadas de dolor. Lo que en ella te pedí, sigue pidiéndolo tú por mí, que sabes pedir mejor: la luz que no se apague, la humildad que no se canse, el dolor de mis pecados que no se enfríe, la enmienda que no se rinda, y la confianza que no se turbe jamás.</p>
-    <p>Por la profecía que aceptaste, por el destierro que sufriste, por los tres días que buscaste, por el encuentro que te traspasó, por la Cruz junto a la que estuviste de pie, por el cuerpo que recibiste en tus brazos y por el sepulcro ante el cual esperaste: alcánzame de tu Hijo el perdón de todos mis pecados, los que conozco y los que ignoro, los que confesé y los que aún no he sabido confesar.</p>
-    <p>Y pues fuiste hecha Madre mía al pie de la Cruz, sé Madre mía hasta el final: en la vida, para que no vuelva a crucificar a tu Hijo; en la muerte, para que muera en su gracia; y en la eternidad, para que cante contigo, para siempre, las misericordias del Señor.</p>
-    <p>Por Jesucristo, tu Hijo, nuestro Señor.<span class="amen">Amén</span></p>
+    <p data-at="16.88">Virgen Santísima de los Dolores, Reina de los Mártires y Madre de Misericordia:</p>
+    <p data-at="24.92">recibe esta novena que he puesto en tus manos traspasadas de dolor. Lo que en ella te pedí, sigue pidiéndolo tú por mí, que sabes pedir mejor: la luz que no se apague, la humildad que no se canse, el dolor de mis pecados que no se enfríe, la enmienda que no se rinda, y la confianza que no se turbe jamás.</p>
+    <p data-at="52.34">Por la profecía que aceptaste, por el destierro que sufriste, por los tres días que buscaste, por el encuentro que te traspasó, por la Cruz junto a la que estuviste de pie, por el cuerpo que recibiste en tus brazos y por el sepulcro ante el cual esperaste: alcánzame de tu Hijo el perdón de todos mis pecados, los que conozco y los que ignoro, los que confesé y los que aún no he sabido confesar.</p>
+    <p data-at="90.32">Y pues fuiste hecha Madre mía al pie de la Cruz, sé Madre mía hasta el final: en la vida, para que no vuelva a crucificar a tu Hijo; en la muerte, para que muera en su gracia; y en la eternidad, para que cante contigo, para siempre, las misericordias del Señor.</p>
+    <p data-at="116.56">Por Jesucristo, tu Hijo, nuestro Señor.<span class="amen">Amén</span></p>
   </div>
 
   <div class="ritual">
     <div class="ritual-t">Jaculatorias a Nuestra Señora de los Dolores</div>
-    <p style="font-style:normal;font-size:13.5px;color:var(--td)">Pueden repetirse durante el día, especialmente en la tentación, ante el crucifijo, o al visitar una imagen de la Dolorosa:</p>
+    <p data-at="127.78" style="font-style:normal;font-size:13.5px;color:var(--td)">Pueden repetirse durante el día, especialmente en la tentación, ante el crucifijo, o al visitar una imagen de la Dolorosa:</p>
     <ul>
-      <li><span class="n">✦</span><span><em>«Virgen Santísima de los Dolores, ruega por nosotros que recurrimos a ti.»</em></span></li>
-      <li><span class="n">✦</span><span><em>«Madre Dolorosa, alcánzame conocer, llorar y enmendar mis pecados.»</em></span></li>
-      <li><span class="n">✦</span><span><em>«Dulce Corazón de María, sed la salvación mía.»</em></span></li>
-      <li><span class="n">✦</span><span><em>«Madre, no me sueltes de tu mano hasta verme contigo en el cielo.»</em></span></li>
-      <li><span class="n">✦</span><span><em>V/. Ora pro nobis, Virgo dolorosissima.<br>R/. Ut digni efficiamur promissionibus Christi.</em></span></li>
+      <li data-at="139.26"><span class="n">✦</span><span><em>«Virgen Santísima de los Dolores, ruega por nosotros que recurrimos a ti.»</em></span></li>
+      <li data-at="145.96"><span class="n">✦</span><span><em>«Madre Dolorosa, alcánzame conocer, llorar y enmendar mis pecados.»</em></span></li>
+      <li data-at="155.16"><span class="n">✦</span><span><em>«Dulce Corazón de María, sed la salvación mía.»</em></span></li>
+      <li data-at="160.7"><span class="n">✦</span><span><em>«Madre, no me sueltes de tu mano hasta verme contigo en el cielo.»</em></span></li>
+      <li data-at="166.66"><span class="n">✦</span><span><em>V/. Ora pro nobis, Virgo dolorosissima.<br>R/. Ut digni efficiamur promissionibus Christi.</em></span></li>
     </ul>
   </div>
 
   <div class="cgrid">
-    <div class="ci"><div class="cit">Las Avemarías de los Dolores</div><p>Es práctica piadosa y tradicional terminar cada día —de la novena, y aun de toda la vida— con <em>siete Avemarías</em> en honor de los Siete Dolores de María, o al menos con <em>tres</em>, diciendo tras cada una: «Virgen Dolorosísima, ruega por nosotros».</p></div>
-    <div class="ci"><div class="cit">El sello de la novena</div><p>El fruto natural de estos nueve días es una buena confesión sacramental. Si todavía no se ha hecho, no se difiera: lo que la luz descubrió, el sacramento lo perdona, y la Madre acompaña hasta la puerta.</p></div>
+    <div class="ci"><div class="cit">Las Avemarías de los Dolores</div><p data-at="179.6">Es práctica piadosa y tradicional terminar cada día —de la novena, y aun de toda la vida— con <em>siete Avemarías</em> en honor de los Siete Dolores de María, o al menos con <em>tres</em>, diciendo tras cada una: «Virgen Dolorosísima, ruega por nosotros».</p></div>
+    <div class="ci"><div class="cit">El sello de la novena</div><p data-at="201.0">El fruto natural de estos nueve días es una buena confesión sacramental. Si todavía no se ha hecho, no se difiera: lo que la luz descubrió, el sacramento lo perdona, y la Madre acompaña hasta la puerta.</p></div>
   </div>
 
-  <div class="sc"><p>Un corazón contrito y humillado, oh Dios, tú no lo desprecias.</p><div class="sc-ref">Salmo 50, 19 — Cor contritum et humiliatum, Deus, non despicies</div></div>
+  <div class="sc"><p data-at="222.82">Un corazón contrito y humillado, oh Dios, tú no lo desprecias.</p><div class="sc-ref">Salmo 50, 19 — Cor contritum et humiliatum, Deus, non despicies</div></div>
 </div></div></div>
 
 <!-- COLOPHON -->
