@@ -244,6 +244,9 @@
   .home-link svg{width:12px;height:12px}
   @media(max-width:600px){.home-link{font-size:.58rem;padding:6px 10px;top:14px;left:14px}}
 </style>
+<link rel="stylesheet" href="../../assets/escuchar.css">
+<style>.hero .scroll{display:none}.hero .listen-all{margin-top:30px}</style>
+<script src="../../assets/escuchar.js" defer></script>
 </head>
 <body>
 <div id="progress"></div>
@@ -276,6 +279,10 @@
       y con el corazón en silencio.</p>
     <p class="lat">Da mihi castitatem et continentiam, sed noli modo.
       <span class="tr">«Dame castidad y continencia, pero todavía no» · Confesiones VIII, 7</span></p>
+    <button type="button" class="listen-all" id="listenAll">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+      Escuchar toda la meditación <span class="tot"></span>
+    </button>
   </div>
   <div class="scroll">Desplazá para meditar</div>
 </header>
@@ -286,29 +293,30 @@
     <div class="eyebrow"><span class="num">·</span> Prólogo</div>
     <h2>Una oración que todavía rezamos</h2>
     <p class="chapsub">La frase más honesta de las Confesiones</p>
-    <p class="dropcap">Hay frases que atraviesan los siglos porque describen algo que nunca
+    <div class="listen" data-src="audio/00-prologo.mp3" data-dur="5:39" data-label="el prólogo"></div>
+    <p data-at="7.94" class="dropcap">Hay frases que atraviesan los siglos porque describen algo que nunca
       envejece. No importa cuánto cambien las ciudades, los idiomas o las costumbres. Hay
       batallas que pertenecen al corazón humano y, mientras exista un hombre sobre la tierra,
       seguirán librándose.</p>
-    <p>La oración de san Agustín es una de ellas.</p>
-    <p>A primera vista parece casi una ironía. Muchos la citan con una sonrisa, como si el
+    <p data-at="29.78">La oración de san Agustín es una de ellas.</p>
+    <p data-at="34.04">A primera vista parece casi una ironía. Muchos la citan con una sonrisa, como si el
       obispo de Hipona hubiera hecho un comentario ingenioso sobre su juventud. Pero basta
       detenerse unos instantes para descubrir que detrás de esas pocas palabras hay lágrimas,
       noches sin descanso y un alma desgarrada entre dos amores.</p>
-    <p>No estaba burlándose de Dios.</p>
-    <p>Estaba confesando una derrota.</p>
-    <p>Quería ser santo. Pero todavía quería conservar aquello que le impedía serlo.</p>
-    <p>Y, si somos sinceros, esa confesión también podría brotar de nuestros labios.</p>
-    <p>Quizá ninguno de nosotros pronunciaría exactamente la misma oración. Tal vez nuestro
+    <p data-at="59.3">No estaba burlándose de Dios.</p>
+    <p data-at="62.16">Estaba confesando una derrota.</p>
+    <p data-at="65.1">Quería ser santo. Pero todavía quería conservar aquello que le impedía serlo.</p>
+    <p data-at="71.86">Y, si somos sinceros, esa confesión también podría brotar de nuestros labios.</p>
+    <p data-at="78.9">Quizá ninguno de nosotros pronunciaría exactamente la misma oración. Tal vez nuestro
       pecado no sea el mismo. Sin embargo, casi todos conocemos ese extraño lugar donde el
       alma comienza a amar a Dios con sinceridad y, al mismo tiempo, se resiste a entregarse
       por completo.</p>
-    <p>Es un lugar incómodo. Allí la conciencia ya no permite vivir tranquila, pero el corazón
+    <p data-at="101.84">Es un lugar incómodo. Allí la conciencia ya no permite vivir tranquila, pero el corazón
       todavía no encuentra el valor para romper las cadenas.</p>
-    <p>Se sabe cuál es el camino. Se admira a quienes lo recorren. Se desea llegar.</p>
-    <p>Solo falta comenzar.</p>
-    <p>Y ese <em>todavía no</em> puede prolongarse durante años.</p>
-    <p>No siempre se presenta con palabras. A veces toma la forma de una excusa razonable.
+    <p data-at="113.22">Se sabe cuál es el camino. Se admira a quienes lo recorren. Se desea llegar.</p>
+    <p data-at="120.88">Solo falta comenzar.</p>
+    <p data-at="123.38">Y ese <em>todavía no</em> puede prolongarse durante años.</p>
+    <p data-at="127.1">No siempre se presenta con palabras. A veces toma la forma de una excusa razonable.
       «Cuando termine esta etapa.» «Cuando tenga más tiempo.» «Cuando desaparezca esta
       tentación.» «Cuando cambien las circunstancias.» Siempre parece existir un momento mejor
       para convertirse. Como si la santidad pudiera comenzar mañana sin depender de la
@@ -316,41 +324,41 @@
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
-    <p>La historia de la salvación está llena de hombres que fueron llamados en medio de sus
+    <p data-at="159.4">La historia de la salvación está llena de hombres que fueron llamados en medio de sus
       ocupaciones. Abraham recibió una orden cuando todavía habitaba entre los suyos. Moisés
       fue sorprendido mientras cuidaba el rebaño. Mateo estaba sentado en la mesa de los
       impuestos. Pedro remendaba sus redes. Ninguno escuchó que Dios le dijera que lo esperara
       unos años más.</p>
-    <p>La voz del Señor siempre habla en presente.</p>
+    <p data-at="187.94">La voz del Señor siempre habla en presente.</p>
     <div class="sc"><p>Sígueme.</p><div class="sc-ref">Mateo 9, 9</div></div>
-    <p>No mañana. Ahora.</p>
-    <p>Y quizá esa sea una de las razones por las que la frase de Agustín continúa
+    <p data-at="194.94">No mañana. Ahora.</p>
+    <p data-at="197.74">Y quizá esa sea una de las razones por las que la frase de Agustín continúa
       inquietándonos después de tantos siglos. Porque pone nombre a la distancia que suele
       existir entre lo que sabemos y lo que hacemos.</p>
-    <p>Con frecuencia creemos que el gran enemigo de la conversión es la ignorancia. No lo es.
+    <p data-at="214.06">Con frecuencia creemos que el gran enemigo de la conversión es la ignorancia. No lo es.
       El mayor enemigo suele ser la demora. No rechazamos a Dios. Simplemente lo posponemos.
       No le decimos que no. Le pedimos que espere.</p>
-    <p>Y mientras Él llama con paciencia, nosotros tratamos de conservar, aunque sea por un
+    <p data-at="233.84">Y mientras Él llama con paciencia, nosotros tratamos de conservar, aunque sea por un
       poco más, aquello mismo que nos hace infelices.</p>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
-    <p>Hay algo profundamente consolador en descubrir que uno de los más grandes doctores de
+    <p data-at="244.66">Hay algo profundamente consolador en descubrir que uno de los más grandes doctores de
       la Iglesia conoció esa lucha desde dentro.</p>
-    <p>Con demasiada frecuencia imaginamos a los santos como hombres que avanzaron hacia Dios
+    <p data-at="254.18">Con demasiada frecuencia imaginamos a los santos como hombres que avanzaron hacia Dios
       con una serenidad ininterrumpida, casi sin resistencias. Sus vidas terminan pareciendo
       tan luminosas que olvidamos la oscuridad desde la cual comenzaron a caminar.</p>
-    <p>Agustín nos devuelve la esperanza precisamente porque no oculta ninguna de sus heridas.
+    <p data-at="274.14">Agustín nos devuelve la esperanza precisamente porque no oculta ninguna de sus heridas.
       No intenta parecer mejor de lo que fue. No escribe para construir una reputación.
       Escribe para glorificar la misericordia de Dios.</p>
-    <p>Por eso las <em>Confesiones</em> no son una autobiografía en el sentido moderno. No
+    <p data-at="292.18">Por eso las <em>Confesiones</em> no son una autobiografía en el sentido moderno. No
       cuentan la historia de un hombre extraordinario. Cuentan la historia de un Dios
       extraordinariamente paciente.</p>
-    <p>Y quizá esa sea la razón por la que seguimos regresando a ellas. Porque, mientras las
+    <p data-at="306.12">Y quizá esa sea la razón por la que seguimos regresando a ellas. Porque, mientras las
       leemos, comenzamos a sospechar que la historia de Agustín no habla solamente de Agustín.
       Habla de nosotros. Habla de ese rincón del corazón donde todavía pronunciamos, a veces
       casi sin darnos cuenta, aquella oración que desearíamos no haber dicho nunca.</p>
-    <p class="pull" style="margin-top:36px">Señor... pero todavía no.</p>
+    <p data-at="336.08" class="pull" style="margin-top:36px">Señor... pero todavía no.</p>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
@@ -374,50 +382,51 @@
     <div class="eyebrow"><span class="num">I</span> Capítulo primero</div>
     <h2>El corazón dividido</h2>
     <p class="chapsub">Las dos voluntades · Confesiones, libro octavo</p>
-    <div class="quotecard">Mis dos voluntades, la vieja y la nueva, la carnal y la espiritual,
+    <div class="listen" data-src="audio/01-c1.mp3" data-dur="4:05"></div>
+    <div data-at="12.42" class="quotecard">Mis dos voluntades, la vieja y la nueva, la carnal y la espiritual,
       luchaban entre sí, y con su discordia me desgarraban el alma.
       <span class="who">San Agustín · Confesiones VIII, 5</span></div>
-    <p class="dropcap">Todos hemos conocido esa hora de la mañana en que ya sonó la llamada y
+    <p data-at="25.46" class="dropcap">Todos hemos conocido esa hora de la mañana en que ya sonó la llamada y
       el cuerpo pide seguir durmiendo. Nadie, en ese momento, decide quedarse dormido para
       siempre. Sería absurdo. Lo único que se pide es un poco más. Un instante. El instante
       que se concede a sí mismo el que ya sabe que tiene que levantarse.</p>
-    <p>Agustín usó esa imagen para describir los años más extraños de su vida. Cuenta que
+    <p data-at="53.3">Agustín usó esa imagen para describir los años más extraños de su vida. Cuenta que
       respondía a Dios como se responde al que nos despierta. «Ahora. Ya voy. Un poco más.»
       Y que ese poco más no tenía término.</p>
-    <p>La comparación parece demasiado doméstica para un asunto tan grave. Precisamente por
+    <p data-at="72.36">La comparación parece demasiado doméstica para un asunto tan grave. Precisamente por
       eso es exacta. Los grandes dramas del alma casi nunca parecen dramas. Se parecen a un
       hombre que no se levanta.</p>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
-    <p>Conviene mirar despacio a ese hombre.</p>
-    <p>Tiene poco más de treinta años y vive en Milán. Es profesor de retórica de la ciudad
+    <p data-at="89.22">Conviene mirar despacio a ese hombre.</p>
+    <p data-at="92.54">Tiene poco más de treinta años y vive en Milán. Es profesor de retórica de la ciudad
       imperial, lo que en su mundo equivale a haber llegado. Pronuncia los discursos
       oficiales, los poderosos lo escuchan, los jóvenes pagan por aprender de su boca el arte
       de persuadir. Su madre, que lo siguió desde África llorando por él como se llora por un
       muerto, empieza por fin a concebir esperanzas.</p>
-    <p>Y él está cansado.</p>
-    <p>No del trabajo, aunque también. Está cansado de sí mismo. Lo confiesa con una
+    <p data-at="122.42">Y él está cansado.</p>
+    <p data-at="124.88">No del trabajo, aunque también. Está cansado de sí mismo. Lo confiesa con una
       franqueza que todavía sorprende. Vendía palabras, dice, y mientras preparaba un elogio
       del emperador, lleno de mentiras que todos aplaudirían sabiendo que eran mentiras,
       envidió a un mendigo borracho que había visto reírse en una calle de Milán. El mendigo,
       al menos, había comprado su alegría con unas monedas. Él no era alegre a ningún
       precio.</p>
-    <p>Lo más extraño de esos años no es su tristeza. Es que la cuestión de la verdad ya
+    <p data-at="160.48">Lo más extraño de esos años no es su tristeza. Es que la cuestión de la verdad ya
       estaba resuelta.</p>
-    <p>Agustín había buscado la verdad durante casi veinte años con una pasión que pocos
+    <p data-at="168.24">Agustín había buscado la verdad durante casi veinte años con una pasión que pocos
       hombres han puesto en buscarla. Había atravesado sectas, filosofías y desengaños. Ahora
       había leído a los platónicos, había escuchado predicar a Ambrosio, y las viejas
       objeciones que lo mantenían lejos de la fe se habían ido deshaciendo una tras otra. Él
       mismo lo reconoce. Ya no deseaba mayores certezas acerca de Dios. Deseaba mayor firmeza
       en Dios.</p>
-    <p>Es un momento que merece contemplarse, porque desmiente una de nuestras excusas
+    <p data-at="206.34">Es un momento que merece contemplarse, porque desmiente una de nuestras excusas
       favoritas.</p>
-    <p>Solemos pensar que si viéramos claro, obedeceríamos. Que el problema es la falta de
+    <p data-at="213.9">Solemos pensar que si viéramos claro, obedeceríamos. Que el problema es la falta de
       luz. Agustín tuvo la luz, toda la luz que un entendimiento puede pedir, y descubrió que
       la luz no basta. Se puede ver el camino con perfecta claridad y permanecer sentado.</p>
-    <p>Lo que lo retenía ya no estaba en la inteligencia.</p>
-    <p>Estaba en la voluntad.</p>
+    <p data-at="238.82">Lo que lo retenía ya no estaba en la inteligencia.</p>
+    <p data-at="242.7">Estaba en la voluntad.</p>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
@@ -435,79 +444,80 @@
 </section>
 
 <!-- ============ LA CADENA ============ -->
-<section class="band light">
+<section id="cadena" data-title="La cadena" class="band light">
   <div class="wrap narrow reveal">
-    <p class="dropcap">Aquí el obispo de Hipona, escribiendo muchos años después, se detiene y
+    <div class="listen" data-src="audio/02-cadena.mp3" data-dur="6:17"></div>
+    <p data-at="0" class="dropcap">Aquí el obispo de Hipona, escribiendo muchos años después, se detiene y
       examina su propia esclavitud con una lucidez casi quirúrgica.</p>
-    <p>No lo ataba nadie desde afuera. Lo ataba, dice, el hierro de su propia voluntad. Y
+    <p data-at="11.46">No lo ataba nadie desde afuera. Lo ataba, dice, el hierro de su propia voluntad. Y
       describe cómo se había forjado esa cadena, eslabón por eslabón. De la voluntad torcida
       había nacido la pasión. De la pasión servida, la costumbre. De la costumbre no
       resistida, la necesidad. Anillos pequeños, enlazados unos con otros, ninguno decisivo
       por sí solo. Con ellos, escribe, «me tenía sujeto una dura servidumbre».</p>
-    <p>Nadie se despierta un día encadenado. La cadena se teje de a un consentimiento por
+    <p data-at="51.06">Nadie se despierta un día encadenado. La cadena se teje de a un consentimiento por
       vez, y cada consentimiento parece libre, revocable, sin importancia. Hasta que una
       mañana el alma quiere moverse y descubre que no puede.</p>
-    <p>El Señor lo había dicho en el templo con una frase que no admite excepciones.</p>
-    <div class="sc"><p>Todo el que comete pecado es esclavo del pecado.</p>
+    <p data-at="71.92">El Señor lo había dicho en el templo con una frase que no admite excepciones.</p>
+    <div class="sc"><p data-at="79.48">Todo el que comete pecado es esclavo del pecado.</p>
       <div class="sc-ref">Juan 8, 34</div></div>
-    <p>No dijo que fuera malvado. Dijo que era esclavo. Es un diagnóstico, no un insulto.</p>
-    <p>Cada uno conoce el nombre de sus propios eslabones. No hace falta que sean
+    <p data-at="84.12">No dijo que fuera malvado. Dijo que era esclavo. Es un diagnóstico, no un insulto.</p>
+    <p data-at="92.04">Cada uno conoce el nombre de sus propios eslabones. No hace falta que sean
       escandalosos. Basta que sean queridos.</p>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
-    <p>Y sin embargo, lo que Agustín encontró al fondo de sí mismo fue algo más
+    <p data-at="101.06">Y sin embargo, lo que Agustín encontró al fondo de sí mismo fue algo más
       desconcertante que una cadena.</p>
-    <p>Encontró que él mismo era dos.</p>
-    <p>Quería levantarse y quería quedarse. Quería a Dios y quería lo que lo apartaba de
+    <p data-at="109.0">Encontró que él mismo era dos.</p>
+    <p data-at="111.8">Quería levantarse y quería quedarse. Quería a Dios y quería lo que lo apartaba de
       Dios. No sucesivamente, como quien cambia de opinión, sino al mismo tiempo, con el
       mismo corazón. Dos voluntades, la vieja y la nueva, luchando dentro de una sola alma,
       desgarrándola con su discordia.</p>
-    <p>En su juventud, los maniqueos le habían ofrecido una explicación cómoda para ese
+    <p data-at="138.1">En su juventud, los maniqueos le habían ofrecido una explicación cómoda para ese
       desgarro. Habría en nosotros dos almas, decían, una buena y una mala, dos naturalezas
       enemigas. El mal sería siempre obra de la otra. Agustín conocía bien la doctrina porque
       la había profesado nueve años, y en el momento de su combate la rechaza con todas sus
       fuerzas. La rechaza porque es falsa, y porque es una coartada. Si el que peca en mí es
       otro, yo no tengo nada que llorar.</p>
-    <p>Su confesión va en la dirección contraria, y es una de las frases más honradas que se
+    <p data-at="177.84">Su confesión va en la dirección contraria, y es una de las frases más honradas que se
       hayan escrito.</p>
-    <div class="quotecard">Yo era el que quería, yo el que no quería. Yo era yo.
+    <div data-at="188.62" class="quotecard">Yo era el que quería, yo el que no quería. Yo era yo.
       <span class="who">San Agustín · Confesiones VIII, 10</span></div>
     <div class="tb"><div class="tbt">No hay dos almas</div>
-      <p>Contra el dualismo maniqueo, la fe católica confiesa una sola alma en cada hombre,
+      <p data-at="197.12">Contra el dualismo maniqueo, la fe católica confiesa una sola alma en cada hombre,
       creada buena por Dios y herida por el pecado. La división que experimentamos no es la
       guerra de dos naturalezas, sino la enfermedad de una sola libertad, que no logra
       reunirse en un único amor.</p></div>
-    <p>No hay enemigo interior al que culpar. Hay una sola alma enferma, que no miente cuando
+    <p data-at="219.82">No hay enemigo interior al que culpar. Hay una sola alma enferma, que no miente cuando
       ama a Dios y no miente cuando se resiste a Él. Eso es lo que la fe llama un corazón
       herido, y lo que cada uno de nosotros encuentra, tarde o temprano, cuando se atreve a
       mirarse sin retórica.</p>
-    <p>Ya lo había visto Jeremías, siglos antes, con espanto.</p>
-    <div class="sc"><p>Nada hay tan engañoso como el corazón, ni tan enfermo. ¿Quién lo
+    <p data-at="243.94">Ya lo había visto Jeremías, siglos antes, con espanto.</p>
+    <div class="sc"><p data-at="251.48">Nada hay tan engañoso como el corazón, ni tan enfermo. ¿Quién lo
       conocerá?</p><div class="sc-ref">Jeremías 17, 9</div></div>
-    <p>El profeta no responde con un método. Responde con una súplica, unas líneas más abajo,
+    <p data-at="259.22">El profeta no responde con un método. Responde con una súplica, unas líneas más abajo,
       que es quizá la oración más corta de la Escritura. «Sáname, Señor, y quedaré sano»
       (Jeremías 17, 14).</p>
-    <p>No dice ayúdame a sanarme.</p>
+    <p data-at="275.12">No dice ayúdame a sanarme.</p>
     <p>Dice sáname.</p>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
-    <p>Hay una pregunta que suele hacerse ante estas descripciones, y conviene no esquivarla.
+    <p data-at="279.32">Hay una pregunta que suele hacerse ante estas descripciones, y conviene no esquivarla.
       Si el pecado lo hacía infeliz, y él lo sabía, y lo escribía, ¿por qué seguía?</p>
-    <p>Cualquiera que haya arrastrado una costumbre mala conoce la respuesta por dentro,
+    <p data-at="293.78">Cualquiera que haya arrastrado una costumbre mala conoce la respuesta por dentro,
       aunque nunca la haya formulado. El pecado deja de dar alegría mucho antes de dejar de
       atraer. El placer se va gastando y la necesidad va creciendo, hasta que un día el alma
       ya no busca gozo en su pecado. Busca alivio. Vuelve a él como el enfermo vuelve a
       rascarse la herida, sabiendo que después será peor.</p>
-    <p>Agustín ya no defendía su vida vieja. Ya no la disfrutaba. La sufría. Pero cuando
+    <p data-at="325.94">Agustín ya no defendía su vida vieja. Ya no la disfrutaba. La sufría. Pero cuando
       pensaba en dejarla del todo, en aquel <em>nunca más</em> definitivo que la conversión
       le pedía, algo en él retrocedía. Escribirá después que sus viejas vanidades lo
       tironeaban de su vestido de carne y le susurraban bajito. «¿Nos despides? ¿Desde este
       instante, nunca más?»</p>
-    <p>Nunca más. Ese susurro es el arma más antigua de la costumbre. No promete felicidad,
+    <p data-at="357.18">Nunca más. Ese susurro es el arma más antigua de la costumbre. No promete felicidad,
       porque ya no puede. Amenaza con el vacío.</p>
-    <p>Y el alma, que ya no ama sus cadenas, todavía no se imagina viviendo sin su peso.</p>
+    <p data-at="369.66">Y el alma, que ya no ama sus cadenas, todavía no se imagina viviendo sin su peso.</p>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
@@ -525,30 +535,31 @@
 </section>
 
 <!-- ============ ROMANOS 7 Y GETSEMANÍ ============ -->
-<section class="band tint">
+<section id="romanos" data-title="Romanos 7 y Getsemaní" class="band tint">
   <div class="wrap narrow reveal">
-    <p class="dropcap">En aquellos meses Agustín leía a san Pablo. Sabemos incluso dónde
+    <div class="listen" data-src="audio/03-romanos.mp3" data-dur="4:19"></div>
+    <p data-at="0" class="dropcap">En aquellos meses Agustín leía a san Pablo. Sabemos incluso dónde
       tenía el libro, porque un día un visitante llamado Ponticiano, funcionario de la corte
       y cristiano, encontró un códice sobre la mesa de juego de su casa, lo abrió esperando
       cualquier cosa y descubrió con asombro que eran las cartas del Apóstol.</p>
-    <p>En esas cartas Agustín se estaba encontrando a sí mismo, versículo por versículo.
+    <p data-at="24.68">En esas cartas Agustín se estaba encontrando a sí mismo, versículo por versículo.
       Porque el combate que él creía suyo ya había sido descrito, tres siglos antes, por un
       hombre que no era un principiante en la fe sino el apóstol de las naciones.</p>
-    <div class="sc"><p>No hago el bien que quiero, sino el mal que no quiero. Me deleito en la
+    <div class="sc"><p data-at="46.9">No hago el bien que quiero, sino el mal que no quiero. Me deleito en la
       ley de Dios según el hombre interior, pero siento otra ley en mis miembros que lucha
       contra la ley de mi mente y me encadena. ¡Desdichado de mí! ¿Quién me librará de este
       cuerpo de muerte?</p><div class="sc-ref">Romanos 7, 19-24</div></div>
-    <p>Pocas páginas de la Escritura han consolado a tantos hombres, y es bueno preguntarse
+    <p data-at="69.64">Pocas páginas de la Escritura han consolado a tantos hombres, y es bueno preguntarse
       por qué consuela un texto tan sombrío. Consuela porque quita la soledad. El que lucha
       cree siempre que su guerra es una vergüenza privada, una anomalía que los demás no
       conocen. Y aquí está Pablo, columna de la Iglesia, describiendo esa guerra en primera
       persona y en tiempo presente.</p>
-    <p>La pregunta con que termina el pasaje no es retórica. Es un grito. Y Pablo conoce la
+    <p data-at="100.88">La pregunta con que termina el pasaje no es retórica. Es un grito. Y Pablo conoce la
       respuesta, que resplandece en la línea siguiente y llena todo el capítulo octavo, donde
       ya no hay condenación para los que están en Cristo Jesús y el Espíritu viene en ayuda
       de nuestra flaqueza.</p>
-    <p>Agustín tenía esa respuesta en la mesa de su casa, a una página de distancia.</p>
-    <p>Pero una cosa es leer la respuesta y otra que se vuelva propia. Entre el capítulo
+    <p data-at="124.16">Agustín tenía esa respuesta en la mesa de su casa, a una página de distancia.</p>
+    <p data-at="130.72">Pero una cosa es leer la respuesta y otra que se vuelva propia. Entre el capítulo
       séptimo y el octavo de la carta a los Romanos hay apenas un renglón en blanco. Hay
       hombres que tardan años en cruzarlo.</p>
   </div>
@@ -565,26 +576,26 @@
         <span>El Señor vela y los suyos duermen. La carne de los amigos no acompaña al espíritu, y Él lo sabe, y los ama así.</span></figcaption>
     </figure>
     <div>
-      <p>El Señor conocía esta debilidad nuestra desde antes, y la había mirado de cerca una
+      <p data-at="148.38">El Señor conocía esta debilidad nuestra desde antes, y la había mirado de cerca una
         noche, en un huerto.</p>
-      <p>Getsemaní guarda el misterio del combate de Cristo, que no es el tema de esta página
+      <p data-at="157.54">Getsemaní guarda el misterio del combate de Cristo, que no es el tema de esta página
         y ante el cual conviene descalzarse. Pero guarda también una escena pequeña, casi
         escondida en el borde del drama. Jesús vuelve de orar, con el sudor convertido en
         sangre, y encuentra a sus tres amigos más queridos durmiendo. Los había llamado a
         velar con Él una sola hora. No pudieron.</p>
-      <p>Lo que dice entonces no es un reproche, o es el reproche más suave que se haya
+      <p data-at="189.3">Lo que dice entonces no es un reproche, o es el reproche más suave que se haya
         pronunciado.</p>
-      <div class="sc"><p>Velad y orad para no caer en tentación; el espíritu está pronto, pero
+      <div class="sc"><p data-at="197.94">Velad y orad para no caer en tentación; el espíritu está pronto, pero
         la carne es débil.</p><div class="sc-ref">Mateo 26, 41</div></div>
     </div>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
-    <p>El espíritu está pronto. El Señor empieza por reconocer lo que hay de verdadero en el
+    <p data-at="208.36">El espíritu está pronto. El Señor empieza por reconocer lo que hay de verdadero en el
       amor de sus discípulos. Querían velar. Lo querían de verdad, como Pedro quería de
       verdad morir por Él. Y la carne, esa carne que el Hijo de Dios había tomado y que en
       ese mismo momento le temblaba a Él también, no acompañó.</p>
-    <p>Quien haya sentido la distancia entre lo que promete de rodillas y lo que cumple de
+    <p data-at="238.52">Quien haya sentido la distancia entre lo que promete de rodillas y lo que cumple de
       pie, sabe que esa frase lo describe. Fue dicha con los ojos puestos en hombres
       concretos, dormidos sobre la hierba de un huerto, y alcanza a todos los que vinimos
       después.</p>
@@ -592,46 +603,47 @@
 </section>
 
 <!-- ============ DAVID Y EL MISERERE ============ -->
-<section class="band light">
+<section id="david" data-title="David y el Miserere" class="band light">
   <div class="wrap narrow reveal">
-    <p class="dropcap">También David conoció esta guerra, y la perdió, y de su derrota nos
+    <div class="listen" data-src="audio/04-david.mp3" data-dur="4:41"></div>
+    <p data-at="0" class="dropcap">También David conoció esta guerra, y la perdió, y de su derrota nos
       quedó una oración que la Iglesia no ha dejado de rezar ni una sola mañana en mil
       quinientos años.</p>
-    <p>Lo notable del pecado de David no es su gravedad, con ser gravísimo. Es el año de
+    <p data-at="12.6">Lo notable del pecado de David no es su gravedad, con ser gravísimo. Es el año de
       silencio que lo siguió. Durante meses el rey vivió con su culpa instalada en el
       palacio, organizada, casi respetable. La conciencia no estaba muerta. Los salmos hablan
       de huesos que se consumían y de un rugido interior que no cesaba. Pero la voluntad no
       se movía. Hizo falta que Dios le enviara al profeta Natán con una parábola sobre una
       oveja robada, y que el rey, indignado contra el ladrón del cuento, escuchara las tres
       palabras que lo partieron en dos. «Tú eres ese hombre.»</p>
-    <p>De ese instante nació el Miserere.</p>
-    <p>Y en el centro del Miserere hay una petición que un hombre solo no haría, porque pide
+    <p data-at="58.5">De ese instante nació el Miserere.</p>
+    <p data-at="61.5">Y en el centro del Miserere hay una petición que un hombre solo no haría, porque pide
       algo que ningún hombre puede darse.</p>
-    <div class="sc"><p>Oh Dios, crea en mí un corazón puro.</p>
+    <div class="sc"><p data-at="72.52">Oh Dios, crea en mí un corazón puro.</p>
       <div class="sc-ref">Salmo 51, 12</div></div>
-    <p>El verbo que usa el salmo en hebreo es el mismo del primer versículo del Génesis, el
+    <p data-at="77.1">El verbo que usa el salmo en hebreo es el mismo del primer versículo del Génesis, el
       verbo que la Escritura reserva para Dios solo, el crear de la nada. David no pide que
       le arreglen el corazón. Sabe que no tiene arreglo. Pide uno nuevo, sacado de donde Dios
       saca las cosas que no existían.</p>
-    <p>La conciencia despierta antes que la voluntad sane. Casi siempre es así, y es la etapa
+    <p data-at="101.96">La conciencia despierta antes que la voluntad sane. Casi siempre es así, y es la etapa
       más dolorosa del camino, porque el alma ya ve y todavía no puede. Ese intervalo tiene
       un aspecto de fracaso. La Escritura sugiere otra lectura. Que Natán llegue, que los
       huesos duelan, que el pecador ya no pueda vivir tranquilo en su pecado, nada de eso es
       el fracaso de la gracia.</p>
-    <p>Es su primera obra.</p>
+    <p data-at="133.74">Es su primera obra.</p>
   </div>
 
   <div class="wrap split rev reveal" style="margin-top:46px">
     <div>
-      <p>Agustín, examinando su parálisis, tropezó con un enigma que lo dejó atónito y que
+      <p data-at="136.62">Agustín, examinando su parálisis, tropezó con un enigma que lo dejó atónito y que
         formuló mejor que nadie.</p>
-      <p>El alma manda al cuerpo, y el cuerpo obedece al instante. Decide la mano moverse, y
+      <p data-at="145.86">El alma manda al cuerpo, y el cuerpo obedece al instante. Decide la mano moverse, y
         la mano se mueve, con una prontitud tal que apenas se distingue la orden de la
         ejecución. El alma se manda a sí misma, y encuentra resistencia. Manda querer, ella
         sola a ella sola, y no es obedecida.</p>
-      <p>¿De dónde viene esta monstruosidad, se pregunta, de que un cuerpo ajeno a mi
+      <p data-at="172.36">¿De dónde viene esta monstruosidad, se pregunta, de que un cuerpo ajeno a mi
         voluntad la obedezca mejor que mi propia voluntad a sí misma?</p>
-      <p>Su respuesta es de una honestidad que duele. La voluntad no obedece entera porque no
+      <p data-at="183.64">Su respuesta es de una honestidad que duele. La voluntad no obedece entera porque no
         manda entera. Si mandara del todo, ya estaría hecho, porque en la voluntad mandar
         querer y querer son lo mismo. El alma ordena a medias porque quiere a medias. Su
         enfermedad consiste exactamente en eso, en no poder reunirse.</p>
@@ -649,13 +661,13 @@
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
-    <p>Santo Tomás, que leyó estas páginas con veneración, puso el análisis en orden siglos
+    <p data-at="208.52">Santo Tomás, que leyó estas páginas con veneración, puso el análisis en orden siglos
       después. Enseña que la pasión y la costumbre no destruyen el conocimiento del bien,
       pero lo encadenan en el momento concreto, de modo que el hombre sabe en general lo que
       debe y, aquí y ahora, su juicio queda como vendado por aquello que ama
       desordenadamente. Por eso el que cae no suele caer por ignorancia. Cae sabiendo.</p>
     <div class="tb"><div class="tbt">Herida, no muerta</div>
-      <p>El Catecismo describe con sobriedad exacta esta miseria de nuestra condición. Por el
+      <p data-at="245.66">El Catecismo describe con sobriedad exacta esta miseria de nuestra condición. Por el
       pecado de origen, la naturaleza humana no está totalmente corrompida, pero sí
       <strong>«herida en sus propias fuerzas naturales»</strong> e inclinada al pecado, con
       esa inclinación que la tradición llama concupiscencia (n. 405). Herida, no muerta.
@@ -665,37 +677,38 @@
 </section>
 
 <!-- ============ LA GRACIA YA TRABAJA ============ -->
-<section class="band dark">
+<section id="gracia" class="band dark">
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">·</span> La gracia ya trabaja</div>
     <h2 style="font-size:clamp(1.9rem,5vw,3rem)">Los muertos no luchan</h2>
     <p class="chapsub">Lo que la noche esconde</p>
-    <p class="dropcap">Porque hay algo que el lector atento ya habrá notado en medio de tanta
+    <div class="listen" data-src="audio/05-gracia.mp3" data-dur="5:10"></div>
+    <p data-at="6.28" class="dropcap">Porque hay algo que el lector atento ya habrá notado en medio de tanta
       sombra.</p>
-    <p>Este hombre que no puede levantarse, sin embargo, ya no duerme en paz. Llora sin saber
+    <p data-at="12.08">Este hombre que no puede levantarse, sin embargo, ya no duerme en paz. Llora sin saber
       por qué. Envidia a los sencillos. Lee a Pablo. Interroga a los que han encontrado la
       paz, como un enfermo interroga a los curados. Su malestar crece de año en año, y crece
       precisamente en la medida en que Dios se le acerca.</p>
-    <div class="sc"><p>Dios, rico en misericordia, por el gran amor con que nos amó, estando
+    <div class="sc"><p data-at="41.96">Dios, rico en misericordia, por el gran amor con que nos amó, estando
       nosotros muertos por los pecados, nos hizo revivir con Cristo.</p>
       <div class="sc-ref">Efesios 2, 4-5</div></div>
-    <p>Los muertos no luchan. El combate mismo, con toda su humillación, es señal de que la
+    <p data-at="54.58">Los muertos no luchan. El combate mismo, con toda su humillación, es señal de que la
       vida ya entró y está disputándole el terreno a la muerte, palmo a palmo.</p>
-    <p>San Bernardo, predicando sobre el Cantar de los Cantares, se atrevió a decir que nadie
+    <p data-at="69.0">San Bernardo, predicando sobre el Cantar de los Cantares, se atrevió a decir que nadie
       puede buscar a Dios si Dios no lo ha encontrado ya, porque toda búsqueda nuestra es
       respuesta a una búsqueda anterior y más paciente. Aquella inquietud que Agustín padecía
       como una enfermedad era, vista desde el cielo, un cortejo. Benedicto XVI, que amó a
       Agustín toda su vida, gustaba recordar que su conversión no fue el asunto de un
       instante prodigioso sino un largo camino, y que por eso este africano sigue siendo el
       hermano mayor de todos los conversos lentos.</p>
-    <p>Dios no le ahorró el combate.</p>
-    <p>Se lo fue volviendo insoportable. Que es otra manera, más severa y más misericordiosa,
+    <p data-at="114.96">Dios no le ahorró el combate.</p>
+    <p data-at="117.72">Se lo fue volviendo insoportable. Que es otra manera, más severa y más misericordiosa,
       de sacar a un hombre de la cama.</p>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:46px">
-    <p>Una tarde de agosto, en Milán, todo esto llegó a su punto de madurez.</p>
-    <p>Fue el día de la visita de Ponticiano. El funcionario que había encontrado a Pablo
+    <p data-at="129.06">Una tarde de agosto, en Milán, todo esto llegó a su punto de madurez.</p>
+    <p data-at="135.44">Fue el día de la visita de Ponticiano. El funcionario que había encontrado a Pablo
       sobre la mesa de juego se quedó conversando, y contó una historia que Agustín no
       conocía, la de Antonio, un campesino egipcio que un siglo antes había escuchado el
       Evangelio en la iglesia y lo había hecho, sencillamente, al pie de la letra. Contó
@@ -705,23 +718,23 @@
       sus ambiciones de palacio. Amigos del emperador podrían llegar a ser, quizá, algún día,
       con cuánto riesgo. Y añadió que amigo de Dios, si quería, podía serlo en ese mismo
       instante.</p>
-    <p>Mientras Ponticiano hablaba, Agustín sintió que Dios lo tomaba y lo daba vuelta hacia
+    <p data-at="199.62">Mientras Ponticiano hablaba, Agustín sintió que Dios lo tomaba y lo daba vuelta hacia
       sí mismo.</p>
-    <div class="quotecard">Tú, Señor, mientras él hablaba, me hacías volver hacia mí mismo y
+    <div data-at="210.36" class="quotecard">Tú, Señor, mientras él hablaba, me hacías volver hacia mí mismo y
       me ponías delante de mi propio rostro, para que viera qué torcido estaba, qué deforme y
       sucio, lleno de manchas y de úlceras.
       <span class="who">San Agustín · Confesiones VIII, 7</span></div>
-    <p>Cada palabra del visitante era una mano que lo sujetaba allí, sin permitirle apartar
+    <p data-at="228.52">Cada palabra del visitante era una mano que lo sujetaba allí, sin permitirle apartar
       los ojos.</p>
-    <p>Cuando Ponticiano se fue, Agustín se volvió hacia su amigo Alipio con una frase que
+    <p data-at="236.5">Cuando Ponticiano se fue, Agustín se volvió hacia su amigo Alipio con una frase que
       era mitad grito y mitad sollozo. ¿Qué nos pasa? Los ignorantes se levantan y arrebatan
       el cielo, y nosotros, con toda nuestra ciencia y sin corazón, seguimos revolcándonos en
       la carne y en la sangre.</p>
-    <p>Los ignorantes se levantan.</p>
-    <p>Ahí está otra vez, al final como al principio, la imagen del hombre que sigue
+    <p data-at="262.34">Los ignorantes se levantan.</p>
+    <p data-at="264.94">Ahí está otra vez, al final como al principio, la imagen del hombre que sigue
       acostado. Solo que ahora ya no puede seguir durmiendo. Hay demasiada luz en la
       habitación.</p>
-    <p>Cerca de la casa había un huerto pequeño. Lo que sucedió en él pertenece a otra
+    <p data-at="279.16">Cerca de la casa había un huerto pequeño. Lo que sucedió en él pertenece a otra
       página, y no hay que apurarse a llegar. Esta noche del alma todavía dura, y en ella
       seguimos escuchando a Agustín repetir su vieja oración, cada vez con menos fuerza, cada
       vez con menos convicción, con la voz de un hombre que ya empieza a no creerse a sí
@@ -741,13 +754,14 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">·</span> Antes de pasar la página</div>
     <h2>Silencio</h2>
+    <div class="listen" data-src="audio/06-silencio.mp3" data-dur="0:32" data-label="el silencio"></div>
     <div class="silence">
-      <p>Quedate un momento en silencio.</p>
-      <p>La pregunta de este capítulo no era para Agustín.
+      <p data-at="4.1">Quedate un momento en silencio.</p>
+      <p data-at="8.5">La pregunta de este capítulo no era para Agustín.
         ¿Cuál es tu «todavía no»?
         ¿Con qué palabras se lo decís a Dios?</p>
-      <p>Y si el combate te humilla, recordá lo que viste aquí.</p>
-      <p>Los muertos no luchan.</p>
+      <p data-at="18.74">Y si el combate te humilla, recordá lo que viste aquí.</p>
+      <p data-at="23.74">Los muertos no luchan.</p>
     </div>
     <p class="note" style="text-align:center;margin-top:22px">El ensayo continúa.
       El huerto de Milán pertenece al próximo capítulo.</p>
