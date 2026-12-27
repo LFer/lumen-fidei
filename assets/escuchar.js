@@ -60,9 +60,23 @@
     dIco.setAttribute('d',current.au.paused?PLAY:PAUSE);
     dPlay.setAttribute('aria-label',current.au.paused?'Reanudar':'Pausar');
     dNum.textContent=current.num;dTitle.textContent=current.title;
+    mediaSession();
   }
+  /* controles de la pantalla bloqueada: el navegador trata la página como reproductor */
+  const ms=navigator.mediaSession,img=document.querySelector('main img,section img,img');
+  function mediaSession(){if(!ms||!current)return;
+    try{ms.metadata=new MediaMetadata({title:(current.num&&current.num!=='·'?current.num+' · ':'')+current.title,
+      artist:'Lumen Fidei',album:document.title.split(/[·—]/)[0].trim(),
+      artwork:img?[{src:new URL(img.getAttribute('src'),location.href).href}]:[]});}catch(e){}
+    ms.playbackState=current.au.paused?'paused':'playing';}
+  if(ms){const h=(a,f)=>{try{ms.setActionHandler(a,f);}catch(e){}};
+    h('play',()=>{if(current)current.start();});h('pause',()=>{if(current)current.au.pause();});
+    h('previoustrack',()=>dock.querySelector('.d-prev').click());h('nexttrack',()=>dock.querySelector('.d-next').click());
+    h('seekbackward',d=>{if(current)current.au.currentTime=Math.max(0,current.au.currentTime-(d.seekOffset||10));});
+    h('seekforward',d=>{if(current)current.au.currentTime=Math.min(current.au.duration||0,current.au.currentTime+(d.seekOffset||10));});
+    h('seekto',d=>{if(current)current.au.currentTime=d.seekTime;});}
   document.querySelectorAll('.listen').forEach((box,i)=>{
-    const au=new Audio();au.preload='none';
+    const au=new Audio();au.preload='none';au.setAttribute('playsinline','');document.body.appendChild(au);
     const sec=box.closest('section,[data-listen-sec]'),nm=sec.querySelector('.eyebrow .num,.cnum');
     const p={au,box,sec,num:nm?nm.textContent.trim():'',
       title:sec.dataset.title||(sec.querySelector('h2')?sec.querySelector('h2').textContent.trim():''),marks:[...sec.querySelectorAll('[data-at]')].sort((a,b)=>a.dataset.at-b.dataset.at)};
@@ -81,7 +95,8 @@
     au.addEventListener('timeupdate',()=>{const pc=au.duration?au.currentTime/au.duration*100:0;
       fill.style.width=pc+'%';bar.setAttribute('aria-valuenow',Math.round(pc));
       tm.textContent=fmt(au.currentTime)+' / '+(au.duration?fmt(au.duration):box.dataset.dur);
-      if(current===p){dFill.style.width=pc+'%';sync(p);}});
+      if(current===p){dFill.style.width=pc+'%';sync(p);
+        if(ms&&ms.setPositionState&&au.duration)try{ms.setPositionState({duration:au.duration,playbackRate:au.playbackRate,position:Math.min(au.currentTime,au.duration)});}catch(e){}}});
     function seek(frac){if(!au.src)au.src=box.dataset.src;
       const go=()=>{au.currentTime=Math.min(.999,Math.max(0,frac))*au.duration;};
       if(au.duration)go();else au.addEventListener('loadedmetadata',go,{once:true}),au.load();}
