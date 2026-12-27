@@ -39,20 +39,31 @@
 #dock[hidden]{display:none}
 #dock .row{display:flex;align-items:center;gap:8px}
 #dock button{background:none;border:1px solid transparent;color:var(--gold-pale);cursor:pointer;border-radius:8px;
-  display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 6px}
+  display:inline-flex;align-items:center;justify-content:center;gap:2px;min-width:36px;height:36px;padding:0 6px}
 #dock button:hover{border-color:rgba(211,173,78,.4)}
+#dock button:disabled{opacity:.3;cursor:default;border-color:transparent}
 #dock button svg{width:16px;height:16px}
-#dock .d-play{background:var(--oxblood);border-color:var(--gold);color:#fbf5e7;border-radius:50%;width:40px;min-width:40px;height:40px}
 #dock .d-info{flex:1;min-width:0;line-height:1.25;padding:0 4px}
 #dock .d-num{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.2em;color:var(--gold-bright);font-weight:600}
 #dock .d-title{display:block;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.05rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #dock .d-follow{font-family:'Cinzel',serif;font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;border-color:rgba(211,173,78,.35)!important;padding:0 10px}
 #dock .d-follow[aria-pressed="true"]{background:rgba(211,173,78,.2);color:#fff}
-#dock .d-bar{height:3px;background:rgba(211,173,78,.2);border-radius:2px;margin-top:8px;overflow:hidden}
-#dock .d-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-bright))}
-body.docked .fab{bottom:104px}
-body.docked .navpanel{bottom:152px}
-@media(max-width:600px){#dock .d-here,#dock .d-prev{display:none}#dock .d-follow{padding:0 7px}}
+#dock .d-seek{display:flex;align-items:center;gap:10px;margin:6px 4px 2px;font-family:'EB Garamond',serif;font-size:.85rem;color:#cfc8ba;font-variant-numeric:tabular-nums}
+#dock .d-bar{flex:1;position:relative;height:22px;cursor:pointer;touch-action:none}
+#dock .d-bar::before{content:'';position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:rgba(211,173,78,.22);border-radius:2px}
+#dock .d-bar i{position:absolute;left:0;top:50%;height:4px;margin-top:-2px;width:0;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--gold-bright))}
+#dock .d-bar i::after{content:'';position:absolute;right:-6px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--gold-bright);box-shadow:0 0 0 3px rgba(211,173,78,.25)}
+#dock .d-bar:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px;border-radius:4px}
+#dock .ctrl{justify-content:center;gap:clamp(4px,2.5vw,14px)}
+#dock .d-back b,#dock .d-fwd b{font:600 .72rem 'EB Garamond',serif;letter-spacing:0}
+#dock .d-back svg,#dock .d-fwd svg{width:18px;height:18px}
+#dock .d-play{background:var(--oxblood);border-color:var(--gold);color:#fbf5e7;border-radius:50%;width:48px;min-width:48px;height:48px}
+#dock .d-play svg{width:20px;height:20px}
+#dock .d-rate{font:600 .85rem 'EB Garamond',serif;border-color:rgba(211,173,78,.35)!important;min-width:44px}
+body.docked{padding-bottom:170px}
+body.docked .fab{bottom:178px}
+body.docked .navpanel{bottom:226px}
+@media(max-width:600px){#dock{padding:8px 10px 10px}#dock .d-here{display:none}#dock .d-follow{padding:0 7px}}
 [data-at]{transition:background-color .5s ease,box-shadow .5s ease}
 .speaking{background-color:rgba(211,173,78,.17)!important;box-shadow:-10px 0 0 rgba(211,173,78,.17),10px 0 0 rgba(211,173,78,.17),-13px 0 0 var(--gold);border-radius:2px}
 .band.dark .speaking,.oratorio .speaking{background-color:rgba(211,173,78,.14)!important}

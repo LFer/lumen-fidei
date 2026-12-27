@@ -6,16 +6,23 @@
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(!document.querySelector('.listen'))return;
   document.body.insertAdjacentHTML('beforeend',`<div id="dock" hidden role="region" aria-label="Reproducción de la entrada">
-  <div class="row">
-    <button type="button" class="d-prev" aria-label="Capítulo anterior"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
-    <button type="button" class="d-play" aria-label="Pausar"><svg viewBox="0 0 24 24" fill="currentColor"><path class="ico" d="M6 4.5h4v15H6zM14 4.5h4v15h-4z"/></svg></button>
-    <button type="button" class="d-next" aria-label="Capítulo siguiente"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+  <div class="row top">
     <div class="d-info"><span class="d-num"></span><span class="d-title"></span></div>
     <button type="button" class="d-follow" aria-pressed="true" title="Desplazar la página siguiendo la narración">Seguir texto</button>
     <button type="button" class="d-here" aria-label="Ir al párrafo que se está leyendo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
     <button type="button" class="d-close" aria-label="Cerrar reproductor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
-  <div class="d-bar"><i></i></div>
+  <div class="d-seek"><span class="d-cur">0:00</span>
+    <div class="d-bar" role="slider" tabindex="0" aria-label="Posición en el capítulo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+    <span class="d-dur">0:00</span></div>
+  <div class="row ctrl">
+    <button type="button" class="d-prev" aria-label="Capítulo anterior" title="Capítulo anterior"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+    <button type="button" class="d-back" aria-label="Retroceder 15 segundos" title="Retroceder 15 segundos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v5h5"/></svg><b>15</b></button>
+    <button type="button" class="d-play" aria-label="Pausar"><svg viewBox="0 0 24 24" fill="currentColor"><path class="ico" d="M6 4.5h4v15H6zM14 4.5h4v15h-4z"/></svg></button>
+    <button type="button" class="d-fwd" aria-label="Adelantar 15 segundos" title="Adelantar 15 segundos"><b>15</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/></svg></button>
+    <button type="button" class="d-next" aria-label="Capítulo siguiente" title="Capítulo siguiente"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+    <button type="button" class="d-rate" aria-label="Velocidad de reproducción">1×</button>
+  </div>
 </div>`);
   document.querySelectorAll('.listen').forEach(box=>{if(box.children.length)return;
     const label=box.dataset.label||'este capítulo',dur=box.dataset.dur||'';
@@ -31,11 +38,12 @@
   const players=[];
   const dock=document.getElementById('dock'),dPlay=dock.querySelector('.d-play'),dIco=dPlay.querySelector('.ico'),
     dTitle=dock.querySelector('.d-title'),dNum=dock.querySelector('.d-num'),dFill=dock.querySelector('.d-bar i'),
-    dFollow=dock.querySelector('.d-follow');
+    dFollow=dock.querySelector('.d-follow'),dBar=dock.querySelector('.d-bar'),dCur=dock.querySelector('.d-cur'),dDur=dock.querySelector('.d-dur'),
+    dRate=dock.querySelector('.d-rate'),dPrev=dock.querySelector('.d-prev'),dNext=dock.querySelector('.d-next');
   let current=null,follow=true,userScrollUntil=0,lastSpoken=null;
   const rates=[1,1.25,1.5,0.85];let ri=0;
   const setRate=r=>{players.forEach(p=>{p.au.playbackRate=r;});
-    document.querySelectorAll('.listen .rate').forEach(b=>{b.textContent=String(r).replace('.',',')+'×';});};
+    document.querySelectorAll('.listen .rate,#dock .d-rate').forEach(b=>{b.textContent=String(r).replace('.',',')+'×';});};
   function clearSpoken(){if(lastSpoken){lastSpoken.classList.remove('speaking');lastSpoken=null;}}
   function sync(p){
     const t=p.au.currentTime;let hit=null;
@@ -59,7 +67,10 @@
     dock.hidden=false;document.body.classList.add('docked');
     dIco.setAttribute('d',current.au.paused?PLAY:PAUSE);
     dPlay.setAttribute('aria-label',current.au.paused?'Reanudar':'Pausar');
-    dNum.textContent=current.num;dTitle.textContent=current.title;
+    const i=players.indexOf(current),pre=current.num&&current.num!=='·'?current.num+' · ':'';
+    dNum.textContent=players.length>1?pre+(i+1)+' de '+players.length:current.num;dTitle.textContent=current.title;
+    dPrev.disabled=i===0&&current.au.currentTime<=5;dNext.disabled=i===players.length-1;
+    dDur.textContent=current.au.duration?fmt(current.au.duration):current.box.dataset.dur;
     mediaSession();
   }
   /* controles de la pantalla bloqueada: el navegador trata la página como reproductor */
@@ -72,8 +83,8 @@
   if(ms){const h=(a,f)=>{try{ms.setActionHandler(a,f);}catch(e){}};
     h('play',()=>{if(current)current.start();});h('pause',()=>{if(current)current.au.pause();});
     h('previoustrack',()=>dock.querySelector('.d-prev').click());h('nexttrack',()=>dock.querySelector('.d-next').click());
-    h('seekbackward',d=>{if(current)current.au.currentTime=Math.max(0,current.au.currentTime-(d.seekOffset||10));});
-    h('seekforward',d=>{if(current)current.au.currentTime=Math.min(current.au.duration||0,current.au.currentTime+(d.seekOffset||10));});
+    h('seekbackward',d=>{if(current)current.au.currentTime=Math.max(0,current.au.currentTime-(d.seekOffset||15));});
+    h('seekforward',d=>{if(current)current.au.currentTime=Math.min(current.au.duration||0,current.au.currentTime+(d.seekOffset||15));});
     h('seekto',d=>{if(current)current.au.currentTime=d.seekTime;});}
   document.querySelectorAll('.listen').forEach((box,i)=>{
     const au=new Audio();au.preload='none';au.setAttribute('playsinline','');document.body.appendChild(au);
@@ -95,7 +106,8 @@
     au.addEventListener('timeupdate',()=>{const pc=au.duration?au.currentTime/au.duration*100:0;
       fill.style.width=pc+'%';bar.setAttribute('aria-valuenow',Math.round(pc));
       tm.textContent=fmt(au.currentTime)+' / '+(au.duration?fmt(au.duration):box.dataset.dur);
-      if(current===p){dFill.style.width=pc+'%';sync(p);
+      if(current===p){dFill.style.width=pc+'%';dCur.textContent=fmt(au.currentTime);dBar.setAttribute('aria-valuenow',Math.round(pc));
+        if(au.duration)dDur.textContent=fmt(au.duration);dPrev.disabled=players.indexOf(p)===0&&au.currentTime<=5;sync(p);
         if(ms&&ms.setPositionState&&au.duration)try{ms.setPositionState({duration:au.duration,playbackRate:au.playbackRate,position:Math.min(au.currentTime,au.duration)});}catch(e){}}});
     function seek(frac){if(!au.src)au.src=box.dataset.src;
       const go=()=>{au.currentTime=Math.min(.999,Math.max(0,frac))*au.duration;};
@@ -124,6 +136,18 @@
   dock.querySelector('.d-next').addEventListener('click',()=>{if(!current)return;const i=players.indexOf(current);
     if(i<players.length-1){current.au.pause();current.au.currentTime=0;players[i+1].au.currentTime=0;players[i+1].start();
       if(follow)players[i+1].box.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});}});
+  const skip=d=>{if(!current)return;const a=current.au;if(!a.duration)return;a.currentTime=Math.min(a.duration-.2,Math.max(0,a.currentTime+d));};
+  dock.querySelector('.d-back').addEventListener('click',()=>skip(-15));
+  dock.querySelector('.d-fwd').addEventListener('click',()=>skip(15));
+  dRate.addEventListener('click',()=>{ri=(ri+1)%rates.length;setRate(rates[ri]);});
+  /* barra de la barra fija: tocar o arrastrar para moverse dentro del capítulo */
+  let dragging=false;
+  const seekAt=x=>{if(!current||!current.au.duration)return;const r=dBar.getBoundingClientRect();
+    const f=Math.min(1,Math.max(0,(x-r.left)/r.width));current.au.currentTime=f*current.au.duration;dFill.style.width=f*100+'%';};
+  dBar.addEventListener('pointerdown',e=>{dragging=true;dBar.setPointerCapture(e.pointerId);seekAt(e.clientX);});
+  dBar.addEventListener('pointermove',e=>{if(dragging)seekAt(e.clientX);});
+  ['pointerup','pointercancel'].forEach(ev=>dBar.addEventListener(ev,()=>{dragging=false;}));
+  dBar.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();skip(10);}if(e.key==='ArrowLeft'){e.preventDefault();skip(-10);}});
   dFollow.addEventListener('click',()=>{follow=!follow;dFollow.setAttribute('aria-pressed',follow);
     if(follow){userScrollUntil=0;if(lastSpoken)lastSpoken.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});}});
   dock.querySelector('.d-here').addEventListener('click',()=>{if(lastSpoken)lastSpoken.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
