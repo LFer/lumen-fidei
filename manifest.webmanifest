@@ -1,0 +1,16 @@
+{
+  "name": "Lumen Fidei · Biblioteca de la fe católica",
+  "short_name": "Lumen Fidei",
+  "description": "Meditaciones, devociones y apologética católica para leer y escuchar.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0d1d",
+  "theme_color": "#0a0d1d",
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
