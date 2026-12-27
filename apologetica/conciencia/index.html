@@ -254,6 +254,9 @@
   .home-link svg{width:12px;height:12px}
   @media(max-width:600px){.home-link{font-size:.58rem;padding:6px 10px;top:14px;left:14px}}
 </style>
+<link rel="stylesheet" href="../../assets/escuchar.css">
+<style>.hero .scroll{display:none}.hero .listen-all{margin-top:30px}</style>
+<script src="../../assets/escuchar.js" defer></script>
 </head>
 <body>
 <div id="progress"></div>
@@ -286,26 +289,31 @@
       Sin negar una sola neurona.</p>
     <p class="lat">In interiore homine habitat veritas.
       <span class="tr">«En el hombre interior habita la verdad» · San Agustín, De vera religione, 39, 72</span></p>
+    <button type="button" class="listen-all" id="listenAll">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+      Escuchar todo <span class="tot"></span>
+    </button>
   </div>
   <div class="scroll">Desplazá para comenzar</div>
 </header>
 
 <!-- ============ INTRO + ÍNDICE ============ -->
-<section class="band light">
+<section id="s0" data-title="El punto de partida" class="band light">
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">·</span> El punto de partida</div>
-    <p class="lead dropcap">Alguien te lo dijo alguna vez, quizá con total naturalidad, como quien repite
+    <div class="listen" data-src="audio/00-s0.mp3" data-dur="1:25"></div>
+    <p data-at="2.24" class="lead dropcap">Alguien te lo dijo alguna vez, quizá con total naturalidad, como quien repite
       algo demostrado hace tiempo. Quizá lo dijiste vos. Suena más o menos así.</p>
-    <div class="objection" style="margin:10px 0 26px">
+    <div data-at="15.26" class="objection" style="margin:10px 0 26px">
       “Somos un cerebro. Los pensamientos son descargas eléctricas, el amor es química,
       y la conciencia es algo que fabrican las neuronas. La ciencia ya lo explicó,
       o está a punto de explicarlo.”
     </div>
-    <p>Este recorrido no va a discutir ni un solo dato de la neurociencia. Va a conceder
+    <p data-at="32.1">Este recorrido no va a discutir ni un solo dato de la neurociencia. Va a conceder
       todos. Los correlatos neuronales, la anestesia que apaga la experiencia, la lesión
       que altera la personalidad, la resonancia que predice lo que estás viendo.
       Todo eso es verdad, y es admirable.</p>
-    <p>Lo que va a examinar es el salto. El paso silencioso que va de
+    <p data-at="55.68">Lo que va a examinar es el salto. El paso silencioso que va de
       <em>“la conciencia depende del cerebro”</em> a <em>“la conciencia no es más que el cerebro”</em>.
       Ese paso no lo dio la ciencia. Lo dio una filosofía que viaja de polizón en la ciencia,
       y que tiene un problema serio sin resolver. Los filósofos lo llaman
@@ -343,7 +351,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">I</span> Lo primero a despejar</div>
     <h2 class="narrow">Hay dos problemas distintos, y la ciencia avanza solo en uno</h2>
-    <p class="narrow lead" style="color:#cfc8ba">En 1995 el filósofo David Chalmers ordenó el debate
+    <div class="listen" data-src="audio/01-s1.mp3" data-dur="1:26"></div>
+    <p data-at="7.38" class="narrow lead" style="color:#cfc8ba">En 1995 el filósofo David Chalmers ordenó el debate
       con una distinción que hoy es clásica. Conviene empezar por ahí, porque casi todas las
       confusiones nacen de mezclar estos dos planos.</p>
 
@@ -351,7 +360,7 @@
       <div class="card">
         <span class="tag good">Los problemas “fáciles”</span>
         <h3>¿Cómo funciona?</h3>
-        <p style="color:#e6e0d2">Cómo el cerebro percibe, distingue colores, almacena recuerdos,
+        <p data-at="27.76" style="color:#e6e0d2">Cómo el cerebro percibe, distingue colores, almacena recuerdos,
           dirige la atención, aprende, planifica, produce lenguaje. Son problemas dificilísimos
           en la práctica, pero sabemos <em>qué clase de explicación</em> los resolvería:
           mecanismos, circuitos, funciones.</p>
@@ -360,8 +369,8 @@
       </div>
       <div class="card">
         <span class="tag bad">El problema difícil</span>
-        <h3 style="color:#e98b8b">¿Por qué se siente?</h3>
-        <p style="color:#d8d1c4">Por qué todo ese procesamiento va acompañado de una
+        <h3 data-at="54.98" style="color:#e98b8b">¿Por qué se siente?</h3>
+        <p data-at="56.88" style="color:#d8d1c4">Por qué todo ese procesamiento va acompañado de una
           <strong>experiencia vivida desde dentro</strong>. Por qué el procesamiento del color
           no ocurre a oscuras, sin nadie. Por qué existe algo que es <em>ser tú</em>.</p>
         <p class="note" style="color:#b9988f">Aquí no hay todavía ni una explicación generalmente
@@ -370,7 +379,7 @@
     </div>
 
     <div class="card narrow reveal" style="margin:40px auto 0;text-align:center;border-style:dashed">
-      <p style="margin:0;font-size:1.25rem;color:#f1ead0">Resolver todos los problemas fáciles
+      <p data-at="72.9" style="margin:0;font-size:1.25rem;color:#f1ead0">Resolver todos los problemas fáciles
         deja intacta la pregunta central. <strong>Saber cómo funciona el cerebro no es lo mismo
         que saber por qué su funcionamiento se siente desde dentro.</strong></p>
     </div>
@@ -382,7 +391,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">II</span> La distinción crucial</div>
     <h2 class="narrow">Correlación no es explicación</h2>
-    <p class="narrow lead">Una persona mira una manzana roja. La neurociencia puede estudiar qué regiones
+    <div class="listen" data-src="audio/02-s2.mp3" data-dur="2:08"></div>
+    <p data-at="5.24" class="narrow lead">Una persona mira una manzana roja. La neurociencia puede estudiar qué regiones
       se activan, cómo se integra la forma con el color, cómo intervienen la memoria y la atención,
       y qué hace posible que diga “estoy viendo una manzana roja”. Todo eso es ciencia importantísima.
       Y sin embargo queda una pregunta más.</p>
@@ -421,12 +431,12 @@
       <text x="320" y="145" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="17" fill="#7a2230">¿por qué X va acompañado de Y?</text>
     </svg>
 
-    <p>La ciencia identifica cada vez mejor los <em>correlatos neuronales</em> de la conciencia:
+    <p data-at="28.48">La ciencia identifica cada vez mejor los <em>correlatos neuronales</em> de la conciencia:
       qué configuraciones físicas acompañan a qué experiencias. Pero decir</p>
-    <div class="objection" style="margin:0 0 14px">“Cuando una persona siente dolor, se activa este circuito.”</div>
-    <p>no equivale todavía a decir</p>
-    <div class="answer" style="margin:0 0 22px"><p style="margin:0">“Ahora sabemos <strong>por qué esa actividad duele</strong>.”</p></div>
-    <p>La primera afirmación establece una relación entre cerebro y experiencia. La segunda exigiría
+    <div data-at="42.18" class="objection" style="margin:0 0 14px">“Cuando una persona siente dolor, se activa este circuito.”</div>
+    <p data-at="47.44">no equivale todavía a decir</p>
+    <div class="answer" style="margin:0 0 22px"><p data-at="49.28" style="margin:0">“Ahora sabemos <strong>por qué esa actividad duele</strong>.”</p></div>
+    <p data-at="54.1">La primera afirmación establece una relación entre cerebro y experiencia. La segunda exigiría
       explicar la naturaleza misma de esa relación. El filósofo Joseph Levine llamó a esta distancia
       la <strong>brecha explicativa</strong>: aun cuando identificáramos sistemáticamente cada estado
       físico con cada estado consciente, seguiría faltando la explicación de por qué uno comporta al otro
@@ -443,11 +453,11 @@
         <span>Toda la anatomía a la vista. El que miraba por esos ojos no está sobre la mesa.</span></figcaption>
     </figure>
     <div>
-      <h3>El mapa perfecto y el territorio</h3>
-      <p>Imaginá un neurocientífico del futuro capaz de mirar una pantalla y anunciar,
+      <h3 data-at="84.78">El mapa perfecto y el territorio</h3>
+      <p data-at="88.48">Imaginá un neurocientífico del futuro capaz de mirar una pantalla y anunciar,
         con precisión total, “esta persona está viendo azul, recuerda a su madre y siente nostalgia”.
         Sería un triunfo científico extraordinario.</p>
-      <p>Y conocer la relación <em>estado cerebral X ↔ experiencia Y</em> seguiría sin responder
+      <p data-at="106.22">Y conocer la relación <em>estado cerebral X ↔ experiencia Y</em> seguiría sin responder
         por qué X posee Y. Se habría construido el mapa perfecto de las correspondencias
         <strong>sin haber explicado por qué existe un territorio subjetivo</strong> que corresponde
         al mapa físico.</p>
@@ -462,29 +472,30 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">III</span> El salto más grande del universo</div>
     <h2 class="narrow">Todo el saber científico habla en tercera persona. La conciencia existe en primera.</h2>
+    <div class="listen" data-src="audio/03-s3.mp3" data-dur="1:33"></div>
   </div>
 
   <div class="wrap split rev reveal" style="margin-top:18px">
     <div>
-      <p class="lead">El conocimiento científico ordinario observa objetos, mide propiedades,
+      <p data-at="10.36" class="lead">El conocimiento científico ordinario observa objetos, mide propiedades,
         establece relaciones causales, construye modelos. Todo desde fuera.</p>
       <div class="grid g2" style="margin:18px 0">
         <div class="card">
           <span class="tag" style="color:var(--ink-soft)">Desde fuera</span>
-          <p style="margin:0;font-size:1rem">Neuronas, señales eléctricas, neurotransmisores,
+          <p data-at="25.0" style="margin:0;font-size:1rem">Neuronas, señales eléctricas, neurotransmisores,
             membranas, campos, conexiones sinápticas.</p>
         </div>
         <div class="card" style="border-color:var(--gold)">
           <span class="tag good">Desde dentro</span>
-          <p style="margin:0;font-size:1rem">Colores, sonidos, dolores, recuerdos, deseos,
+          <p data-at="38.08" style="margin:0;font-size:1rem">Colores, sonidos, dolores, recuerdos, deseos,
             miedo, alegría, belleza, significado.</p>
         </div>
       </div>
-      <p>Yo no conozco mi dolor observando actividad cerebral asociada al dolor.
+      <p data-at="50.72">Yo no conozco mi dolor observando actividad cerebral asociada al dolor.
         <strong>Me duele.</strong> No conozco mi tristeza en una resonancia. <strong>Estoy triste.</strong>
         La experiencia consciente es probablemente la única realidad que conocemos directamente
         desde dentro; todo lo demás lo conocemos a través de ella.</p>
-      <div class="answer"><p style="margin:0">Puedo equivocarme sobre lo que veo. Puedo sufrir una
+      <div class="answer"><p data-at="73.7" style="margin:0">Puedo equivocarme sobre lo que veo. Puedo sufrir una
         ilusión completa. Pero incluso la ilusión demuestra que <strong>hay experiencia</strong>:
         si creo ver algo inexistente, es falso que el objeto exista, y sigue siendo verdadero
         que estoy experimentando algo.</p></div>
@@ -505,7 +516,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">IV</span> El sabor, el olor, el dolor</div>
     <h2 class="narrow">Los qualia: lo que ninguna fórmula contiene</h2>
-    <p class="narrow lead" style="color:#cfc8ba">Los filósofos llaman <em>qualia</em> a los aspectos
+    <div class="listen" data-src="audio/04-s4.mp3" data-dur="1:40"></div>
+    <p data-at="8.12" class="narrow lead" style="color:#cfc8ba">Los filósofos llaman <em>qualia</em> a los aspectos
       cualitativos de la experiencia. Lo que la descripción física acompaña, pero no contiene.</p>
   </div>
 
@@ -514,21 +526,21 @@
       <div class="card">
         <div class="ilist"><div class="it">
           <svg viewBox="0 0 40 40" fill="none" stroke="#d3ad4e" stroke-width="1.6"><path d="M8 16h20v10a8 8 0 01-8 8h-4a8 8 0 01-8-8z"/><path d="M28 18h4a4 4 0 010 8h-4"/><path d="M14 6c-2 3 2 4 0 7M20 6c-2 3 2 4 0 7"/></svg>
-          <div><h4>El sabor del café</h4><p>Podemos conocer cada molécula del aroma. La fórmula
+          <div><h4 data-at="18.7">El sabor del café</h4><p data-at="20.88">Podemos conocer cada molécula del aroma. La fórmula
             química no contiene el olor tal como se experimenta.</p></div>
         </div></div>
       </div>
       <div class="card">
         <div class="ilist"><div class="it">
           <svg viewBox="0 0 40 40" fill="none" stroke="#d3ad4e" stroke-width="1.6"><path d="M10 28c6-2 8-8 8-14 4 2 6 5 6 9 2-1 3-3 3-5 3 3 5 7 5 10a11 11 0 01-22 0z" transform="translate(-2 2)"/></svg>
-          <div><h4>El dolor de una quemadura</h4><p>Podemos trazar todas las vías nerviosas de la
+          <div><h4 data-at="29.16">El dolor de una quemadura</h4><p data-at="31.46">Podemos trazar todas las vías nerviosas de la
             lesión. Esa descripción no contiene el sufrimiento de quien la siente.</p></div>
         </div></div>
       </div>
       <div class="card">
         <div class="ilist"><div class="it">
           <svg viewBox="0 0 40 40" fill="none" stroke="#d3ad4e" stroke-width="1.6"><path d="M14 30V10l16-4v18"/><circle cx="10" cy="30" r="4"/><circle cx="26" cy="24" r="4"/></svg>
-          <div><h4>La nostalgia de una canción</h4><p>Podemos describir matemáticamente la onda
+          <div><h4 data-at="40.78">La nostalgia de una canción</h4><p data-at="43.18">Podemos describir matemáticamente la onda
             sonora. Ninguna ecuación contiene la experiencia de escuchar esa nota.</p></div>
         </div></div>
       </div>
@@ -538,12 +550,12 @@
   <div class="wrap narrow reveal" style="margin-top:40px">
     <div class="card" style="border-color:rgba(211,173,78,.5)">
       <span class="tag good">Experimento mental · el cuarto sin colores</span>
-      <h3>La científica que lo sabía todo sobre el rojo</h3>
-      <p style="color:#e6e0d2">Imaginá una científica que conoce absolutamente toda la física y la
+      <h3 data-at="56.98">La científica que lo sabía todo sobre el rojo</h3>
+      <p data-at="60.82" style="color:#e6e0d2">Imaginá una científica que conoce absolutamente toda la física y la
         neurobiología de la visión: cada neurona, cada potencial, cada ecuación. Pero ha vivido
         siempre en un entorno en blanco y negro. Un día sale, y ve por primera vez una rosa roja.</p>
-      <p style="color:#e6e0d2">¿Aprende algo nuevo?</p>
-      <p style="color:#e6e0d2">Intuitivamente parece que sí: ahora sabe <em>cómo se ve</em> el rojo.
+      <p data-at="83.3" style="color:#e6e0d2">¿Aprende algo nuevo?</p>
+      <p data-at="85.74" style="color:#e6e0d2">Intuitivamente parece que sí: ahora sabe <em>cómo se ve</em> el rojo.
         Y si con toda la información física todavía le faltaba eso, entonces la información física
         no lo era todo.</p>
       <p class="note" style="margin:0;color:#b9b2a4">El argumento es de Frank Jackson
@@ -562,19 +574,20 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">V</span> Afinando el propio argumento</div>
     <h2>La conciencia no es “más actividad neuronal”</h2>
-    <p class="lead">El cerebro procesa continuamente cantidades enormes de información que jamás
+    <div class="listen" data-src="audio/05-s5.mp3" data-dur="1:44"></div>
+    <p data-at="6.56" class="lead">El cerebro procesa continuamente cantidades enormes de información que jamás
       llega a la conciencia. Respiración, equilibrio, postura, buena parte de la visión misma.
       Y durante el sueño profundo o la anestesia sigue habiendo actividad cerebral considerable;
       lo que cambia no es que las neuronas pasen de apagadas a encendidas, sino la organización,
       la integración, la conectividad.</p>
-    <p>Aquí conviene ser honestos y no correr demasiado rápido. Sería un mal argumento decir
+    <p data-at="39.74">Aquí conviene ser honestos y no correr demasiado rápido. Sería un mal argumento decir
       “hay actividad neuronal sin conciencia, por lo tanto la conciencia no puede ser neuronal”.
       Un materialista serio responde bien:</p>
-    <div class="objection" style="margin:14px 0">“No cualquier actividad neuronal produce conciencia.
+    <div data-at="57.36" class="objection" style="margin:14px 0">“No cualquier actividad neuronal produce conciencia.
       Solo determinadas organizaciones de la actividad: integración de información, recurrencia,
       disponibilidad global.”</div>
-    <p>De acuerdo. Concedido. Y entonces la pregunta filosófica reaparece, intacta, un nivel más arriba.</p>
-    <div class="answer" style="margin:14px 0"><p style="margin:0">¿Por qué <strong>esa organización
+    <p data-at="71.92">De acuerdo. Concedido. Y entonces la pregunta filosófica reaparece, intacta, un nivel más arriba.</p>
+    <div class="answer" style="margin:14px 0"><p data-at="82.46" style="margin:0">¿Por qué <strong>esa organización
       particular</strong> posee interioridad? Saber que la arquitectura X es necesaria, o incluso
       empíricamente suficiente, no explica todavía por qué X <em>se siente como algo</em>.
       El problema no se resolvió. Se desplazó.</p></div>
@@ -590,7 +603,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">VI</span> El experimento decisivo</div>
     <h2 class="narrow">Una máquina perfecta sin nadie dentro</h2>
-    <p class="narrow lead">Imaginá un organismo capaz de recibir estímulos, clasificarlos, integrar
+    <div class="listen" data-src="audio/06-s6.mp3" data-dur="1:43"></div>
+    <p data-at="5.96" class="narrow lead">Imaginá un organismo capaz de recibir estímulos, clasificarlos, integrar
       información, evitar peligros, aprender, adaptarse. Ante una lesión retira la mano. Ante un
       depredador huye. Puede incluso generar verbalizaciones complejas. Funcionalmente, hace todo
       lo que hace falta para sobrevivir.</p>
@@ -632,7 +646,7 @@
       </g>
       <text x="320" y="246" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="18" fill="#7a2230">¿por qué existe la estación del medio?</text>
     </svg>
-    <p style="margin-top:14px">Las funciones pueden describirse causalmente, de la entrada a la
+    <p data-at="33.14" style="margin-top:14px">Las funciones pueden describirse causalmente, de la entrada a la
       respuesta. La pregunta filosófica es por qué, además, hay <strong>alguien en casa</strong>.
       Por qué existe un punto de vista interno. Por qué hay algo que es <em>ser</em> ese organismo.</p>
   </div>
@@ -640,15 +654,15 @@
   <div class="wrap reveal" style="margin-top:34px">
     <div class="grid g2" style="align-items:start">
       <div class="card">
-        <h3 style="color:var(--ink-soft)">La pregunta funcional</h3>
-        <p style="margin:0">¿Para qué sirve la conciencia? Integración flexible, planificación,
+        <h3 data-at="52.04" style="color:var(--ink-soft)">La pregunta funcional</h3>
+        <p data-at="55.2" style="margin:0">¿Para qué sirve la conciencia? Integración flexible, planificación,
           autorrepresentación, deliberación. Hay varias funciones propuestas, y es razonable
           buscarlas: si la experiencia fuera causalmente irrelevante, sería difícil explicar
           que la selección natural la conservara.</p>
       </div>
       <div class="card" style="border-color:var(--gold)">
-        <h3>La pregunta ontológica</h3>
-        <p style="margin:0">¿Por qué existe experiencia subjetiva en absoluto? Aun descubriendo
+        <h3 data-at="79.5">La pregunta ontológica</h3>
+        <p data-at="83.02" style="margin:0">¿Por qué existe experiencia subjetiva en absoluto? Aun descubriendo
           mañana el papel adaptativo exacto de la conciencia, seguiría abierta la otra pregunta:
           por qué cumplir esa función <em>se siente como algo</em>. Resolver una no resuelve la otra.</p>
       </div>
@@ -671,7 +685,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">VII</span> El equívoco central</div>
     <h2 class="narrow">Dependencia no es identidad</h2>
-    <p class="narrow lead" style="color:#cfc8ba">La anestesia hace desaparecer la experiencia.
+    <div class="listen" data-src="audio/07-s7.mp3" data-dur="1:25"></div>
+    <p data-at="4.92" class="narrow lead" style="color:#cfc8ba">La anestesia hace desaparecer la experiencia.
       Una lesión altera la personalidad. Una droga modifica la percepción. Una enfermedad
       neurodegenerativa destruye recuerdos. Todo esto demuestra una dependencia estrechísima
       entre la vida mental y el cerebro. Ahora bien, hay que distinguir dos afirmaciones.</p>
@@ -679,23 +694,23 @@
     <div class="grid g2" style="margin-top:34px">
       <div class="card">
         <span class="tag good">Afirmación empírica</span>
-        <h3>“El cerebro es necesario”</h3>
-        <p style="margin:0;color:#e6e0d2">Para la conciencia humana ordinaria, el funcionamiento
+        <h3 data-at="32.58">“El cerebro es necesario”</h3>
+        <p data-at="36.12" style="margin:0;color:#e6e0d2">Para la conciencia humana ordinaria, el funcionamiento
           cerebral es condición necesaria. <strong>Enorme respaldo experimental.</strong>
           Nadie serio lo discute.</p>
       </div>
       <div class="card">
         <span class="tag bad">Tesis metafísica añadida</span>
-        <h3 style="color:#e98b8b">“La conciencia no es nada más que eso”</h3>
-        <p style="margin:0;color:#d8d1c4">La identidad entre mente y cerebro es una interpretación
+        <h3 data-at="50.8" style="color:#e98b8b">“La conciencia no es nada más que eso”</h3>
+        <p data-at="55.84" style="margin:0;color:#d8d1c4">La identidad entre mente y cerebro es una interpretación
           filosófica de los datos, no un dato. <strong>La dependencia no demuestra identidad.</strong></p>
       </div>
     </div>
 
     <div class="wrap narrow" style="margin-top:34px;padding:0">
       <div class="card" style="border-style:dashed">
-        <h3>El televisor dañado</h3>
-        <p style="color:#e6e0d2">Si dañás un televisor, la imagen desaparece. Eso demuestra que el
+        <h3 data-at="67.46">El televisor dañado</h3>
+        <p data-at="70.02" style="color:#e6e0d2">Si dañás un televisor, la imagen desaparece. Eso demuestra que el
           televisor es necesario para que esa imagen aparezca en esa pantalla. No demuestra, por sí
           solo, que la imagen sea idéntica a un transistor.</p>
         <p class="note" style="margin:0;color:#b9b2a4">Y la honestidad exige la contracara: la analogía
@@ -712,7 +727,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">VIII</span> El otro misterio de la mente</div>
     <h2 class="narrow">Pensamientos que apuntan a algo</h2>
-    <p class="narrow lead">Hay un aspecto del problema que suele quedar oculto detrás de los qualia.
+    <div class="listen" data-src="audio/08-s8.mp3" data-dur="2:39"></div>
+    <p data-at="5.78" class="narrow lead">Hay un aspecto del problema que suele quedar oculto detrás de los qualia.
       Nuestros pensamientos no son simplemente acontecimientos. Son pensamientos <em>sobre</em> algo.
       Pienso en Roma. Recuerdo a mi padre. Espero lo que todavía no ocurrió. Puedo pensar incluso
       en cosas que no existen. Los filósofos llaman a esta propiedad <strong>intencionalidad</strong>.</p>
@@ -747,22 +763,22 @@
       </g>
       <text x="540" y="205" text-anchor="middle" font-family="Cinzel" font-size="12" fill="#574a37" letter-spacing="1.5">ROMA, A MILES DE KM</text>
     </svg>
-    <p>Una descarga neuronal, considerada como puro acontecimiento físico, tiene duración, intensidad,
+    <p data-at="34.62">Una descarga neuronal, considerada como puro acontecimiento físico, tiene duración, intensidad,
       localización, relaciones causales. El patrón ocurre dentro del cráneo; Roma puede estar a miles
       de kilómetros. Y sin embargo el pensamiento es sobre Roma. ¿En qué consiste, físicamente,
       ese “estar referido a”?</p>
-    <p>Existen teorías naturalistas sofisticadas que intentan explicar la representación mediante
+    <p data-at="64.06">Existen teorías naturalistas sofisticadas que intentan explicar la representación mediante
       relaciones causales, evolutivas o informacionales. La pregunta de fondo permanece: una
       descripción causal completa, ¿equivale realmente al significado comprendido? La mente humana
       no solo procesa símbolos. <strong>Reconoce que significan algo.</strong> Y con los conceptos
       abstractos la distancia se agranda: verdad, justicia, número, deber, infinito.</p>
     <div class="grid g2" style="margin-top:22px">
-      <div class="card"><h3 style="font-size:1.05rem">Una neurona no es verdadera ni falsa</h3>
-        <p style="margin:0;font-size:1rem">Dispara o no dispara. Una reacción química no comete
+      <div class="card"><h3 data-at="106.8" style="font-size:1.05rem">Una neurona no es verdadera ni falsa</h3>
+        <p data-at="109.86" style="margin:0;font-size:1rem">Dispara o no dispara. Una reacción química no comete
           falacias; simplemente ocurre. Pero un pensamiento sí puede ser verdadero o falso,
           y un razonamiento válido o inválido. Esa dimensión normativa también pide explicación.</p></div>
-      <div class="card"><h3 style="font-size:1.05rem">La sinfonía y el osciloscopio</h3>
-        <p style="margin:0;font-size:1rem">Explicar el enamoramiento por la oxitocina y la dopamina,
+      <div class="card"><h3 data-at="130.62" style="font-size:1.05rem">La sinfonía y el osciloscopio</h3>
+        <p data-at="134.08" style="margin:0;font-size:1rem">Explicar el enamoramiento por la oxitocina y la dopamina,
           y concluir que el amor “no es más que” eso, es como medir una sinfonía con un osciloscopio
           y concluir que la música es solo frecuencias. La onda es condición del sonido.
           No agota la melodía, ni la belleza, ni la promesa.</p></div>
@@ -775,6 +791,7 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">IX</span> Dónde se esconde el salto</div>
     <h2 class="narrow">Materialismo metodológico y materialismo metafísico no son lo mismo</h2>
+    <div class="listen" data-src="audio/09-s9.mp3" data-dur="1:30"></div>
   </div>
   <div class="wrap split reveal" style="margin-top:18px">
     <figure>
@@ -786,23 +803,23 @@
         <span>El compás mide todo lo que un compás puede medir. La riqueza del mundo queda a sus espaldas.</span></figcaption>
     </figure>
     <div>
-      <p>La ciencia trabaja, con toda razón, sobre lo observable, medible y reproducible.
+      <p data-at="7.54">La ciencia trabaja, con toda razón, sobre lo observable, medible y reproducible.
         Para estudiar la conciencia, el neurocientífico busca procesos cerebrales; no busca
         “el alma” en el laboratorio, porque el alma no es una variable neurofisiológica. Hasta ahí,
         todo correcto.</p>
       <div class="grid" style="gap:14px;margin:16px 0">
-        <div class="answer"><p style="margin:0;font-size:1.02rem">“Para estudiar científicamente la
+        <div class="answer"><p data-at="32.34" style="margin:0;font-size:1.02rem">“Para estudiar científicamente la
           conciencia investigaremos sus mecanismos físicos.” <strong>Decisión metodológica
           razonable.</strong></p></div>
-        <div class="objection" style="font-size:1.02rem">“Solamente existen mecanismos físicos.”
+        <div data-at="43.76" class="objection" style="font-size:1.02rem">“Solamente existen mecanismos físicos.”
           <strong>Afirmación metafísica sobre la totalidad de lo real.</strong> Y ya no la hizo
           la ciencia.</div>
       </div>
-      <p>El paso de la primera a la segunda no puede justificarse diciendo que “la ciencia solo
+      <p data-at="55.38">El paso de la primera a la segunda no puede justificarse diciendo que “la ciencia solo
         estudia materia”, porque eso es circular: primero se define el método para lo físicamente
         medible, y luego se concluye que solo existe lo que ese método mide.</p>
       <div class="card" style="border-style:dashed;margin-top:6px">
-        <p style="margin:0"><strong>El detector de metales</strong> es eficacísimo para encontrar
+        <p data-at="75.66" style="margin:0"><strong>El detector de metales</strong> es eficacísimo para encontrar
           metal. Que nunca detecte madera no demuestra que la madera no exista. El instrumento
           no fue diseñado para detectarla.</p>
       </div>
@@ -815,17 +832,18 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">X</span> La ironía final</div>
     <h2 class="narrow">Toda ciencia presupone un sujeto consciente</h2>
+    <div class="listen" data-src="audio/10-s10.mp3" data-dur="1:22"></div>
   </div>
   <div class="wrap split rev reveal" style="margin-top:18px">
     <div>
-      <p class="lead" style="color:#d8d1c4">El materialismo quiere construir una explicación completa
+      <p data-at="5.78" class="lead" style="color:#d8d1c4">El materialismo quiere construir una explicación completa
         de la realidad objetiva. Pero toda ciencia presupone sujetos conscientes capaces de conocerla.</p>
-      <p>Una ecuación no se comprende a sí misma. Un microscopio no interpreta lo que muestra.
+      <p data-at="17.68">Una ecuación no se comprende a sí misma. Un microscopio no interpreta lo que muestra.
         Los fotones no deciden si una hipótesis es verdadera. Hace falta alguien que observe,
         compare, abstraiga, juzgue y reconozca la verdad. Incluso cuando un científico estudia
         un cerebro, hay antes una conciencia que mira instrumentos, entiende conceptos y
         formula hipótesis.</p>
-      <div class="answer"><p style="margin:0">Una filosofía que explica al sujeto cognoscente solo
+      <div class="answer"><p data-at="51.18" style="margin:0">Una filosofía que explica al sujeto cognoscente solo
         mediante procesos físico-químicos debe responder algo más: cómo surgen las categorías
         normativas de <em>verdadero</em>, <em>falso</em>, <em>válido</em> e <em>irracional</em>
         a partir de procesos que, físicamente considerados, simplemente ocurren.
@@ -847,7 +865,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">XI</span> La respuesta clásica</div>
     <h2 class="narrow">Ni fantasma en la máquina, ni máquina sin nadie</h2>
-    <p class="narrow lead">Cuando el materialismo muestra sus límites, muchos imaginan que la única
+    <div class="listen" data-src="audio/11-s11.mp3" data-dur="2:56"></div>
+    <p data-at="6.92" class="narrow lead">Cuando el materialismo muestra sus límites, muchos imaginan que la única
       alternativa es el dualismo cartesiano: un espíritu alojado dentro de un cuerpo, como un piloto
       en su nave. La tradición aristotélico-tomista responde otra cosa, más honda y más unida.</p>
   </div>
@@ -856,20 +875,20 @@
     <div class="grid g3" style="align-items:start">
       <div class="card">
         <span class="tag bad">Extremo 1 · Cartesio</span>
-        <h3 style="font-size:1.05rem">El fantasma en la máquina</h3>
-        <p style="margin:0;font-size:1rem">Dos sustancias completas, unidas casi por accidente.
+        <h3 data-at="32.24" style="font-size:1.05rem">El fantasma en la máquina</h3>
+        <p data-at="34.92" style="margin:0;font-size:1rem">Dos sustancias completas, unidas casi por accidente.
           El cuerpo queda degradado a vehículo; la persona, partida en dos.</p>
       </div>
       <div class="card">
         <span class="tag bad">Extremo 2 · Reduccionismo</span>
-        <h3 style="font-size:1.05rem">La máquina sin nadie</h3>
-        <p style="margin:0;font-size:1rem">Solo partículas organizadas. El mundo interior queda
+        <h3 data-at="49.84" style="font-size:1.05rem">La máquina sin nadie</h3>
+        <p data-at="51.3" style="margin:0;font-size:1rem">Solo partículas organizadas. El mundo interior queda
           sin explicar, o negado, junto con el sentido, el deber y la verdad.</p>
       </div>
       <div class="card" style="border-color:var(--gold)">
         <span class="tag good">La vía clásica · Hilemorfismo</span>
-        <h3 style="font-size:1.05rem">Una sola sustancia humana</h3>
-        <p style="margin:0;font-size:1rem">Cuerpo y alma no son dos cosas yuxtapuestas.
+        <h3 data-at="67.7" style="font-size:1.05rem">Una sola sustancia humana</h3>
+        <p data-at="70.46" style="margin:0;font-size:1rem">Cuerpo y alma no son dos cosas yuxtapuestas.
           El alma es la <em>forma</em> del cuerpo, su principio vital y organizador.
           El hombre es una unidad.</p>
       </div>
@@ -908,17 +927,17 @@
       <text x="150" y="210" text-anchor="middle" font-family="EB Garamond" font-style="italic" font-size="14" fill="#574a37">materia y forma:</text>
       <text x="150" y="228" text-anchor="middle" font-family="EB Garamond" font-style="italic" font-size="14" fill="#574a37">dos principios, no dos cosas</text>
     </svg>
-    <p>Aristóteles enseña que el alma es «el acto primero de un cuerpo natural que tiene la vida
+    <p data-at="83.72">Aristóteles enseña que el alma es «el acto primero de un cuerpo natural que tiene la vida
       en potencia», y añade que preguntarse si el alma y el cuerpo son una sola cosa es como
       preguntarse si lo son la cera y la figura impresa en ella
       <span class="note">(De anima, II, 1)</span>. Santo Tomás recoge y profundiza esa doctrina:
       el alma intelectiva es <em>forma</em> del cuerpo, no un huésped
       <span class="note">(Suma Teológica, I, q. 76, a. 1)</span>. Y la Iglesia la hace suya:</p>
-    <div class="quotecard" style="margin:18px 0">La unidad del alma y del cuerpo es tan profunda
+    <div data-at="121.52" class="quotecard" style="margin:18px 0">La unidad del alma y del cuerpo es tan profunda
       que se debe considerar al alma como la “forma” del cuerpo; es decir, gracias al alma
       espiritual, el cuerpo, constituido de materia, es un cuerpo humano y viviente.
       <span class="who">Catecismo de la Iglesia Católica, n. 365</span></div>
-    <p>Por eso esta visión evita los dos extremos. El cuerpo no es un accesorio de la persona:
+    <p data-at="141.1">Por eso esta visión evita los dos extremos. El cuerpo no es un accesorio de la persona:
       nuestra percepción necesita órganos, nuestra memoria sensible necesita estructuras cerebrales,
       nuestras emociones están hondamente tejidas con la carne. Y a la vez la persona no es una
       colección de partículas: la inteligencia realiza operaciones de alcance universal y abstracto
@@ -934,20 +953,21 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">XII</span> Honestidad intelectual</div>
     <h2>Lo que este problema demuestra, y lo que no</h2>
-    <p class="lead">La fuerza de un argumento se mide también por lo que renuncia a afirmar.
+    <div class="listen" data-src="audio/12-s12.mp3" data-dur="1:51"></div>
+    <p data-at="6.08" class="lead">La fuerza de un argumento se mide también por lo que renuncia a afirmar.
       Conviene decirlo con claridad.</p>
 
     <div class="grid g2" style="margin-top:26px;align-items:start">
       <div class="card">
         <span class="tag bad">Argumento débil · no usarlo</span>
-        <p style="margin:0;font-size:1.02rem">“La ciencia todavía no explicó la conciencia,
+        <p data-at="17.34" style="margin:0;font-size:1.02rem">“La ciencia todavía no explicó la conciencia,
           por lo tanto existe un alma inmaterial.” Eso es un <em>Dios de los huecos</em>:
           cada avance científico lo achicaría. La brecha que hoy vemos podría ser, en parte,
           epistemológica; podría venir una teoría que cambie nuestro concepto de materia.</p>
       </div>
       <div class="card" style="border-color:var(--gold)">
         <span class="tag good">Argumento fuerte · el que vale</span>
-        <p style="margin:0;font-size:1.02rem">Incluso una descripción física y funcional
+        <p data-at="45.14" style="margin:0;font-size:1.02rem">Incluso una descripción física y funcional
           <strong>exhaustiva</strong> parece dejar conceptualmente abierta la pregunta de por qué
           existe experiencia subjetiva. No estamos ante una laguna empírica más, sino ante una
           posible diferencia entre <em>tipos</em> de explicación: tercera persona y primera persona.</p>
@@ -955,7 +975,7 @@
     </div>
 
     <div class="answer" style="margin-top:30px">
-      <p style="margin:0">La conclusión sobria es esta. La neurociencia demuestra, cada vez mejor,
+      <p data-at="68.21" style="margin:0">La conclusión sobria es esta. La neurociencia demuestra, cada vez mejor,
         que cerebro y conciencia están profundamente relacionados. Lo que nadie ha demostrado es que
         la mente <em>no sea más que</em> materia. <strong>Esa reducción no es un resultado de la
         neurociencia; es una interpretación filosófica de sus resultados.</strong> Importante,
@@ -970,31 +990,32 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">XIII</span> Botiquín de objeciones</div>
     <h2 class="narrow">Respuestas rápidas a los escapes más comunes</h2>
+    <div class="listen" data-src="audio/13-s13.mp3" data-dur="2:03"></div>
   </div>
   <div class="wrap reveal" style="margin-top:30px">
     <div class="grid g2">
       <div class="card"><span class="tag bad">“La conciencia es una ilusión.”</span>
-        <p style="margin:0">Una ilusión ya es una experiencia. Para que algo parezca, tiene que
+        <p data-at="9.44" style="margin:0">Una ilusión ya es una experiencia. Para que algo parezca, tiene que
           parecerle a alguien. La frase presupone exactamente lo que niega.</p></div>
       <div class="card"><span class="tag bad">“Es una propiedad emergente.”</span>
-        <p style="margin:0">Puede ser el comienzo de una teoría; no su conclusión. La liquidez
+        <p data-at="23.68" style="margin:0">Puede ser el comienzo de una teoría; no su conclusión. La liquidez
           emerge de las moléculas y sabemos derivarla de sus propiedades. Nadie ha mostrado cómo
           derivar un punto de vista en primera persona desde propiedades en tercera. “Emerge”
           nombra el misterio; no lo resuelve.</p></div>
       <div class="card"><span class="tag bad">“Con más datos, la neurociencia lo resolverá.”</span>
-        <p style="margin:0">Más datos afinan el mapa de correlaciones. El problema difícil no es
+        <p data-at="52.5" style="margin:0">Más datos afinan el mapa de correlaciones. El problema difícil no es
           la falta de datos sino la diferencia de nivel: por qué hay un territorio subjetivo
           que corresponde al mapa.</p></div>
       <div class="card"><span class="tag bad">“La anestesia prueba que sos tu cerebro.”</span>
-        <p style="margin:0">Prueba que el cerebro es condición necesaria de la conciencia ordinaria.
+        <p data-at="71.46" style="margin:0">Prueba que el cerebro es condición necesaria de la conciencia ordinaria.
           Dependencia no es identidad; del daño al televisor no se deduce que la imagen sea
           un transistor.</p></div>
       <div class="card"><span class="tag bad">“El amor es solo dopamina.”</span>
-        <p style="margin:0">La química puede ser condición de posibilidad del amor sin agotar lo
+        <p data-at="88.52" style="margin:0">La química puede ser condición de posibilidad del amor sin agotar lo
           que el amor significa. Una descripción del mecanismo no reemplaza lo que el mecanismo
           hace posible.</p></div>
       <div class="card"><span class="tag bad">“Hablar de alma es anticientífico.”</span>
-        <p style="margin:0">Es extra-metodológico, que es distinto. La ciencia no encuentra el alma
+        <p data-at="103.84" style="margin:0">Es extra-metodológico, que es distinto. La ciencia no encuentra el alma
           como no encuentra la validez lógica ni el deber moral: su método no está hecho para eso.
           El detector de metales nunca refutará la madera.</p></div>
     </div>
@@ -1006,32 +1027,33 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">XIV</span> Para la conversación</div>
     <h2 class="narrow">Frases que ordenan la charla</h2>
-    <p class="narrow lead">Primero concedé lo que la ciencia realmente muestra. Después señalá
+    <div class="listen" data-src="audio/14-s14.mp3" data-dur="2:07"></div>
+    <p data-at="4.52" class="narrow lead">Primero concedé lo que la ciencia realmente muestra. Después señalá
       el salto. Estas líneas resumen el recorrido.</p>
   </div>
   <div class="wrap reveal" style="margin-top:30px">
     <div class="grid g2">
-      <div class="quotecard">No niego ninguna neurona. Pregunto por qué alguna organización de
+      <div data-at="15.72" class="quotecard">No niego ninguna neurona. Pregunto por qué alguna organización de
         neuronas va acompañada de un mundo interior. <span class="who">La respuesta central</span></div>
-      <div class="quotecard">Correlación no es explicación, y dependencia no es identidad.
+      <div data-at="26.72" class="quotecard">Correlación no es explicación, y dependencia no es identidad.
         <span class="who">Las dos distinciones</span></div>
-      <div class="quotecard">Podés tener el mapa completo del cerebro y falta explicar por qué
+      <div data-at="34.76" class="quotecard">Podés tener el mapa completo del cerebro y falta explicar por qué
         hay un territorio vivido que le corresponde. <span class="who">Mapa y territorio</span></div>
-      <div class="quotecard">Que la mente sea solo materia no lo demostró la neurociencia;
+      <div data-at="46.88" class="quotecard">Que la mente sea solo materia no lo demostró la neurociencia;
         lo interpreta una filosofía que viaja con ella. <span class="who">El salto señalado</span></div>
-      <div class="quotecard">Decir “emergencia” es ponerle nombre al problema, no resolverlo.
+      <div data-at="59.9" class="quotecard">Decir “emergencia” es ponerle nombre al problema, no resolverlo.
         <span class="who">Sobre la emergencia</span></div>
-      <div class="quotecard">La ciencia explica el mundo en tercera persona. Vos existís en primera.
+      <div data-at="69.8" class="quotecard">La ciencia explica el mundo en tercera persona. Vos existís en primera.
         <span class="who">El corazón del asunto</span></div>
     </div>
   </div>
   <div class="wrap narrow reveal" style="margin-top:36px">
-    <h3 style="text-align:center">El molde de respuesta</h3>
+    <h3 data-at="77.92" style="text-align:center">El molde de respuesta</h3>
     <div class="cascade" style="margin-top:20px">
-      <div class="step"><div class="w">1 · Concedé</div><div class="t">“Todo lo que la neurociencia descubrió es verdad, y me alegra. La conciencia depende del cerebro.”</div></div>
-      <div class="step"><div class="w">2 · Distinguí</div><div class="t">“Pero una cosa es la correlación y la dependencia, y otra la identidad. Ese paso es filosofía, no dato.”</div></div>
-      <div class="step"><div class="w">3 · Profundizá</div><div class="t">“Aun con la descripción física completa, queda abierta la pregunta: ¿por qué ese proceso se siente desde dentro?”</div></div>
-      <div class="step"><div class="w">4 · Rematá</div><div class="t">“Mientras esa pregunta siga abierta, la reducción de la mente a materia es una interpretación, no un resultado.”</div></div>
+      <div data-at="83.6" class="step"><div class="w">1 · Concedé</div><div class="t">“Todo lo que la neurociencia descubrió es verdad, y me alegra. La conciencia depende del cerebro.”</div></div>
+      <div data-at="94.7" class="step"><div class="w">2 · Distinguí</div><div class="t">“Pero una cosa es la correlación y la dependencia, y otra la identidad. Ese paso es filosofía, no dato.”</div></div>
+      <div data-at="107.3" class="step"><div class="w">3 · Profundizá</div><div class="t">“Aun con la descripción física completa, queda abierta la pregunta: ¿por qué ese proceso se siente desde dentro?”</div></div>
+      <div data-at="119.22" class="step"><div class="w">4 · Rematá</div><div class="t">“Mientras esa pregunta siga abierta, la reducción de la mente a materia es una interpretación, no un resultado.”</div></div>
     </div>
   </div>
 </section>
@@ -1050,23 +1072,24 @@
     <div>
       <div class="eyebrow"><span class="num">XV</span> El cierre</div>
       <h2 style="font-size:clamp(1.9rem,5vw,3rem)">El pequeño «yo» es filosóficamente gigantesco</h2>
-      <p>Podemos explicar cómo el cerebro recibe la luz, cómo la convierte en señales, cómo clasifica
+    <div class="listen" data-src="audio/15-s15.mp3" data-dur="2:29"></div>
+      <p data-at="6.1">Podemos explicar cómo el cerebro recibe la luz, cómo la convierte en señales, cómo clasifica
         formas, cómo identifica un rostro, cómo lo guarda en la memoria, cómo activa las emociones
         asociadas y cómo produce las palabras “reconozco a mi madre”. Y después de explicar
         absolutamente todo eso, queda una pregunta.</p>
-      <p class="lead" style="color:var(--oxblood)"><em>¿Por qué hay alguien viviendo esa experiencia?</em></p>
-      <p>Una persona no procesa el universo, simplemente. <strong>El universo aparece ante ella.</strong>
+      <p data-at="36.2" class="lead" style="color:var(--oxblood)"><em>¿Por qué hay alguien viviendo esa experiencia?</em></p>
+      <p data-at="40.44">Una persona no procesa el universo, simplemente. <strong>El universo aparece ante ella.</strong>
         Que exista ese aparecer, esa interioridad, ese darse cuenta, sigue siendo una de las
         dificultades más profundas que cualquier visión exclusivamente material de la realidad
         debe enfrentar.</p>
-      <p>La fe no tapa esa pregunta; la esperaba. Desde la primera página de la Escritura,
+      <p data-at="64.46">La fe no tapa esa pregunta; la esperaba. Desde la primera página de la Escritura,
         el hombre no es solo polvo organizado.</p>
       <div class="sc">
-        <p>Entonces el Señor Dios modeló al hombre con arcilla del suelo y sopló en su nariz
+        <p data-at="75.5">Entonces el Señor Dios modeló al hombre con arcilla del suelo y sopló en su nariz
           un aliento de vida, y el hombre se convirtió en un ser viviente.</p>
         <span class="sc-ref">Génesis 2, 7</span>
       </div>
-      <p>Polvo y aliento. Materia y forma. Ni fantasma, ni máquina: una sola criatura, hecha para
+      <p data-at="90.24">Polvo y aliento. Materia y forma. Ni fantasma, ni máquina: una sola criatura, hecha para
         conocer la verdad y capaz de volverse hacia Aquel que la piensa. San Agustín buscó a Dios
         por los caminos del mundo exterior y lo encontró en otro sitio, <em>interior intimo meo</em>,
         más adentro que lo más íntimo suyo <span class="note">(Confesiones, III, 6, 11)</span>.
@@ -1080,11 +1103,11 @@
       <svg viewBox="0 0 24 24" fill="#a9842a"><circle cx="12" cy="12" r="3"/><g stroke="#a9842a" stroke-width="1.2"><path d="M12 1v4M12 19v4M1 12h4M19 12h4M4 4l3 3M17 17l3 3M20 4l-3 3M7 17l-3 3"/></g></svg>
       <span class="line r"></span></div>
     <div class="sc" style="margin-top:36px">
-      <p>Te doy gracias porque me hiciste de manera tan admirable; admirables son tus obras,
+      <p data-at="131.44">Te doy gracias porque me hiciste de manera tan admirable; admirables son tus obras,
         y mi alma lo sabe muy bien.</p>
       <span class="sc-ref">Salmo 139 (138), 14</span>
     </div>
-    <p class="pull" style="margin-top:36px">El materialismo puede llegar a explicar casi todo.
+    <p data-at="141.56" class="pull" style="margin-top:36px">El materialismo puede llegar a explicar casi todo.
       Excepto que haya alguien a quien explicárselo.</p>
   </div>
 </section>

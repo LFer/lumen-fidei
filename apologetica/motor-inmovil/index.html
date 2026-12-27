@@ -237,6 +237,9 @@
   .home-link svg{width:12px;height:12px}
   @media(max-width:600px){.home-link{font-size:.58rem;padding:6px 10px;top:14px;left:14px}}
 </style>
+<link rel="stylesheet" href="../../assets/escuchar.css">
+<style>.hero .scroll{display:none}.hero .listen-all{margin-top:30px}</style>
+<script src="../../assets/escuchar.js" defer></script>
 </head>
 <body>
 <div id="progress"></div>
@@ -267,23 +270,28 @@
     </h1>
     <p class="sub">Una guía visual para entender el argumento tomista de la existencia de Dios —
     y por qué la objeción de “¿y si hay otro universo antes?” no lo derriba, sino que lo aclara.</p>
+    <button type="button" class="listen-all" id="listenAll">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+      Escuchar todo <span class="tot"></span>
+    </button>
   </div>
   <div class="scroll">Desplazá para comenzar</div>
 </header>
 
 <!-- ============ INTRO + ÍNDICE ============ -->
-<section class="band light">
+<section id="s0" data-title="El punto de partida" class="band light">
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">·</span> El punto de partida</div>
-    <p class="lead dropcap">Estabas hablando con un amigo sobre la existencia de Dios y usaste una de las
+    <div class="listen" data-src="audio/00-s0.mp3" data-dur="1:03"></div>
+    <p data-at="2.06" class="lead dropcap">Estabas hablando con un amigo sobre la existencia de Dios y usaste una de las
       vías de Santo Tomás: la del <em>movimiento</em>. Le dijiste, más o menos, que el universo tuvo un
       principio y que ese principio es Dios. Y tu amigo te respondió con una buena objeción:</p>
-    <div class="objection" style="margin:10px 0 26px">
+    <div data-at="23.26" class="objection" style="margin:10px 0 26px">
       “¿Y cómo sabés que antes no había otro universo? ¿O que estamos dentro de varios universos?
       Como estamos <em>adentro</em>, no podemos obtener información de afuera con certeza absoluta…
       así que nuestro propio inicio podría ser aparente y relativo a nosotros.”
     </div>
-    <p>La objeción es <strong>buena</strong>, pero no destruye el argumento tomista. Bien entendida,
+    <p data-at="44.1">La objeción es <strong>buena</strong>, pero no destruye el argumento tomista. Bien entendida,
       lo aclara. Porque ataca una versión <em>débil</em> del argumento —no su corazón. Este es el
       recorrido para entender la diferencia, paso a paso.</p>
   </div>
@@ -318,22 +326,23 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">I</span> Lo primero a despejar</div>
     <h2 class="narrow">Hay dos argumentos distintos —y la objeción solo toca el flojo</h2>
-    <p class="narrow lead" style="color:#cfc8ba">Mucha gente confunde el argumento tomista con un razonamiento
+    <div class="listen" data-src="audio/01-s1.mp3" data-dur="1:11"></div>
+    <p data-at="7.7" class="narrow lead" style="color:#cfc8ba">Mucha gente confunde el argumento tomista con un razonamiento
       mucho más simple. Conviene separarlos, porque tu amigo le pegó al simple.</p>
 
     <div class="grid g2" style="margin-top:36px">
       <div class="card">
         <span class="tag bad">Versión débil · “Dios de los huecos”</span>
-        <h3 style="color:#e98b8b">“No sé qué pasó antes, entonces Dios”</h3>
-        <p style="color:#d8d1c4">Hubo un primer momento físico. No sé qué había antes.
+        <h3 data-at="21.84" style="color:#e98b8b">“No sé qué pasó antes, entonces Dios”</h3>
+        <p data-at="25.64" style="color:#d8d1c4">Hubo un primer momento físico. No sé qué había antes.
           Entonces meto a Dios ahí, para tapar el hueco.</p>
         <p class="note" style="color:#b9988f">Esto es flojo: cada vez que la ciencia llena el hueco,
           Dios se achica. La objeción del amigo —“¿y si había otro universo?”— lo destruye fácil.</p>
       </div>
       <div class="card">
         <span class="tag good">Versión fuerte · El tomismo serio</span>
-        <h3>“Lo que cambia y depende necesita fundamento”</h3>
-        <p style="color:#e6e0d2">Todo lo que cambia, todo lo contingente, todo lo que <em>recibe</em> su
+        <h3 data-at="38.94">“Lo que cambia y depende necesita fundamento”</h3>
+        <p data-at="43.1" style="color:#e6e0d2">Todo lo que cambia, todo lo contingente, todo lo que <em>recibe</em> su
           existencia de otro, no puede explicarse a sí mismo en último término. Por eso tiene que haber
           una realidad primera —no causada, no movida— que sea fundamento de todo lo demás.</p>
         <p class="note" style="color:#cdbf95">No depende de “qué pasó antes”. Depende de
@@ -342,7 +351,7 @@
     </div>
 
     <div class="card narrow reveal" style="margin:40px auto 0;text-align:center;border-style:dashed">
-      <p style="margin:0;font-size:1.25rem;color:#f1ead0">La clave no es <em>“qué pasó antes”</em>,
+      <p data-at="63.1" style="margin:0;font-size:1.25rem;color:#f1ead0">La clave no es <em>“qué pasó antes”</em>,
         sino <strong>“por qué hay algo que cambia y depende, justo ahora”.</strong></p>
     </div>
   </div>
@@ -353,13 +362,14 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">II</span> La distinción que cambia todo</div>
     <h2 class="narrow">Tu amigo piensa en cadenas horizontales. Santo Tomás piensa en vertical.</h2>
+    <div class="listen" data-src="audio/02-s2.mp3" data-dur="1:01"></div>
   </div>
 
   <div class="wrap reveal" style="margin-top:30px">
     <div class="grid g2" style="align-items:start">
       <div>
-        <h3>↔ Dependencia horizontal (en el tiempo)</h3>
-        <p>Es la cadena que imagina tu amigo: un universo viene de otro, que viene de otro…</p>
+        <h3 data-at="9.22">↔ Dependencia horizontal (en el tiempo)</h3>
+        <p data-at="13.06">Es la cadena que imagina tu amigo: un universo viene de otro, que viene de otro…</p>
         <!-- horizontal chain svg -->
         <svg viewBox="0 0 460 120" style="width:100%;height:auto;margin:10px 0">
           <defs><marker id="ar" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto">
@@ -379,8 +389,8 @@
       </div>
 
       <div>
-        <h3>↕ Dependencia vertical (ahora mismo)</h3>
-        <p>Las cosas existen <em>ahora</em>, cambian <em>ahora</em>, dependen <em>ahora</em>. ¿De dónde reciben su ser en este instante?</p>
+        <h3 data-at="20.42">↕ Dependencia vertical (ahora mismo)</h3>
+        <p data-at="24.34">Las cosas existen <em>ahora</em>, cambian <em>ahora</em>, dependen <em>ahora</em>. ¿De dónde reciben su ser en este instante?</p>
         <!-- vertical lamp svg -->
         <svg viewBox="0 0 460 120" style="width:100%;height:auto;margin:10px 0">
           <defs><marker id="ar2" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto">
@@ -403,7 +413,7 @@
 
   <div class="wrap narrow reveal" style="margin-top:36px">
     <div class="answer">
-      <p style="margin:0">Decir “este universo viene de otro universo” es una explicación <em>física</em> intermedia,
+      <p data-at="34.4" style="margin:0">Decir “este universo viene de otro universo” es una explicación <em>física</em> intermedia,
       pero no una explicación <em>metafísica</em> final. Porque ese otro universo también tendría leyes,
       energía, estructura, cambio y dependencia. Y entonces la pregunta vuelve: <strong>¿por qué existe eso?</strong></p>
     </div>
@@ -426,29 +436,30 @@
     </figure>
     <div>
       <h2 style="font-size:clamp(1.8rem,4.6vw,2.7rem)">“Movimiento” no es solo desplazarse: es <em>cambio</em></h2>
-      <p>Cuando Santo Tomás habla de movimiento, se refiere a algo más amplio: pasar de
+    <div class="listen" data-src="audio/03-s3.mp3" data-dur="1:34"></div>
+      <p data-at="8.08">Cuando Santo Tomás habla de movimiento, se refiere a algo más amplio: pasar de
         <strong>potencia</strong> (lo que algo <em>puede</em> ser) a <strong>acto</strong> (lo que efectivamente <em>es</em>).</p>
       <div class="ilist">
         <div class="it">
           <svg viewBox="0 0 40 40" fill="none" stroke="#7a2230" stroke-width="1.6"><path d="M20 34V18"/><path d="M20 18c-6 0-9-5-9-9 5 0 9 4 9 9z"/><path d="M20 18c6 0 9-5 9-9-5 0-9 4-9 9z"/><path d="M12 34h16"/></svg>
-          <div><h4>La semilla y el árbol</h4><p>La semilla <em>puede</em> ser árbol, pero todavía no lo es. Al crecer, actualiza esa potencia.</p></div>
+          <div><h4 data-at="20.64">La semilla y el árbol</h4><p data-at="22.96">La semilla <em>puede</em> ser árbol, pero todavía no lo es. Al crecer, actualiza esa potencia.</p></div>
         </div>
         <div class="it">
           <svg viewBox="0 0 40 40" fill="none" stroke="#7a2230" stroke-width="1.6"><path d="M16 6c-3 4-3 8 0 12s3 8 0 12"/><path d="M24 6c-3 4-3 8 0 12s3 8 0 12"/><path d="M8 34h24"/></svg>
-          <div><h4>El agua que hierve</h4><p>No hierve porque <em>pueda</em> hervir; necesita calor <strong>actual</strong> que la actualice.</p></div>
+          <div><h4 data-at="31.56">El agua que hierve</h4><p data-at="33.48">No hierve porque <em>pueda</em> hervir; necesita calor <strong>actual</strong> que la actualice.</p></div>
         </div>
         <div class="it">
           <svg viewBox="0 0 40 40" fill="none" stroke="#7a2230" stroke-width="1.6"><path d="M6 14l14-7 14 7-14 7z"/><path d="M12 17v8c0 2 4 4 8 4s8-2 8-4v-8"/></svg>
-          <div><h4>Aprender francés</h4><p>El alumno no aprende por su mera capacidad: necesita una causa actual —maestro, estudio, inteligencia en acto.</p></div>
+          <div><h4>Aprender francés</h4><p data-at="42.22">El alumno no aprende por su mera capacidad: necesita una causa actual —maestro, estudio, inteligencia en acto.</p></div>
         </div>
       </div>
-      <p style="margin-top:20px"><strong>Nada se actualiza a sí mismo</strong> en el mismo sentido y aspecto.
+      <p data-at="52.9" style="margin-top:20px"><strong>Nada se actualiza a sí mismo</strong> en el mismo sentido y aspecto.
         Lo que está en potencia necesita algo en acto que lo mueva. Si hay cambio real —y lo hay—, debe
         existir una realidad primera que sea <em>acto puro</em>, sin mezcla de potencia: el <span class="keyword">Primer Motor Inmóvil</span>.</p>
     </div>
   </div>
   <div class="wrap narrow reveal" style="margin-top:34px">
-    <div class="answer"><p style="margin:0">Ese motor no es una pieza dentro del universo, ni una superpartícula, ni una
+    <div class="answer"><p data-at="75.7" style="margin:0">Ese motor no es una pieza dentro del universo, ni una superpartícula, ni una
       energía cósmica, ni un universo anterior. Es <strong>aquello que fundamenta que haya</strong> sistema, cambio, acto, potencia y existencia.</p></div>
   </div>
 </section>
@@ -458,23 +469,24 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">IV</span> Dos tipos de cadenas causales</div>
     <h2 class="narrow">“¿Y si la cadena es infinita?” Depende de qué cadena.</h2>
-    <p class="narrow lead">Acá está el corazón de la respuesta. Hay que distinguir dos series muy diferentes.</p>
+    <div class="listen" data-src="audio/04-s4.mp3" data-dur="1:32"></div>
+    <p data-at="8.02" class="narrow lead">Acá está el corazón de la respuesta. Hay que distinguir dos series muy diferentes.</p>
   </div>
 
   <div class="wrap reveal" style="margin-top:34px">
     <div class="grid g2" style="align-items:start">
       <div class="card">
         <span class="tag" style="color:var(--ink-soft)">Serie accidental · temporal</span>
-        <h3 style="color:var(--ink-soft)">Abuelo → padre → hijo</h3>
-        <p>El abuelo puede morir y el nieto seguir existiendo. El padre ya no hace falta para que el hijo
+        <h3 data-at="17.72" style="color:var(--ink-soft)">Abuelo → padre → hijo</h3>
+        <p data-at="21.14">El abuelo puede morir y el nieto seguir existiendo. El padre ya no hace falta para que el hijo
           siga viviendo. Aquí <em>sí</em> se puede discutir si la cadena es infinita hacia el pasado.</p>
         <p class="note">Santo Tomás no pretendía probar con la sola razón que el mundo tuvo un primer
           segundo. Aceptaba por fe que fue creado “en el principio”, pero su argumento no depende de eso.</p>
       </div>
       <div class="card" style="border-color:var(--gold)">
         <span class="tag good">Serie esencial · jerárquica</span>
-        <h3>Mano → bastón → piedra</h3>
-        <p>El bastón mueve la piedra solo porque la mano lo mueve <strong>ahora</strong>. Si quitás la mano,
+        <h3 data-at="38.06">Mano → bastón → piedra</h3>
+        <p data-at="41.28">El bastón mueve la piedra solo porque la mano lo mueve <strong>ahora</strong>. Si quitás la mano,
           se acaba todo. Los intermediarios <em>no tienen causalidad propia</em>.</p>
         <p class="note">Esta serie <strong>exige</strong> una causa primera actual. Y es con esta con la que trabaja el argumento tomista.</p>
       </div>
@@ -490,8 +502,8 @@
           <path d="M26 36h8M56 36h8M86 36h8" stroke="#a9842a"/>
           <circle cx="60" cy="58" r="2" fill="#7a2230" stroke="none"/><circle cx="68" cy="58" r="2" fill="#7a2230" stroke="none"/><circle cx="76" cy="58" r="2" fill="#7a2230" stroke="none"/>
         </svg>
-        <h3 style="margin-top:8px">El tren infinito</h3>
-        <p>Si ningún vagón tiene motor propio, infinitos vagones <strong>tampoco</strong> se mueven. La infinitud no fabrica una locomotora.</p>
+        <h3 data-at="53.32" style="margin-top:8px">El tren infinito</h3>
+        <p data-at="54.54">Si ningún vagón tiene motor propio, infinitos vagones <strong>tampoco</strong> se mueven. La infinitud no fabrica una locomotora.</p>
       </div>
       <div class="card" style="text-align:center">
         <svg viewBox="0 0 120 70" style="width:100%;max-width:180px;height:auto" fill="none" stroke="#7a2230" stroke-width="2">
@@ -499,15 +511,15 @@
           <path d="M30 35h6M58 35h6M86 35h6" stroke="#a9842a" stroke-dasharray="2 2"/>
         </svg>
         <h3 style="margin-top:8px">Los espejos</h3>
-        <p>Espejos que reflejan luz del anterior. Si ninguno tiene luz propia, por más infinitos que sean, <strong>no hay luz</strong>. Falta una fuente.</p>
+        <p data-at="65.78">Espejos que reflejan luz del anterior. Si ninguno tiene luz propia, por más infinitos que sean, <strong>no hay luz</strong>. Falta una fuente.</p>
       </div>
       <div class="card" style="text-align:center">
         <svg viewBox="0 0 120 70" style="width:100%;max-width:140px;height:auto" fill="none" stroke="#7a2230" stroke-width="2">
           <ellipse cx="60" cy="20" rx="20" ry="7"/><ellipse cx="60" cy="36" rx="20" ry="7"/><ellipse cx="60" cy="52" rx="20" ry="7"/>
           <path d="M44 56q16 12 32 0" stroke="#a9842a"/>
         </svg>
-        <h3 style="margin-top:8px">Tortugas hasta el fondo</h3>
-        <p>“La Tierra se apoya en una tortuga, y esa en otra…” Si todas necesitan apoyo, infinitas tortugas <strong>no dan</strong> el apoyo último.</p>
+        <h3 data-at="77.56" style="margin-top:8px">Tortugas hasta el fondo</h3>
+        <p data-at="80.3">“La Tierra se apoya en una tortuga, y esa en otra…” Si todas necesitan apoyo, infinitas tortugas <strong>no dan</strong> el apoyo último.</p>
       </div>
     </div>
   </div>
@@ -523,17 +535,18 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">V</span> La objeción estrella</div>
     <h2 class="narrow">El multiverso no refuta a Dios. Solo agranda la creación.</h2>
+    <div class="listen" data-src="audio/05-s5.mp3" data-dur="1:08"></div>
   </div>
   <div class="wrap split rev reveal" style="margin-top:18px">
     <div>
-      <p class="lead" style="color:#d8d1c4">Concedamos todo por un momento: que somos una burbuja en un campo
+      <p data-at="7.22" class="lead" style="color:#d8d1c4">Concedamos todo por un momento: que somos una burbuja en un campo
         inflacionario, que hay infinitos universos con distintas constantes, que nacen de fluctuaciones cuánticas.</p>
-      <p><strong>¿Qué cambia?</strong> Cambia la física del escenario. <em>No cambia la pregunta metafísica.</em></p>
-      <p>El multiverso, si existe, tendría una naturaleza, una estructura, principios, algún modo de ser y de
+      <p data-at="20.4"><strong>¿Qué cambia?</strong> Cambia la física del escenario. <em>No cambia la pregunta metafísica.</em></p>
+      <p data-at="27.34">El multiverso, si existe, tendría una naturaleza, una estructura, principios, algún modo de ser y de
         dependencia. No sería “el Ser mismo”: sería <strong>algo que existe</strong>. Y todo lo que es “algo que
         existe” pero no es la existencia misma, necesita explicación.</p>
       <div class="answer" style="margin-top:8px">
-        <p style="margin:0">Antes preguntábamos “¿por qué existe este universo?”. Ahora preguntamos “¿por qué
+        <p data-at="53.36" style="margin:0">Antes preguntábamos “¿por qué existe este universo?”. Ahora preguntamos “¿por qué
           existe el multiverso?”. <strong>El problema se movió un paso atrás —pero sigue ahí.</strong></p>
       </div>
     </div>
@@ -553,16 +566,17 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">VI</span> El punto más profundo</div>
     <h2 class="narrow">Una cosa es <em>qué</em> es algo. Otra cosa es <em>que exista</em>.</h2>
+    <div class="listen" data-src="audio/06-s6.mp3" data-dur="1:15"></div>
   </div>
   <div class="wrap reveal" style="margin-top:24px">
     <div class="grid g2" style="align-items:center">
       <div>
-        <p>Podés entender perfectamente qué es un <strong>unicornio</strong> —un caballo con cuerno— sin que
+        <p data-at="7.16">Podés entender perfectamente qué es un <strong>unicornio</strong> —un caballo con cuerno— sin que
           exista. Su esencia no incluye su existencia. Lo mismo vale para un árbol, un planeta, un átomo… o un universo entero.</p>
-        <p>En toda criatura, la existencia <strong>no está incluida</strong> en su esencia: un perro no
+        <p data-at="25.58">En toda criatura, la existencia <strong>no está incluida</strong> en su esencia: un perro no
           <em>tiene</em> que existir; una galaxia podría no haber existido. Son <span class="keyword">contingentes</span>.
           Por eso reciben el ser de otro.</p>
-        <p>Dios, en cambio, no es “un ente más” muy poderoso. Es <em>ipsum esse subsistens</em>:
+        <p data-at="42.7">Dios, en cambio, no es “un ente más” muy poderoso. Es <em>ipsum esse subsistens</em>:
           <strong>el Ser mismo subsistente</strong>. Aquel cuya esencia <em>es</em> existir. Por eso no necesita causa.</p>
       </div>
       <figure>
@@ -577,7 +591,7 @@
   </div>
   <div class="wrap narrow reveal" style="margin-top:30px">
     <div class="card" style="text-align:center;border-style:dashed">
-      <p style="margin:0;font-size:1.2rem">No tenés un inventario donde figuran <span class="note">planetas, átomos, energía, agujeros negros… y Dios</span>
+      <p data-at="60.8" style="margin:0;font-size:1.2rem">No tenés un inventario donde figuran <span class="note">planetas, átomos, energía, agujeros negros… y Dios</span>
         como un ítem más. Más bien: <strong>todo lo que existe participa del ser, y Dios es el Ser mismo que da existencia a todo lo demás.</strong></p>
     </div>
   </div>
@@ -588,17 +602,18 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">VII</span> La objeción clásica</div>
     <h2>“Si todo tiene causa… ¿quién creó a Dios?”</h2>
-    <p class="lead">Esta es la trampa más común. Y se desarma con una sola precisión.</p>
-    <div class="objection" style="margin:18px 0">El argumento <em>no</em> dice “todo tiene causa”.</div>
-    <p>Dice que <strong>todo lo que cambia</strong>, todo lo que pasa de potencia a acto, todo lo contingente,
+    <div class="listen" data-src="audio/07-s7.mp3" data-dur="1:11"></div>
+    <p data-at="6.82" class="lead">Esta es la trampa más común. Y se desarma con una sola precisión.</p>
+    <div data-at="12.8" class="objection" style="margin:18px 0">El argumento <em>no</em> dice “todo tiene causa”.</div>
+    <p data-at="16.74">Dice que <strong>todo lo que cambia</strong>, todo lo que pasa de potencia a acto, todo lo contingente,
       todo lo compuesto, todo lo que <em>recibe</em> el ser, requiere causa.</p>
-    <p>Pero Dios no es cambiante, no es compuesto, no recibe el ser, no pasa de potencia a acto. Dios es
+    <p data-at="28.64">Pero Dios no es cambiante, no es compuesto, no recibe el ser, no pasa de potencia a acto. Dios es
       <strong>acto puro</strong>. No es una excepción arbitraria: simplemente <em>no pertenece</em> a la clase
       de cosas que reciben el ser.</p>
     <div class="grid g2" style="margin-top:26px">
-      <div class="quotecard">Preguntar “¿quién causó a Dios?” es como preguntar “¿qué sostiene al fundamento último?”.
+      <div data-at="53.1" class="quotecard">Preguntar “¿quién causó a Dios?” es como preguntar “¿qué sostiene al fundamento último?”.
         <span class="who">Si necesitara fundamento, no sería último</span></div>
-      <div class="quotecard">O como preguntar “¿quién encendió la fuente de toda luz?”.
+      <div data-at="66.48" class="quotecard">O como preguntar “¿quién encendió la fuente de toda luz?”.
         <span class="who">Si recibiera luz de otra, no sería la fuente</span></div>
     </div>
     <p style="margin-top:26px" class="note">Y por eso <strong>no es simétrico</strong> decir “el ateo no le pone
@@ -612,15 +627,16 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">VIII</span> La Tercera Vía · la contingencia</div>
     <h2 class="narrow">“¿Y si el universo es eterno?” Lo eterno no es lo mismo que lo necesario.</h2>
+    <div class="listen" data-src="audio/08-s8.mp3" data-dur="1:23"></div>
   </div>
   <div class="wrap narrow reveal" style="margin-top:20px">
-    <p class="lead" style="color:#d8d1c4">Vemos cosas que existen pero <em>podrían no existir</em>: vos, este árbol,
+    <p data-at="10.36" class="lead" style="color:#d8d1c4">Vemos cosas que existen pero <em>podrían no existir</em>: vos, este árbol,
       la Tierra, las estrellas que nacen y mueren. No tienen en sí mismas la razón de su existencia. Si <strong>todo</strong>
       fuera así, el conjunto entero quedaría sin explicación. Tiene que haber algo necesario por sí mismo.</p>
 
     <div class="card" style="margin:30px 0">
-      <h3>La huella en la arena eterna</h3>
-      <p style="margin-bottom:0">Imaginá una huella eterna en una arena eterna, causada por un pie eterno. La huella
+      <h3 data-at="35.14">La huella en la arena eterna</h3>
+      <p data-at="37.96" style="margin-bottom:0">Imaginá una huella eterna en una arena eterna, causada por un pie eterno. La huella
         nunca “empezó” en el tiempo… y sin embargo <strong>depende</strong> del pie en cada instante. Eternidad temporal
         no equivale a independencia. Un mundo eterno seguiría dependiendo de Dios <em>eternamente</em>.</p>
     </div>
@@ -629,7 +645,7 @@
       <div class="pull" style="font-size:1.7rem">“Lo eterno no necesariamente es necesario.”</div>
       <div class="pull" style="font-size:1.7rem">“Un pasado infinito no elimina la dependencia ontológica presente.”</div>
     </div>
-    <p style="margin-top:26px">Esto es brillante porque <strong>desata el argumento del debate cosmológico del momento</strong>.
+    <p data-at="63.34" style="margin-top:26px">Esto es brillante porque <strong>desata el argumento del debate cosmológico del momento</strong>.
       Si mañana la física dijera “el Big Bang no fue el comienzo absoluto”, la fe no se cae. Dios no era una solución
       provisoria para una laguna.</p>
   </div>
@@ -640,29 +656,30 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">IX</span> Dos preguntas distintas</div>
     <h2 class="narrow">Física y metafísica no son enemigas. Responden cosas diferentes.</h2>
+    <div class="listen" data-src="audio/09-s9.mp3" data-dur="1:17"></div>
   </div>
   <div class="wrap reveal" style="margin-top:30px">
     <div class="grid g2" style="align-items:start">
       <div class="card">
-        <h3 style="color:var(--ink-soft)">La física pregunta…</h3>
-        <p style="margin:0">¿Cómo evoluciona el universo? ¿Qué pasó después del Big Bang? ¿Hay inflación, universos
+        <h3 data-at="8.14" style="color:var(--ink-soft)">La física pregunta…</h3>
+        <p data-at="10.14" style="margin:0">¿Cómo evoluciona el universo? ¿Qué pasó después del Big Bang? ¿Hay inflación, universos
           burbuja? ¿Qué ecuaciones lo modelan? Estudia las <strong>causas segundas</strong>: los procesos internos.</p>
       </div>
       <div class="card" style="border-color:var(--gold)">
-        <h3>La metafísica pregunta…</h3>
-        <p style="margin:0">¿Por qué existe algo capaz de evolucionar? ¿Por qué hay leyes? ¿Por qué hay potencia que
+        <h3 data-at="26.44">La metafísica pregunta…</h3>
+        <p data-at="28.12" style="margin:0">¿Por qué existe algo capaz de evolucionar? ¿Por qué hay leyes? ¿Por qué hay potencia que
           puede actualizarse? ¿Por qué existe el orden físico <strong>en vez de nada</strong>?</p>
       </div>
     </div>
   </div>
 
   <div class="wrap narrow reveal" style="margin-top:36px">
-    <h3 style="text-align:center;margin-bottom:20px">Cuidado con la palabra “nada”</h3>
-    <p>El vacío cuántico <strong>no es nada</strong>: es una realidad física con campos, leyes y potencialidades.
+    <h3 data-at="42.66" style="text-align:center;margin-bottom:20px">Cuidado con la palabra “nada”</h3>
+    <p data-at="45.6">El vacío cuántico <strong>no es nada</strong>: es una realidad física con campos, leyes y potencialidades.
       La <em>nada absoluta</em> no tiene propiedades, ni leyes, ni energía, ni fluctuaciones. De la nada absoluta no
       sale algo, porque no hay nada que produzca ni ley que opere.</p>
     <div class="grid g2" style="margin-top:18px">
-      <div class="objection" style="font-size:1rem">“La física puede describir un estado anterior al Big Bang.” → <strong>Eso es ciencia.</strong></div>
+      <div data-at="71.06" class="objection" style="font-size:1rem">“La física puede describir un estado anterior al Big Bang.” → <strong>Eso es ciencia.</strong></div>
       <div class="answer" style="font-size:1rem">“Por lo tanto Dios no existe.” → <strong>Eso ya no es ciencia: es filosofía, y floja.</strong></div>
     </div>
   </div>
@@ -679,7 +696,8 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">X</span> La creación no es un evento pasado</div>
     <h2>Dios no es un relojero que dio cuerda y se fue.</h2>
-    <p class="lead">La imagen del relojero es engañosa. Si Dios dejara de sostener en el ser a las criaturas, no
+    <div class="listen" data-src="audio/10-s10.mp3" data-dur="1:02"></div>
+    <p data-at="6.16" class="lead">La imagen del relojero es engañosa. Si Dios dejara de sostener en el ser a las criaturas, no
       seguirían existiendo ni un segundo. La creación es una <strong>dependencia permanente</strong>.</p>
   </div>
   <div class="wrap reveal" style="margin-top:20px">
@@ -689,20 +707,20 @@
           <circle cx="40" cy="40" r="30"/><path d="M40 22v18l12 8"/>
         </svg>
         <h3 style="margin-top:6px">El relojero ✗</h3>
-        <p style="margin:0">Fabrica el reloj, le da cuerda, se va. El reloj sigue solo. <em>Así no es Dios.</em></p>
+        <p data-at="22.42" style="margin:0">Fabrica el reloj, le da cuerda, se va. El reloj sigue solo. <em>Así no es Dios.</em></p>
       </div>
       <div class="card" style="text-align:center;border-color:var(--gold)">
         <svg viewBox="0 0 80 80" style="width:84px;height:84px" fill="none" stroke="#a9842a" stroke-width="2">
           <path d="M30 54V26c0-4 20-8 20-2"/><circle cx="28" cy="54" r="6"/><circle cx="48" cy="48" r="6"/>
           <path d="M54 22c4 2 6 6 6 10M58 18c6 3 9 9 9 16" stroke="#7a2230"/>
         </svg>
-        <h3 style="margin-top:6px">El cantante y la canción ✓</h3>
-        <p style="margin:0">La canción depende del cantante <strong>mientras</strong> se canta. Si deja de cantar, la canción cesa. Así sostiene Dios el ser.</p>
+        <h3 data-at="31.18" style="margin-top:6px">El cantante y la canción ✓</h3>
+        <p data-at="34.94" style="margin:0">La canción depende del cantante <strong>mientras</strong> se canta. Si deja de cantar, la canción cesa. Así sostiene Dios el ser.</p>
       </div>
     </div>
   </div>
   <div class="wrap narrow reveal" style="margin-top:30px">
-    <p style="text-align:center">La existencia no es algo “normal” y autosuficiente. Es <strong>don</strong>.
+    <p data-at="46.48" style="text-align:center">La existencia no es algo “normal” y autosuficiente. Es <strong>don</strong>.
       Cada cosa que existe participa del acto de ser, en cada instante. Y eso abre el alma a la gratitud.</p>
   </div>
 </section>
@@ -712,6 +730,7 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">XI</span> Causa primera no significa “la más antigua”</div>
     <h2 class="narrow">Primera en el <em>orden del ser</em>, no en el calendario.</h2>
+    <div class="listen" data-src="audio/11-s11.mp3" data-dur="1:03"></div>
   </div>
   <div class="wrap split reveal" style="margin-top:18px">
     <figure>
@@ -735,12 +754,12 @@
         <span>La causa de que la película esté en pantalla no es una escena anterior: es el proyector, en otro orden.</span></figcaption>
     </figure>
     <div>
-      <p>En una canción, las notas suenan una tras otra; pero la causa de que <em>suenen</em> no es una nota anterior:
+      <p data-at="7.8">En una canción, las notas suenan una tras otra; pero la causa de que <em>suenen</em> no es una nota anterior:
         es el músico tocando, en otro orden. En una película, la causa de que esté proyectada no es la escena previa:
         es el proyector, externo al relato.</p>
-      <div class="answer"><p style="margin:0"><strong>Dios no es “la escena cero”</strong> antes de la primera escena.
+      <div class="answer"><p data-at="27.44" style="margin:0"><strong>Dios no es “la escena cero”</strong> antes de la primera escena.
         Dios es el fundamento de que <em>haya</em> película. Por eso decir “quizás hubo una escena antes” no toca el argumento.</p></div>
-      <p style="margin-top:18px">Y la analogía del <strong>autor</strong>: un personaje no es la causa de que exista la
+      <p data-at="42.8" style="margin-top:18px">Y la analogía del <strong>autor</strong>: un personaje no es la causa de que exista la
         novela. Dentro de la historia puede matar a otro o empezar una guerra —causas internas reales— pero la
         <em>existencia misma</em> de la historia depende de un autor en otro nivel.</p>
       <p class="note">Sería un error de categoría que un personaje dijera: “Recorrí todas las páginas y no encontré
@@ -750,21 +769,22 @@
 </section>
 
 <!-- ============ 11b · CASCADA DE ATRIBUTOS ============ -->
-<section class="band light">
+<section id="s11b" data-title="Del “motor” al Dios clásico" class="band light">
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">·</span> Del “motor” al Dios clásico</div>
     <h2>¿Por qué esa causa primera sería <em>Dios</em>?</h2>
-    <p class="lead">No se afirma de arranque. Se va deduciendo, atributo por atributo, desde lo que ya sabemos.</p>
+    <div class="listen" data-src="audio/12-s11b.mp3" data-dur="1:23"></div>
+    <p data-at="6.52" class="lead">No se afirma de arranque. Se va deduciendo, atributo por atributo, desde lo que ya sabemos.</p>
     <div class="cascade" style="margin-top:28px">
-      <div class="step"><div class="w">Si es primera</div><div class="t">no puede depender de otra cosa.</div></div>
-      <div class="step"><div class="w">Si no depende</div><div class="t">no está compuesta de partes → es <strong>simple</strong>.</div></div>
-      <div class="step"><div class="w">Si es simple</div><div class="t">no tiene potencia pasiva → <strong>no cambia</strong>.</div></div>
-      <div class="step"><div class="w">Si no cambia</div><div class="t">está fuera de la sucesión temporal → es <strong>eterna</strong>.</div></div>
-      <div class="step"><div class="w">Si es acto puro</div><div class="t">posee de modo eminente toda perfección → es <strong>infinita</strong>.</div></div>
-      <div class="step"><div class="w">Si causa el orden</div><div class="t">no es irracional; contiene <strong>inteligencia</strong> de modo eminente.</div></div>
-      <div class="step"><div class="w">Si ordena a fines</div><div class="t">tiene <strong>voluntad</strong>; y como fundamento de todo, es <strong>única</strong>.</div></div>
+      <div data-at="14.72" class="step"><div class="w">Si es primera</div><div class="t">no puede depender de otra cosa.</div></div>
+      <div data-at="18.94" class="step"><div class="w">Si no depende</div><div class="t">no está compuesta de partes → es <strong>simple</strong>.</div></div>
+      <div data-at="24.62" class="step"><div class="w">Si es simple</div><div class="t">no tiene potencia pasiva → <strong>no cambia</strong>.</div></div>
+      <div data-at="29.48" class="step"><div class="w">Si no cambia</div><div class="t">está fuera de la sucesión temporal → es <strong>eterna</strong>.</div></div>
+      <div data-at="35.52" class="step"><div class="w">Si es acto puro</div><div class="t">posee de modo eminente toda perfección → es <strong>infinita</strong>.</div></div>
+      <div data-at="42.84" class="step"><div class="w">Si causa el orden</div><div class="t">no es irracional; contiene <strong>inteligencia</strong> de modo eminente.</div></div>
+      <div data-at="49.2" class="step"><div class="w">Si ordena a fines</div><div class="t">tiene <strong>voluntad</strong>; y como fundamento de todo, es <strong>única</strong>.</div></div>
     </div>
-    <p style="margin-top:26px">Eso se parece muchísimo más a lo que llamamos <strong>Dios</strong> que a una fuerza
+    <p data-at="58.04" style="margin-top:26px">Eso se parece muchísimo más a lo que llamamos <strong>Dios</strong> que a una fuerza
       impersonal. No prueba todavía la Trinidad ni la Encarnación —eso viene por revelación— pero la razón sola
       llega a una realidad necesaria, eterna, simple, inmaterial, inteligente, causa del ser de todo.</p>
   </div>
@@ -775,21 +795,22 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">XII</span> Botiquín de objeciones</div>
     <h2 class="narrow">Respuestas rápidas a los escapes más comunes</h2>
+    <div class="listen" data-src="audio/13-s12.mp3" data-dur="1:25"></div>
   </div>
   <div class="wrap reveal" style="margin-top:30px">
     <div class="grid g2">
       <div class="card"><span class="tag bad">“El universo se causó a sí mismo.”</span>
-        <p style="margin:0">Incoherente: tendría que existir <em>antes</em> de existir para producirse. Nada se da el ser desde la nada.</p></div>
+        <p data-at="8.94" style="margin:0">Incoherente: tendría que existir <em>antes</em> de existir para producirse. Nada se da el ser desde la nada.</p></div>
       <div class="card"><span class="tag bad">“Simplemente existe, sin causa.”</span>
-        <p style="margin:0">No es una explicación: es detener la razón arbitrariamente. ¿Por qué justo lo cambiante y compuesto puede ser bruto, y Dios no?</p></div>
+        <p data-at="21.92" style="margin:0">No es una explicación: es detener la razón arbitrariamente. ¿Por qué justo lo cambiante y compuesto puede ser bruto, y Dios no?</p></div>
       <div class="card"><span class="tag bad">“Una ley fundamental lo explica todo.”</span>
-        <p style="margin:0">Una ley describe; no produce. Una ecuación en un pizarrón no crea planetas. Si la ley es eficaz, ya es algo que necesita explicación.</p></div>
+        <p data-at="37.02" style="margin:0">Una ley describe; no produce. Una ecuación en un pizarrón no crea planetas. Si la ley es eficaz, ya es algo que necesita explicación.</p></div>
       <div class="card"><span class="tag bad">“Quizás la nada es inestable.”</span>
-        <p style="margin:0">Si la “nada” tiene una propiedad —inestabilidad— entonces no es nada: es ya algún estado físico.</p></div>
+        <p data-at="51.46" style="margin:0">Si la “nada” tiene una propiedad —inestabilidad— entonces no es nada: es ya algún estado físico.</p></div>
       <div class="card"><span class="tag bad">“Quizás todo es una simulación.”</span>
-        <p style="margin:0">No elimina la pregunta, la desplaza: habría que explicar el sistema base, sus leyes y su existencia.</p></div>
+        <p data-at="63.6" style="margin:0">No elimina la pregunta, la desplaza: habría que explicar el sistema base, sus leyes y su existencia.</p></div>
       <div class="card"><span class="tag bad">“No podemos entender la causa última.”</span>
-        <p style="margin:0">No comprenderla del todo no es no conocer nada. Sé que el océano existe aunque no pueda abarcarlo entero.</p></div>
+        <p data-at="76.94" style="margin:0">No comprenderla del todo no es no conocer nada. Sé que el océano existe aunque no pueda abarcarlo entero.</p></div>
     </div>
   </div>
 </section>
@@ -799,25 +820,26 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">XIII</span> Para la conversación</div>
     <h2 class="narrow">Frases que valen oro</h2>
-    <p class="narrow lead" style="color:#cfc8ba">Primero concedé lo razonable, después corregí el foco. Estas líneas resumen todo.</p>
+    <div class="listen" data-src="audio/14-s13.mp3" data-dur="1:54"></div>
+    <p data-at="3.9" class="narrow lead" style="color:#cfc8ba">Primero concedé lo razonable, después corregí el foco. Estas líneas resumen todo.</p>
   </div>
   <div class="wrap reveal" style="margin-top:30px">
     <div class="grid g2">
-      <div class="quotecard">Tu objeción solo mueve el problema un paso atrás. El argumento no busca el primer evento físico, sino el fundamento último del ser. <span class="who">La respuesta central</span></div>
-      <div class="quotecard">Un multiverso no refuta a Dios; como mucho, sería una creación más grande. <span class="who">Versión filosa</span></div>
-      <div class="quotecard">Dios no es una pieza dentro de la cadena: es la razón por la que hay cadena. <span class="who">El núcleo</span></div>
-      <div class="quotecard">Confundís causa primera con causa temporal primera. Es primera en el orden del ser, no en el reloj. <span class="who">Versión técnica</span></div>
-      <div class="quotecard">Lo contingente no se explica por acumulación de contingentes. <span class="who">Sobre la contingencia</span></div>
-      <div class="quotecard">No argumento desde una laguna de la cosmología, sino desde la dependencia de todo lo compuesto de acto y potencia. <span class="who">Para mandar a estudiar</span></div>
+      <div data-at="13.3" class="quotecard">Tu objeción solo mueve el problema un paso atrás. El argumento no busca el primer evento físico, sino el fundamento último del ser. <span class="who">La respuesta central</span></div>
+      <div data-at="25.88" class="quotecard">Un multiverso no refuta a Dios; como mucho, sería una creación más grande. <span class="who">Versión filosa</span></div>
+      <div data-at="34.94" class="quotecard">Dios no es una pieza dentro de la cadena: es la razón por la que hay cadena. <span class="who">El núcleo</span></div>
+      <div data-at="43.94" class="quotecard">Confundís causa primera con causa temporal primera. Es primera en el orden del ser, no en el reloj. <span class="who">Versión técnica</span></div>
+      <div data-at="55.44" class="quotecard">Lo contingente no se explica por acumulación de contingentes. <span class="who">Sobre la contingencia</span></div>
+      <div data-at="62.98" class="quotecard">No argumento desde una laguna de la cosmología, sino desde la dependencia de todo lo compuesto de acto y potencia. <span class="who">Para mandar a estudiar</span></div>
     </div>
   </div>
   <div class="wrap narrow reveal" style="margin-top:36px">
-    <h3 style="text-align:center;color:var(--gold-bright)">El molde de respuesta</h3>
+    <h3 data-at="72.1" style="text-align:center;color:var(--gold-bright)">El molde de respuesta</h3>
     <div class="cascade" style="margin-top:20px">
-      <div class="step"><div class="w">1 · Concedé</div><div class="t">“Sí, puede haber un estado anterior, ciclos o multiverso. No lo niego.”</div></div>
-      <div class="step"><div class="w">2 · Corregí</div><div class="t">“Pero el argumento no depende de que este universo sea el primer evento absoluto.”</div></div>
-      <div class="step"><div class="w">3 · Profundizá</div><div class="t">“La pregunta es por qué existe cualquier realidad física, cambiante y contingente.”</div></div>
-      <div class="step"><div class="w">4 · Rematá</div><div class="t">“Agregar universos no elimina la causa primera: solo agranda lo que necesita fundamento.”</div></div>
+      <div data-at="77.64" class="step"><div class="w">1 · Concedé</div><div class="t">“Sí, puede haber un estado anterior, ciclos o multiverso. No lo niego.”</div></div>
+      <div data-at="87.54" class="step"><div class="w">2 · Corregí</div><div class="t">“Pero el argumento no depende de que este universo sea el primer evento absoluto.”</div></div>
+      <div data-at="97.34" class="step"><div class="w">3 · Profundizá</div><div class="t">“La pregunta es por qué existe cualquier realidad física, cambiante y contingente.”</div></div>
+      <div data-at="107.68" class="step"><div class="w">4 · Rematá</div><div class="t">“Agregar universos no elimina la causa primera: solo agranda lo que necesita fundamento.”</div></div>
     </div>
   </div>
 </section>
@@ -836,12 +858,13 @@
     <div>
       <div class="eyebrow"><span class="num">XIV</span> El cierre</div>
       <h2 style="font-size:clamp(1.9rem,5vw,3rem)">El argumento es más radical que la cosmología</h2>
-      <p>La cosmología estudia la <em>historia</em> del universo. El tomismo pregunta por el <em>acto de existir</em>
+    <div class="listen" data-src="audio/15-s14.mp3" data-dur="0:48"></div>
+      <p data-at="5.32">La cosmología estudia la <em>historia</em> del universo. El tomismo pregunta por el <em>acto de existir</em>
         del universo. Por eso tu amigo puede multiplicar universos, ciclos o dimensiones —pero mientras hable de
         realidades físicas, cambiantes y dependientes, no salió del problema. Solo agrandó el escenario.</p>
       <div class="answer">
-        <p style="margin:0 0 .4em"><strong>Dios no es “lo que había antes”.</strong></p>
-        <p style="margin:0">Dios es <em>“Aquel por quien hay algo”.</em></p>
+        <p data-at="30.04" style="margin:0 0 .4em"><strong>Dios no es “lo que había antes”.</strong></p>
+        <p data-at="32.66" style="margin:0">Dios es <em>“Aquel por quien hay algo”.</em></p>
       </div>
       <p style="margin-top:20px" class="note">Y ahí, donde la metafísica toca la fe, se abre el misterio cristiano:
         “En el principio era el Verbo.” El Logos creador no es una abstracción —pero esa ya es otra etapa del camino.</p>
@@ -852,7 +875,7 @@
     <div class="rule"><span class="line"></span>
       <svg viewBox="0 0 24 24" fill="#a9842a"><circle cx="12" cy="12" r="3"/><g stroke="#a9842a" stroke-width="1.2"><path d="M12 1v4M12 19v4M1 12h4M19 12h4M4 4l3 3M17 17l3 3M20 4l-3 3M7 17l-3 3"/></g></svg>
       <span class="line r"></span></div>
-    <p class="pull" style="margin-top:36px">Dios no es el primer ladrillo de la pared.
+    <p data-at="36.8" class="pull" style="margin-top:36px">Dios no es el primer ladrillo de la pared.
       Es la razón por la que hay ladrillos, pared, espacio, leyes y existencia.</p>
   </div>
 </section>

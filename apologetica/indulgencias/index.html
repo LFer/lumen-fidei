@@ -303,6 +303,9 @@
     opacity:.45;
   }
 </style>
+<link rel="stylesheet" href="../../assets/escuchar.css">
+<style>.hero .scroll{display:none}.hero .listen-all{margin-top:30px}</style>
+<script src="../../assets/escuchar.js" defer></script>
 </head>
 <body>
 <div id="progress"></div>
@@ -335,24 +338,29 @@
     </h1>
     <p class="sub">Una guía apologética para entender qué enseña realmente la Iglesia —
       y por qué los argumentos más comunes en su contra atacan una caricatura, no la doctrina.</p>
+    <button type="button" class="listen-all" id="listenAll">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+      Escuchar todo <span class="tot"></span>
+    </button>
   </div>
   <div class="scroll">Desplazá para comenzar</div>
 </header>
 
 <!-- ============ INTRO + ÍNDICE ============ -->
-<section class="band light">
+<section id="s0" data-title="El punto de partida" class="band light">
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">·</span> El punto de partida</div>
-    <p class="lead dropcap">Mucha gente discute contra una caricatura, no contra la doctrina real de la Iglesia.
+    <div class="listen" data-src="audio/00-s0.mp3" data-dur="1:12"></div>
+    <p data-at="2.36" class="lead dropcap">Mucha gente discute contra una caricatura, no contra la doctrina real de la Iglesia.
       La clave está en una distinción que se pasa por alto: la indulgencia no es el perdón de la culpa.
       Es algo diferente y más preciso. Antes de defender o atacar algo, conviene saber con exactitud qué es ese algo.</p>
-    <div class="quotecard" style="margin-top:28px">
+    <div data-at="31.04" class="quotecard" style="margin-top:28px">
       "La indulgencia es la remisión ante Dios de la pena temporal por los pecados,
       ya perdonados en cuanto a la culpa, que un fiel dispuesto y cumpliendo determinadas condiciones
       consigue por mediación de la Iglesia."
       <span class="who">Catecismo de la Iglesia Católica, n.&nbsp;1471</span>
     </div>
-    <p style="margin-top:20px">Esta definición presupone tres verdades: que el pecado tiene culpa
+    <p data-at="47.46" style="margin-top:20px">Esta definición presupone tres verdades: que el pecado tiene culpa
       <em>y</em> consecuencias, que existe una purificación posible tras la muerte, y que la Iglesia
       recibió de Cristo autoridad real para atar y desatar. Sin esas bases, la doctrina parece arbitraria.
       Con ellas, es profundamente coherente.</p>
@@ -391,7 +399,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">I</span> Lo primero a aclarar</div>
     <h2 class="narrow">Una indulgencia no es lo que casi todo el mundo cree que es</h2>
-    <p class="narrow lead" style="color:#cfc8ba;margin:0 auto 36px">Antes de explicar qué es una indulgencia,
+    <div class="listen" data-src="audio/01-s1.mp3" data-dur="1:04"></div>
+    <p data-at="6.46" class="narrow lead" style="color:#cfc8ba;margin:0 auto 36px">Antes de explicar qué es una indulgencia,
       conviene barrer la caricatura. La confusión lleva siglos instalada y genera debates que,
       en rigor, no tocan la doctrina real.</p>
 
@@ -399,19 +408,19 @@
       <div class="card">
         <span class="tag bad">Lo que una indulgencia NO es</span>
         <ul style="list-style:none;padding:0;margin:10px 0 0">
-          <li style="padding:10px 0;border-bottom:1px dotted rgba(122,34,48,.3);display:flex;gap:10px;align-items:baseline">
+          <li data-at="22.42" style="padding:10px 0;border-bottom:1px dotted rgba(122,34,48,.3);display:flex;gap:10px;align-items:baseline">
             <span style="color:#e98b8b;font-family:'Cinzel',serif;font-size:.72rem">✗</span>
             <span>Comprar el perdón de los pecados</span>
           </li>
-          <li style="padding:10px 0;border-bottom:1px dotted rgba(122,34,48,.3);display:flex;gap:10px;align-items:baseline">
+          <li data-at="25.54" style="padding:10px 0;border-bottom:1px dotted rgba(122,34,48,.3);display:flex;gap:10px;align-items:baseline">
             <span style="color:#e98b8b;font-family:'Cinzel',serif;font-size:.72rem">✗</span>
             <span>Un reemplazo de la confesión sacramental</span>
           </li>
-          <li style="padding:10px 0;border-bottom:1px dotted rgba(122,34,48,.3);display:flex;gap:10px;align-items:baseline">
+          <li data-at="28.14" style="padding:10px 0;border-bottom:1px dotted rgba(122,34,48,.3);display:flex;gap:10px;align-items:baseline">
             <span style="color:#e98b8b;font-family:'Cinzel',serif;font-size:.72rem">✗</span>
             <span>Una autorización para volver a pecar</span>
           </li>
-          <li style="padding:10px 0;display:flex;gap:10px;align-items:baseline">
+          <li data-at="32.14" style="padding:10px 0;display:flex;gap:10px;align-items:baseline">
             <span style="color:#e98b8b;font-family:'Cinzel',serif;font-size:.72rem">✗</span>
             <span>Vender la salvación o garantizar el cielo</span>
           </li>
@@ -421,7 +430,7 @@
       </div>
       <div class="card">
         <span class="tag good">Lo que una indulgencia SÍ es</span>
-        <p style="font-size:1.18rem;margin-top:8px;color:#f0eade">La <em>remisión</em> ante Dios de la
+        <p data-at="38.62" style="font-size:1.18rem;margin-top:8px;color:#f0eade">La <em>remisión</em> ante Dios de la
           <strong>pena temporal</strong> debida por pecados cuya <strong>culpa</strong>
           ya fue perdonada.</p>
         <p class="note" style="margin-top:10px">Opera <em>después</em> del perdón, sobre las consecuencias
@@ -431,7 +440,7 @@
     </div>
 
     <div class="answer reveal narrow" style="margin:36px auto 0">
-      <p style="margin:0;font-size:1.1rem">
+      <p data-at="46.5" style="margin:0;font-size:1.1rem">
         <strong>La línea que hay que retener:</strong> la indulgencia opera sobre las consecuencias
         que permanecen <em>tras</em> el perdón, no sobre el perdón mismo.
         Dios perdona la culpa en la confesión. Lo que la indulgencia ayuda a saldar es otra cosa.
@@ -445,25 +454,26 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">II</span> Tres conceptos que hay que separar</div>
     <h2>El perdón de la culpa, la pena eterna y la pena temporal son tres cosas distintas</h2>
-    <p class="narrow lead" style="margin:0 auto 36px">Para entender la doctrina hay que distinguir
+    <div class="listen" data-src="audio/02-s2.mp3" data-dur="1:13"></div>
+    <p data-at="9.74" class="narrow lead" style="margin:0 auto 36px">Para entender la doctrina hay que distinguir
       con precisión. La confusión entre estos tres conceptos es el origen de casi todos los malentendidos.</p>
 
     <div class="grid g3">
       <div class="card red-accent">
-        <h3>La culpa del pecado</h3>
-        <p>El pecado rompe la amistad con Dios. Esa ruptura —la <em>culpa</em>— se perdona
+        <h3 data-at="20.38">La culpa del pecado</h3>
+        <p data-at="22.98">El pecado rompe la amistad con Dios. Esa ruptura —la <em>culpa</em>— se perdona
           en el sacramento de la confesión, mediante la absolución sacramental.</p>
         <p class="note">Sin arrepentimiento y confesión, no hay punto de partida para ninguna otra cosa.</p>
       </div>
       <div class="card blue-accent">
-        <h3>La pena eterna</h3>
-        <p>Quien muere en pecado mortal sin arrepentimiento pierde a Dios para siempre.
+        <h3 data-at="36.58">La pena eterna</h3>
+        <p data-at="39.12">Quien muere en pecado mortal sin arrepentimiento pierde a Dios para siempre.
           La confesión, al restaurar la gracia, libera de esa pena definitiva.</p>
         <p class="note">La indulgencia no actúa aquí. Aquí actúa la confesión.</p>
       </div>
       <div class="card gold-accent">
-        <h3>La pena temporal</h3>
-        <p>Incluso tras el perdón de la culpa, quedan consecuencias: desorden en el alma,
+        <h3 data-at="53.34">La pena temporal</h3>
+        <p data-at="55.76">Incluso tras el perdón de la culpa, quedan consecuencias: desorden en el alma,
           apegos desordenados, reparación pendiente. Esta pena puede purificarse en esta vida
           o después de la muerte.</p>
         <p class="note"><strong>Aquí actúa la indulgencia.</strong> Solo sobre esto. Sobre la pena
@@ -483,6 +493,7 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">III</span> La Escritura lo muestra</div>
     <h2>David: perdonado por Dios, y aun así con consecuencias temporales</h2>
+    <div class="listen" data-src="audio/03-s3.mp3" data-dur="1:13"></div>
 
     <div class="split">
       <figure>
@@ -503,21 +514,21 @@
       </figure>
 
       <div>
-        <p class="lead">El caso más claro en la Escritura: David peca gravemente con Betsabé
+        <p data-at="9.02" class="lead">El caso más claro en la Escritura: David peca gravemente con Betsabé
           y manda matar a Urías. Se arrepiente. Dios lo perdona. Pero el perdón no borra
           todas las consecuencias.</p>
 
-        <div class="scripture">
+        <div data-at="26.17" class="scripture">
           "El Señor ha perdonado tu pecado; no morirás."
           <span class="ref">2 Samuel 12, 13 — Natán a David</span>
         </div>
 
-        <p>La culpa fue perdonada. Natán lo declara explícitamente. Pero inmediatamente después,
+        <p data-at="31.06">La culpa fue perdonada. Natán lo declara explícitamente. Pero inmediatamente después,
           el mismo pasaje anuncia consecuencias temporales: el hijo nacido de ese pecado morirá.
           David es perdonado <em>y</em> carga con consecuencias. Ambas cosas son ciertas a la vez.</p>
 
         <div class="answer" style="margin-top:18px">
-          <p style="margin:0">Este es el esquema exacto detrás de las indulgencias: la culpa perdonada
+          <p data-at="53.22" style="margin:0">Este es el esquema exacto detrás de las indulgencias: la culpa perdonada
             no elimina automáticamente todas las consecuencias. El perdón restaura la amistad con Dios;
             la pena temporal es lo que todavía queda por reparar o purificar.</p>
         </div>
@@ -531,28 +542,29 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">IV</span> Otro precedente bíblico</div>
     <h2>Moisés: amigo de Dios, perdonado, y aun así con consecuencia temporal</h2>
-    <p class="lead">Moisés es el amigo íntimo de Dios. Hablaba con él "cara a cara".
+    <div class="listen" data-src="audio/04-s4.mp3" data-dur="1:28"></div>
+    <p data-at="9.76" class="lead">Moisés es el amigo íntimo de Dios. Hablaba con él "cara a cara".
       Fue elegido, guiado y sostenido por Dios a lo largo de décadas. Y sin embargo,
       por una sola falta en Meribá, no entra en la Tierra Prometida.</p>
 
-    <div class="scripture">
+    <div data-at="29.44" class="scripture">
       "Por eso no introduciréis esta asamblea en la tierra que yo les he dado."
       <span class="ref">Números 20, 12 — El Señor a Moisés y Aarón en Meribá</span>
     </div>
 
-    <p>No se trata de condenación: Moisés aparece transfigurado junto a Jesús en el Tabor,
+    <p data-at="35.06">No se trata de condenación: Moisés aparece transfigurado junto a Jesús en el Tabor,
       señal de que está en la gloria. El pecado fue perdonado. Pero hubo una consecuencia temporal
       que marcó su historia concreta en esta tierra.</p>
-    <p>Los dos casos —David y Moisés— establecen el principio con claridad:
+    <p data-at="54.02">Los dos casos —David y Moisés— establecen el principio con claridad:
       <strong>el perdón de la culpa no elimina automáticamente las consecuencias temporales</strong>.
       Eso es el núcleo doctrinal que hace inteligibles las indulgencias.</p>
 
     <div class="grid g2" style="margin-top:28px">
-      <div class="quotecard">
+      <div data-at="72.16" class="quotecard">
         David pecó, se arrepintió, fue perdonado. Las consecuencias temporales permanecieron.
         <span class="who">2 Sam 12, 13–14</span>
       </div>
-      <div class="quotecard">
+      <div data-at="80.76" class="quotecard">
         Moisés fue el mayor profeta de Israel. Y por su falta en Meribá no entró en Canaán.
         <span class="who">Núm 20, 12</span>
       </div>
@@ -565,8 +577,9 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">V</span> El texto clave del Nuevo Testamento</div>
     <h2 class="narrow">Salvado, sí — pero como quien pasa a través del fuego</h2>
+    <div class="listen" data-src="audio/05-s5.mp3" data-dur="1:46"></div>
 
-    <div class="scripture narrow" style="margin:28px auto;font-size:1.22rem;line-height:1.6">
+    <div data-at="9.8" class="scripture narrow" style="margin:28px auto;font-size:1.22rem;line-height:1.6">
       "La obra de cada uno quedará al descubierto; el Día la mostrará, porque se revelará con fuego,
       y el fuego probará cuál es la obra de cada uno. Aquel cuya obra soporte la prueba recibirá
       su recompensa. Aquel cuya obra sea consumida recibirá su pérdida:
@@ -578,23 +591,23 @@
     <div class="grid g3" style="margin-top:36px">
       <div class="card">
         <h3>"Se salvará"</h3>
-        <p style="color:#cfc8ba">No es el infierno. Esta persona se salva.
+        <p data-at="39.54" style="color:#cfc8ba">No es el infierno. Esta persona se salva.
           Hay salvación real, definitiva. La gracia de Dios está presente.</p>
       </div>
       <div class="card">
-        <h3>"Su obra será consumida"</h3>
-        <p style="color:#cfc8ba">Algo queda impuro, desordenado, incompleto.
+        <h3 data-at="50.06">"Su obra será consumida"</h3>
+        <p data-at="52.62" style="color:#cfc8ba">Algo queda impuro, desordenado, incompleto.
           El fuego lo consume. Hay una pérdida, una purificación real de lo que era imperfecto.</p>
       </div>
       <div class="card">
-        <h3>"Como por el fuego"</h3>
-        <p style="color:#cfc8ba">Un proceso real entre el estado presente y la gloria plena.
+        <h3 data-at="65.98">"Como por el fuego"</h3>
+        <p data-at="68.42" style="color:#cfc8ba">Un proceso real entre el estado presente y la gloria plena.
           No es el cielo inmediato. No es el infierno. Es una purificación.</p>
       </div>
     </div>
 
     <div class="answer reveal narrow" style="margin:36px auto 0">
-      <p style="margin:0">Este es el fundamento bíblico del purgatorio y, por ende, de las indulgencias:
+      <p data-at="79.66" style="margin:0">Este es el fundamento bíblico del purgatorio y, por ende, de las indulgencias:
         hay una purificación posible y real para quienes mueren en gracia de Dios
         pero todavía con imperfecciones. Si esa purificación existe, tiene todo el sentido que Dios
         permita que su Iglesia ayude a acortarla aplicando los méritos de Cristo.</p>
@@ -612,25 +625,26 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">VI</span> El fundamento de la autoridad</div>
     <h2>Cristo dio a su Iglesia el poder de atar y desatar</h2>
+    <div class="listen" data-src="audio/06-s6.mp3" data-dur="1:41"></div>
 
     <div class="split rev">
       <div>
-        <p class="lead">La pregunta que subyace a toda discusión sobre las indulgencias es:
+        <p data-at="7.08" class="lead">La pregunta que subyace a toda discusión sobre las indulgencias es:
           ¿quién le dio a la Iglesia esa autoridad? La respuesta es la más directa posible: Cristo.</p>
 
-        <div class="scripture">
+        <div data-at="22.48" class="scripture">
           "A ti te daré las llaves del reino de los cielos; lo que ates en la tierra quedará atado
           en los cielos, y lo que desates en la tierra quedará desatado en los cielos."
           <span class="ref">Mateo 16, 19 — Jesús a Pedro</span>
         </div>
 
-        <div class="scripture">
+        <div data-at="37.66" class="scripture">
           "En verdad os digo que todo lo que atéis en la tierra quedará atado en el cielo,
           y todo lo que desatéis en la tierra quedará desatado en el cielo."
           <span class="ref">Mateo 18, 18 — Jesús al colegio apostólico</span>
         </div>
 
-        <div class="scripture">
+        <div data-at="51.52" class="scripture">
           "A quienes perdonéis los pecados, les quedan perdonados;
           a quienes se los retengáis, les quedan retenidos."
           <span class="ref">Juan 20, 23 — Jesús resucitado a los apóstoles</span>
@@ -656,17 +670,17 @@
     </div>
 
     <div class="cascade reveal narrow" style="margin:46px auto 0">
-      <div class="step">
+      <div data-at="61.48" class="step">
         <div class="w">Cristo</div>
         <div class="t"><strong>Tiene plena autoridad</strong> sobre el pecado, sus consecuencias
           y la vida espiritual de su Iglesia. Esa autoridad no depende de ninguna institución humana.</div>
       </div>
-      <div class="step">
+      <div data-at="74.76" class="step">
         <div class="w">La Iglesia</div>
         <div class="t"><strong>Recibió esa autoridad</strong> por donación explícita de Cristo
           (Mt 16, 18–19; Jn 20, 23). No se la inventó. La administra en nombre de Cristo.</div>
       </div>
-      <div class="step">
+      <div data-at="85.12" class="step">
         <div class="w">Indulgencias</div>
         <div class="t"><strong>Son una aplicación concreta</strong> de ese poder de atar y desatar:
           la Iglesia aplica los méritos de Cristo para remitir la pena temporal a quienes cumplen
@@ -681,6 +695,7 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">VII</span> No es una caja bancaria espiritual</div>
     <h2>El "tesoro de la Iglesia" es Cristo mismo, no una alcancía divina</h2>
+    <div class="listen" data-src="audio/07-s7.mp3" data-dur="1:35"></div>
 
     <div class="split">
       <figure>
@@ -701,25 +716,25 @@
       </figure>
 
       <div>
-        <p class="lead" style="color:#e9e4d6">La frase "tesoro de la Iglesia" suena extraña,
+        <p data-at="8.64" class="lead" style="color:#e9e4d6">La frase "tesoro de la Iglesia" suena extraña,
           como si la Iglesia guardara puntos canjeables. No es eso.
           El tesoro es <em>Cristo</em>: su Pasión, su Sangre, sus méritos infinitos.
           Y, unidos a Él, los méritos de la Virgen y los santos.</p>
 
-        <div class="scripture">
+        <div data-at="32.92" class="scripture">
           "Ahora me alegro de mis padecimientos por vosotros, y completo en mi carne
           lo que falta a las tribulaciones de Cristo, en favor de su Cuerpo, que es la Iglesia."
           <span class="ref">Colosenses 1, 24 — San Pablo</span>
         </div>
 
-        <p style="color:#cfc8ba">No falta nada al sacrificio de Cristo en sí mismo —es perfecto e
+        <p data-at="46.14" style="color:#cfc8ba">No falta nada al sacrificio de Cristo en sí mismo —es perfecto e
           infinitamente suficiente. Lo que San Pablo llama "lo que falta" es la <em>aplicación</em>
           histórica, personal y eclesial de esos méritos a los miembros de su Cuerpo.
           Dios quiere que participemos realmente en la obra de la redención —no que la completemos,
           sino que la recibamos y la transmitamos.</p>
 
         <div class="card" style="margin-top:20px;border-style:dashed">
-          <p style="margin:0;font-size:1.05rem">
+          <p data-at="78.82" style="margin:0;font-size:1.05rem">
             <strong>La clave:</strong> Cristo pagó infinitamente todo.
             Las indulgencias no añaden mérito nuevo: <em>aplican</em> esos méritos infinitos
             al alma que los necesita, por mediación de su Iglesia.
@@ -740,16 +755,17 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">VIII</span> La base necesaria</div>
     <h2>Nada impuro entra en el cielo — y la mayoría morimos impuros</h2>
-    <p class="narrow lead" style="margin:0 auto 36px">El purgatorio no es una invención medieval.
+    <div class="listen" data-src="audio/08-s8.mp3" data-dur="1:43"></div>
+    <p data-at="7.6" class="narrow lead" style="margin:0 auto 36px">El purgatorio no es una invención medieval.
       Es la respuesta más misericordiosa a una pregunta bíblica muy concreta.</p>
 
     <div class="grid g2" style="margin-bottom:40px">
-      <div class="scripture">
+      <div data-at="18.36" class="scripture">
         "No entrará en ella nada manchado, ni el que practica la abominación y la mentira,
         sino sólo los inscritos en el libro de la vida del Cordero."
         <span class="ref">Apocalipsis 21, 27</span>
       </div>
-      <div class="scripture">
+      <div data-at="32.38" class="scripture">
         "Está establecido que los hombres mueran una sola vez,
         y luego el juicio."
         <span class="ref">Hebreos 9, 27</span>
@@ -775,14 +791,14 @@
     </figure>
 
     <div class="narrow reveal" style="margin:36px auto 0">
-      <p>El razonamiento es directo: Ap 21:27 dice que nada impuro entra en el cielo.
+      <p data-at="39.34">El razonamiento es directo: Ap 21:27 dice que nada impuro entra en el cielo.
         Heb 9:27 dice que hay una sola muerte y un juicio —sin ciclos de reencarnación,
         sin segunda oportunidad en otra vida. Entonces la pregunta es:</p>
-      <div class="objection" style="margin:16px 0">
+      <div data-at="59.48" class="objection" style="margin:16px 0">
         ¿Qué pasa con quien muere amigo de Dios, en estado de gracia, pero todavía con impurezas,
         apegos desordenados, reparaciones pendientes?
       </div>
-      <p>No puede ir al infierno: está en gracia. No puede entrar al cielo todavía: nada impuro entra.
+      <p data-at="72.64">No puede ir al infierno: está en gracia. No puede entrar al cielo todavía: nada impuro entra.
         La respuesta católica es profundamente misericordiosa:
         <strong>se salva, pero es purificado</strong>. Eso es el purgatorio.
         Y si hay purgatorio, tiene pleno sentido que la Iglesia pueda aplicar los méritos de Cristo
@@ -796,11 +812,12 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">IX</span> El capítulo oscuro</div>
     <h2>El abuso existió. El abuso no es la doctrina.</h2>
-    <p class="lead" style="color:#cfc8ba">Para defender las indulgencias con honestidad
+    <div class="listen" data-src="audio/09-s9.mp3" data-dur="3:05"></div>
+    <p data-at="7.16" class="lead" style="color:#cfc8ba">Para defender las indulgencias con honestidad
       hay que reconocer que hubo abusos graves. Negarlos es perder credibilidad antes de empezar.</p>
 
     <div class="cascade" style="margin-top:32px">
-      <div class="step">
+      <div data-at="19.58" class="step">
         <div class="w">Siglos III–XII</div>
         <div class="t" style="color:#e9e4d6">En la Iglesia antigua, los pecados graves acarreaban
           penitencias públicas durísimas —años de ayuno, exclusión de la comunión. Con el tiempo,
@@ -808,21 +825,21 @@
           obras de caridad o intercesión de confesores de la fe. Ahí está la raíz histórica de las
           indulgencias: nacen del poder pastoral de aplicar la misericordia sin negar la justicia.</div>
       </div>
-      <div class="step">
+      <div data-at="59.4" class="step">
         <div class="w">Siglo XV–XVI</div>
         <div class="t" style="color:#e9e4d6">Predicadores como Johann Tetzel vincularon las indulgencias
           a donaciones monetarias de manera escandalosa: <em>"Tan pronto como la moneda en el cofre resuena,
           un alma del purgatorio salta."</em> Fue un abuso gravísimo. La Iglesia nunca enseñó que se pudiera
           comprar el perdón —eso sería simonía y sacrilegio. Lutero reaccionó con sus 95 tesis en 1517.</div>
       </div>
-      <div class="step">
+      <div data-at="92.1" class="step">
         <div class="w">Trento, 1563</div>
         <div class="t" style="color:#e9e4d6">El Concilio de Trento (Sesión XXV) respondió en dos frentes:
           <em>defendió</em> la doctrina de las indulgencias como fundada en la tradición bíblica y eclesial,
           y <em>condenó</em> explícitamente los abusos, prohibiendo toda ganancia económica vinculada a ellas.
           La Iglesia dijo: "la doctrina es verdadera; la corrupción, condenada".</div>
       </div>
-      <div class="step">
+      <div data-at="124.18" class="step">
         <div class="w">Hoy</div>
         <div class="t" style="color:#e9e4d6">Las indulgencias no se venden ni se compran. Se obtienen mediante
           la confesión, la comunión, la oración y obras espirituales concretas. El <em>Enchiridion
@@ -831,11 +848,11 @@
       </div>
     </div>
 
-    <div class="objection reveal" style="margin-top:36px">
+    <div data-at="152.82" class="objection reveal" style="margin-top:36px">
       "Si la Iglesia vendía indulgencias, ¿no es la doctrina corrupta en sí misma?"
     </div>
     <div class="answer reveal" style="margin-top:8px">
-      <p style="margin:0">No. Que haya malos confesores no elimina la confesión.
+      <p data-at="158.64" style="margin:0">No. Que haya malos confesores no elimina la confesión.
         Que haya malos sacerdotes no elimina el sacerdocio.
         Que haya abusos en predicar indulgencias no elimina la doctrina de las indulgencias.
         <strong>El abuso de una práctica no destruye la práctica.</strong>
@@ -849,7 +866,8 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">X</span> Cómo se obtiene una indulgencia</div>
     <h2>No se compra: se recibe cumpliendo condiciones espirituales</h2>
-    <p class="narrow lead" style="margin:0 auto 36px">Las condiciones para ganar una indulgencia plenaria
+    <div class="listen" data-src="audio/10-s10.mp3" data-dur="2:24"></div>
+    <p data-at="8.2" class="narrow lead" style="margin:0 auto 36px">Las condiciones para ganar una indulgencia plenaria
       muestran mejor que cualquier argumento que no es un mecanismo mágico ni un mercado espiritual.
       Exigen conversión interior, sacramentos y oración.</p>
 
@@ -861,7 +879,7 @@
         </svg>
         <div>
           <h4>Confesión sacramental</h4>
-          <p>Estar en estado de gracia; en general, haberse confesado en los veinte días anteriores
+          <p data-at="28.34">Estar en estado de gracia; en general, haberse confesado en los veinte días anteriores
             o posteriores a la obra indulgenciada. Sin estado de gracia, no hay indulgencia posible.
             Es el primer requisito y el más fundamental.</p>
         </div>
@@ -873,7 +891,7 @@
         </svg>
         <div>
           <h4>Comunión eucarística</h4>
-          <p>Recibir la Eucaristía el mismo día en que se realiza la obra indulgenciada.
+          <p data-at="53.14">Recibir la Eucaristía el mismo día en que se realiza la obra indulgenciada.
             Unión real y plena con Cristo —no meramente declarada.</p>
         </div>
       </div>
@@ -883,8 +901,8 @@
           <path d="M14 28 H26 M16 33 H24"/>
         </svg>
         <div>
-          <h4>Oración por las intenciones del Papa</h4>
-          <p>Un Padre Nuestro, un Ave María y un Gloria. Expresión de comunión con el pastor universal
+          <h4 data-at="64.28">Oración por las intenciones del Papa</h4>
+          <p data-at="67.62">Un Padre Nuestro, un Ave María y un Gloria. Expresión de comunión con el pastor universal
             de la Iglesia y de solicitud por el bien de todo el Cuerpo de Cristo.</p>
         </div>
       </div>
@@ -894,8 +912,8 @@
           <path d="M20 17 V25 M20 29 V31"/>
         </svg>
         <div>
-          <h4>Desapego total de todo pecado</h4>
-          <p>Incluso del pecado venial. Es <strong>la condición más exigente y la menos comprendida</strong>.
+          <h4 data-at="81.7">Desapego total de todo pecado</h4>
+          <p data-at="84.44">Incluso del pecado venial. Es <strong>la condición más exigente y la menos comprendida</strong>.
             Muestra que la indulgencia no es un atajo: requiere un alma plenamente vuelta hacia Dios,
             sin ningún apego al mal.</p>
         </div>
@@ -906,8 +924,8 @@
           <path d="M14 20 H26 M20 14 V26"/>
         </svg>
         <div>
-          <h4>Realizar la obra indulgenciada</h4>
-          <p>Por ejemplo: visita y oración ante el Santísimo Sacramento, rezo del Rosario
+          <h4 data-at="102.26">Realizar la obra indulgenciada</h4>
+          <p data-at="105.46">Por ejemplo: visita y oración ante el Santísimo Sacramento, rezo del Rosario
             en familia o en iglesia, Vía Crucis, lectura piadosa de la Escritura por media hora,
             visita a un cementerio para orar por los difuntos en días señalados.</p>
         </div>
@@ -916,7 +934,7 @@
 
     <div class="narrow reveal" style="margin:36px auto 0">
       <div class="card" style="text-align:center">
-        <p style="margin:0;font-size:1.1rem">El que cumple estas condiciones no "compra" nada:
+        <p data-at="126.08" style="margin:0;font-size:1.1rem">El que cumple estas condiciones no "compra" nada:
           <em>se dispone a recibir lo que Cristo ofrece gratuitamente a través de su Iglesia.</em>
           La forma en que Dios quiso aplicar su gracia requiere una respuesta libre y comprometida
           de nuestra parte.</p>
@@ -930,11 +948,12 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">XI</span> Dos tipos de indulgencia</div>
     <h2>Plenaria: remisión total. Parcial: remisión parcial.</h2>
+    <div class="listen" data-src="audio/11-s11.mp3" data-dur="1:18"></div>
 
     <div class="grid g2">
       <div class="card gold-accent">
         <span class="tag good">Indulgencia plenaria</span>
-        <p>Remite <strong>toda</strong> la pena temporal debida por los pecados perdonados.
+        <p data-at="11.26">Remite <strong>toda</strong> la pena temporal debida por los pecados perdonados.
           Requiere el cumplimiento de las cinco condiciones anteriores,
           incluyendo el desapego total del pecado. Solo puede obtenerse una vez al día
           (con algunas excepciones previstas).</p>
@@ -943,7 +962,7 @@
       </div>
       <div class="card">
         <span class="tag" style="color:var(--ink-soft)">Indulgencia parcial</span>
-        <p>Remite <strong>parte</strong> de la pena temporal. Las condiciones son menos estrictas.
+        <p data-at="33.42">Remite <strong>parte</strong> de la pena temporal. Las condiciones son menos estrictas.
           Puede obtenerse múltiples veces al día realizando las obras señaladas.</p>
         <p class="note">También puede aplicarse a las almas del purgatorio.
           Su "medida" no se especifica con exactitud, porque Dios la aplica según su sabiduría.</p>
@@ -951,7 +970,7 @@
     </div>
 
     <div class="answer reveal" style="margin-top:28px">
-      <p style="margin:0"><strong>Nota importante:</strong> una indulgencia no puede transferirse directamente
+      <p data-at="46.0" style="margin:0"><strong>Nota importante:</strong> una indulgencia no puede transferirse directamente
         a otra persona viva. Por los vivos se reza, se ofrece sufrimiento, se intercede.
         Las indulgencias, en sentido estricto, se ganan para uno mismo o se aplican a los difuntos
         en el purgatorio. Esto refuerza la <em>Comunión de los Santos</em>: quienes ya están
@@ -965,12 +984,13 @@
   <div class="wrap narrow reveal">
     <div class="eyebrow"><span class="num">XII</span> Botiquín de objeciones</div>
     <h2>Las tres grandes objeciones — y su respuesta</h2>
+    <div class="listen" data-src="audio/12-s12.mp3" data-dur="1:55"></div>
 
-    <div class="objection" style="margin-top:28px">
+    <div data-at="6.24" class="objection" style="margin-top:28px">
       "Las indulgencias no están en la Biblia."
     </div>
     <div class="answer" style="margin-top:6px">
-      <p style="margin:0">La palabra técnica no aparece, como tampoco aparece "Trinidad" en la Escritura.
+      <p data-at="9.66" style="margin:0">La palabra técnica no aparece, como tampoco aparece "Trinidad" en la Escritura.
         Pero los <em>principios</em> sí están: la distinción entre culpa y pena temporal
         (David, Moisés), la purificación tras la muerte para los que se salvan (1 Cor 3:13-15),
         la autoridad de atar y desatar (Mt 16, Jn 20), la posibilidad de interceder por los
@@ -985,11 +1005,11 @@
       <span class="line r"></span>
     </div>
 
-    <div class="objection">
+    <div data-at="41.04" class="objection">
       "Cristo ya pagó todo en la Cruz. ¿Para qué sirven las indulgencias?"
     </div>
     <div class="answer" style="margin-top:6px">
-      <p style="margin:0">Exactamente: Cristo pagó todo. Las indulgencias no añaden mérito nuevo.
+      <p data-at="47.14" style="margin:0">Exactamente: Cristo pagó todo. Las indulgencias no añaden mérito nuevo.
         <em>Aplican</em> esos méritos infinitos a quienes los necesitan, por mediación de su Iglesia.
         La pregunta no es si Cristo es suficiente —lo es absolutamente—; la pregunta es
         <strong>cómo Cristo quiso aplicar su gracia</strong>. Y quiso hacerlo mediante su Iglesia.
@@ -1005,11 +1025,11 @@
       <span class="line r"></span>
     </div>
 
-    <div class="objection">
+    <div data-at="84.94" class="objection">
       "¿Quién se cree la Iglesia para perdonar penas que Dios impuso?"
     </div>
     <div class="answer" style="margin-top:6px">
-      <p style="margin:0">La Iglesia no actúa por autoridad propia sino por la que Cristo le delegó
+      <p data-at="90.22" style="margin:0">La Iglesia no actúa por autoridad propia sino por la que Cristo le delegó
         explícitamente en Mt 16:19, Mt 18:18 y Jn 20:23. Preguntarle esto a la Iglesia
         es preguntárselo al que dijo: <em>"Todo lo que ates en la tierra quedará atado en el cielo."</em>
         Cristo no dejó una Iglesia decorativa. Dejó una Iglesia con autoridad espiritual real.</p>
@@ -1022,35 +1042,36 @@
   <div class="wrap reveal">
     <div class="eyebrow"><span class="num">XIII</span> La secuencia que no falla</div>
     <h2>El itinerario argumentativo para la conversación</h2>
-    <p class="narrow lead" style="margin:0 auto 36px">No arranques por Trento, Lutero o los protestantes.
+    <div class="listen" data-src="audio/13-s13.mp3" data-dur="2:04"></div>
+    <p data-at="6.16" class="narrow lead" style="margin:0 auto 36px">No arranques por Trento, Lutero o los protestantes.
       Arrancá por la experiencia humana y bíblica. El argumento cierra de adentro hacia afuera.</p>
 
     <div class="cascade" style="max-width:800px;margin:0 auto">
-      <div class="step">
+      <div data-at="16.72" class="step">
         <div class="w">Paso 1</div>
         <div class="t"><strong>David (2 Sam 12)</strong> — perdonado por Dios, y aun así con
           consecuencias temporales. Establece el principio: perdón ≠ ausencia automática de pena temporal.
           Es el punto que nadie puede negar fácilmente.</div>
       </div>
-      <div class="step">
+      <div data-at="35.74" class="step">
         <div class="w">Paso 2</div>
         <div class="t"><strong>1 Corintios 3:13-15</strong> — salvado pero como por el fuego.
           Establece que existe una purificación real, posterior a la muerte, para quienes mueren en gracia
           pero impuros. Si hay purgatorio, la indulgencia tiene todo el sentido.</div>
       </div>
-      <div class="step">
+      <div data-at="57.04" class="step">
         <div class="w">Paso 3</div>
         <div class="t"><strong>Las llaves (Mt 16/18, Jn 20)</strong> — Cristo delegó autoridad real
           para atar y desatar. La Iglesia no se inventó ese poder; lo recibió.
           Esto responde al "¿quién se cree la Iglesia?"</div>
       </div>
-      <div class="step">
+      <div data-at="72.4" class="step">
         <div class="w">Paso 4</div>
         <div class="t"><strong>El tesoro (Col 1:24)</strong> — los méritos infinitos de Cristo son
           aplicables. La Iglesia es el canal de aplicación, no la fuente.
           La indulgencia no compite con la Cruz: depende totalmente de ella.</div>
       </div>
-      <div class="step">
+      <div data-at="89.74" class="step">
         <div class="w">Paso 5</div>
         <div class="t"><strong>Las condiciones</strong> — confesión, comunión, oración, desapego
           del pecado. No es un sistema mágico ni un mercado espiritual: es un camino de conversión
@@ -1059,11 +1080,11 @@
     </div>
 
     <div class="grid g2 reveal" style="margin-top:46px">
-      <div class="quotecard">
+      <div data-at="107.96" class="quotecard">
         Atacás la venta de indulgencias: estás de acuerdo con el Concilio de Trento.
         <span class="who">Trento · Sesión XXV, 1563</span>
       </div>
-      <div class="quotecard">
+      <div data-at="114.26" class="quotecard">
         Atacás la doctrina: entonces tenés que responder por qué David fue perdonado
         y aun así tuvo consecuencias temporales.
         <span class="who">2 Samuel 12, 13–14</span>

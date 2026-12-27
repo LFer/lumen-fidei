@@ -1,0 +1,27 @@
+Dos tipos de cadenas causales. “¿Y si la cadena es infinita?” Depende de qué cadena.
+
+Acá está el corazón de la respuesta. Hay que distinguir dos series muy diferentes.
+
+Serie accidental: temporal.
+
+Abuelo, padre, hijo.
+
+El abuelo puede morir y el nieto seguir existiendo. El padre ya no hace falta para que el hijo siga viviendo. Aquí sí se puede discutir si la cadena es infinita hacia el pasado.
+
+Serie esencial: jerárquica.
+
+Mano, bastón, piedra.
+
+El bastón mueve la piedra solo porque la mano lo mueve ahora. Si quitás la mano, se acaba todo. Los intermediarios no tienen causalidad propia.
+
+El tren infinito.
+
+Si ningún vagón tiene motor propio, infinitos vagones tampoco se mueven. La infinitud no fabrica una locomotora.
+
+Los espejos.
+
+Espejos que reflejan luz del anterior. Si ninguno tiene luz propia, por más infinitos que sean, no hay luz. Falta una fuente.
+
+Tortugas hasta el fondo.
+
+“La Tierra se apoya en una tortuga, y esa en otra…” Si todas necesitan apoyo, infinitas tortugas no dan el apoyo último.
